@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "draft": false,
+  "image": "capa.jpg",
+  "image_credit": "Foto: Ketut Subiyanto / Pexels",
+  "service": "site-seo-geo",
+  "keyword": "importância de ter um site",
+  "audience": "pme",
+  "pt": {
+    "slug": "importancia-de-ter-um-site",
+    "title": "Importância de ter um site: por que o Instagram não basta",
+    "description": "A importância de ter um site vai além da imagem: ele reúne tudo da empresa, mostra o anúncio de novo a quem visitou e aparece no Google e nas IAs.",
+    "image_alt": "Duas donas de cafeteria olhando o site da empresa no notebook, no balcão"
+  },
+  "en": {
+    "slug": "why-your-business-needs-a-website",
+    "title": "Why Your Business Needs a Website, Not Just Instagram",
+    "description": "Why your business needs a website, even with Instagram: it brings everything together, shows ads again to past visitors and gets found on Google and AI.",
+    "image_alt": "Two café owners looking at their business website on a laptop at the counter"
+  },
+  "es": {
+    "slug": "importancia-de-tener-una-pagina-web",
+    "title": "Importancia de tener una página web, no solo Instagram",
+    "description": "La importancia de tener una página web va más allá de la imagen: reúne todo de la empresa, vuelve a mostrar el anuncio a quien visitó y aparece en Google.",
+    "image_alt": "Dos dueñas de una cafetería mirando el sitio web de su negocio en la laptop, en el mostrador"
+  }
+}

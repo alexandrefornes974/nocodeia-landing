@@ -44,6 +44,7 @@ Base em Campinas (SP), com atendimento remoto em todo o Brasil e no exterior. At
 <!-- blog:inicio -->
 ## Blog
 
+- [Importância de ter um site: por que o Instagram não basta](https://nocodeiaww.com/blog/importancia-de-ter-um-site/): A importância de ter um site vai além da imagem: ele reúne tudo da empresa, mostra o anúncio de novo a quem visitou e aparece no Google e nas IAs.
 - [Como criar um agente de IA para WhatsApp: comece pelo site](https://nocodeiaww.com/blog/como-criar-um-agente-de-ia-para-whatsapp/): Comece pelo chat do seu site, treine o agente com conversas reais e só depois ligue a API do WhatsApp. Veja os valores oficiais da Meta e o passo a passo.
 - [Prospecção B2B com IA: clientes entre 28 milhões de empresas](https://nocodeiaww.com/blog/prospeccao-b2b-com-ia/): Prospecção B2B com IA usa a base aberta do CNPJ para achar empresas parecidas com seus clientes. Veja como fazer, que ferramenta usar e o que pede a LGPD.
 - [Decreto SAC 2026: atender com IA e opção de atendente humano](https://nocodeiaww.com/blog/decreto-sac-2026/): O decreto do SAC 2026 permite atender com IA se o cliente puder falar com uma pessoa. Veja quem é alcançado e como montar um agente com humano a um toque.
