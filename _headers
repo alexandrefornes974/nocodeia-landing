@@ -12,3 +12,8 @@
 /assets/fontes/*
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
+
+# Modelos de site com empresas fictícias (30/11/2026): servem de exemplo, mas não entram no Google
+# nem nas respostas de IA como se fossem negócios reais. A página também tem a meta robots noindex.
+/modelos/*
+  X-Robots-Tag: noindex, nofollow

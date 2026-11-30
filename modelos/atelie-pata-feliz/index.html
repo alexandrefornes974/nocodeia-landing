@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ateliê Pata Feliz | Banho e tosa para cães e gatos na Vila Aurora (SP)</title>
+<meta name="description" content="Banho e tosa com carinho para cães e gatos, pertinho do lago: Ateliê Pata Feliz, na Rua do Lago, 45, Vila Aurora (SP). Hora marcada pela agenda online ou pelo WhatsApp. Modelo de site criado pela Nocodeia (empresa fictícia).">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EAF6FA">
+<link rel="stylesheet" href="fontes/fredoka/fonte.css">
+<link rel="stylesheet" href="fontes/nunito/fonte.css">
+<!-- Modelo de site da Nocodeia: empresa fictícia. -->
+<!--
+  Direção visual: paleta Espuma #EAF6FA, Água #7FD0E6, Patinho #FFC83A, Mirtilo #23285E, Melancia #F2665A.
+  Letras do kit da casa: Fredoka (títulos) e Nunito (texto), copiadas para fontes/.
+  Movimento: GSAP 3.13 + ScrollTrigger + Lenis, cópias locais em vendor/ (um só motor de rolagem: Lenis). Sem Three.js (nenhuma cena pede).
+  Fotos: Unsplash, por endereço direto, todas marcadas como "imagem ilustrativa" (créditos no rodapé).
+-->
+<style>
+:root{
+  --espuma:#EAF6FA; --espuma-2:#D9EFF6; --agua:#7FD0E6; --agua-fundo:#BFE6F1;
+  --patinho:#FFC83A; --patinho-esc:#F2B200; --mirtilo:#23285E; --mirtilo-2:#3A4180; --melancia:#F2665A;
+  --branco:#FFFFFF; --faixa:40px;
+  --titulo:'Fredoka', 'Nunito', system-ui, sans-serif;
+  --texto:'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--espuma);color:var(--mirtilo);font-family:var(--texto);font-size:18px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);line-height:1.02;margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.so-leitor{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--mirtilo);outline-offset:3px;border-radius:6px}
+
+/* Faixa do modelo */
+.faixa{height:var(--faixa);display:flex;align-items:center;justify-content:center;gap:10px;background:var(--mirtilo);color:#fff;font-size:13px;padding:0 12px;position:relative;z-index:30}
+.faixa a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:40px}
+.faixa img{height:26px;width:auto}
+.faixa .sep{opacity:.5}
+@media (max-width:420px){.faixa .ilu-faixa{display:none}.faixa{line-height:1.2}}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-family:var(--titulo);font-weight:600;font-size:18px;text-decoration:none;border:2.5px solid var(--mirtilo);cursor:pointer;transition:transform .2s ease, background-color .2s ease, box-shadow .2s ease;background:transparent;color:var(--mirtilo)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-sol{background:var(--patinho);box-shadow:0 5px 0 var(--mirtilo)}
+.btn-sol:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--mirtilo)}
+.btn-sol:active{transform:translateY(3px);box-shadow:0 2px 0 var(--mirtilo)}
+.btn-linha{background:rgba(255,255,255,.7)}
+.btn-linha:hover{background:#fff}
+.btn-claro{border-color:#fff;color:#fff}
+a[aria-disabled="true"]{cursor:default}
+.rodape a[aria-disabled="true"]{text-decoration:underline;text-decoration-color:rgba(255,255,255,.5)}
+.ilu{position:absolute;right:12px;bottom:12px;z-index:6;background:rgba(35,40,94,.78);color:#fff;font-size:12px;line-height:1;padding:7px 10px;border-radius:999px;pointer-events:none}
+
+/* ============ CENA 1 · ABERTURA ============ */
+.abertura{position:relative;min-height:calc(100vh - var(--faixa));min-height:calc(100svh - var(--faixa));overflow:hidden;display:flex;flex-direction:column;
+  background-color:var(--espuma);
+  background-image:linear-gradient(rgba(35,40,94,.07) 2px, transparent 2px),linear-gradient(90deg, rgba(35,40,94,.07) 2px, transparent 2px);
+  background-size:72px 72px;background-position:-2px -2px}
+.abertura::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent, rgba(127,208,230,.45));pointer-events:none}
+.topo{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(16px,4vw,56px)}
+.marca{font-family:var(--titulo);font-weight:700;font-size:24px;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.marca .pata{width:34px;height:34px;border-radius:50%;background:var(--melancia);display:grid;place-items:center}
+.marca .pata svg{width:20px;height:20px;fill:#fff}
+.topo nav{display:flex;gap:26px;font-weight:700;font-size:16px}
+.topo nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.topo nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.topo .btn{min-height:46px;font-size:16px;padding:0 20px}
+@media (max-width:900px){.topo nav{display:none}}
+@media (max-width:420px){.topo .btn{display:none}}
+
+.abertura-conteudo{position:relative;z-index:4;flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(16px,4vw,56px) clamp(28px,5vh,56px)}
+.abertura h1{font-weight:700}
+.h1-palavra{display:block;font-size:clamp(50px,min(14vw,23vh),300px);line-height:.9;letter-spacing:-.02em;color:var(--mirtilo);padding-bottom:.04em}
+.h1-palavra .linha{display:block;white-space:nowrap}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .h1-palavra{
+    background-image:url("img/fotos/1617400284860-1a36cc70f088-w1800.webp");
+    background-size:cover;background-position:50% 22%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    -webkit-text-stroke:2px var(--mirtilo);
+  }
+}
+@media (max-width:700px){
+  @supports ((-webkit-background-clip:text) or (background-clip:text)){
+    .h1-palavra{background-image:url("img/fotos/1617400284860-1a36cc70f088-w900.webp");-webkit-text-stroke:1.5px var(--mirtilo)}
+  }
+}
+.h1-resto{display:block;font-family:var(--titulo);font-weight:600;font-size:clamp(22px,2.2vw,40px);line-height:1.12;margin-top:.35em;max-width:40ch}
+.h1-resto strong{font-weight:700;background:linear-gradient(transparent 62%, var(--patinho) 62%);padding:0 .08em}
+.abertura .sub{margin-top:14px;font-size:clamp(16px,1.35vw,20px);max-width:62ch}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px;align-items:center}
+.prova-mini{margin-top:16px;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.prova-mini .estrelas{color:var(--patinho-esc);letter-spacing:2px;font-size:16px}
+.prova-mini small{opacity:.75}
+.bolhas-topo{position:absolute;inset:0;z-index:2;pointer-events:none}
+.bolha{position:absolute;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%, rgba(255,255,255,.95) 0 9%, rgba(255,255,255,.35) 10% 38%, rgba(127,208,230,.28) 62%, rgba(127,208,230,.12) 78%);
+  box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.85), inset -6px -8px 18px rgba(35,40,94,.08)}
+.abertura-foto{position:absolute;inset:0;z-index:3;opacity:0;visibility:hidden;pointer-events:none}
+.abertura-foto img{width:100%;height:100%;object-fit:cover}
+.abertura .ilu{z-index:5}
+@media (max-width:700px){
+  .acoes .btn{width:100%}
+  .abertura-conteudo{justify-content:center;padding-top:0}
+  .h1-palavra{font-size:18vw;line-height:.88}
+  .h1-palavra .linha{white-space:normal}
+  .h1-resto{font-size:22px;max-width:none}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .h1-palavra{font-size:min(10.4vw,17vh)}
+  .h1-resto{font-size:20px;margin-top:.3em;max-width:48ch}
+  .abertura .sub,.prova-mini{display:none}
+  .acoes{margin-top:12px}
+  .acoes .btn{width:auto;min-height:46px}
+  .topo{padding-top:8px;padding-bottom:4px}
+  .abertura-conteudo{justify-content:center;padding-top:0;padding-bottom:14px}
+}
+
+/* ============ CENA 2 · ESPUMA ============ */
+.espuma{position:relative;height:100vh;height:100svh;min-height:520px;overflow:hidden;background:var(--agua-fundo);touch-action:pan-y}
+.espuma .camada{position:absolute;inset:0}
+.espuma .camada img{width:100%;height:100%;object-fit:cover}
+.espuma .depois{clip-path:inset(0 0 0 0)}
+.espuma .antes{display:none}
+.espuma .bolhas-cena{position:absolute;inset:0;z-index:3;pointer-events:none;display:none}
+.espuma .linha-agua{position:absolute;left:-2%;right:-2%;top:0;height:64px;z-index:4;display:none;pointer-events:none;
+  background:radial-gradient(circle at 50% 0, rgba(234,246,250,.95) 0 22px, transparent 23px) 0 0/48px 48px repeat-x,
+             linear-gradient(rgba(127,208,230,.0), rgba(127,208,230,.55));
+  transform:translateY(-64px)}
+.espuma-texto{position:absolute;z-index:5;left:clamp(16px,4vw,56px);bottom:clamp(24px,7vh,72px);max-width:min(560px,calc(100% - 32px))}
+.cartao{background:rgba(234,246,250,.94);border-radius:28px;padding:clamp(20px,2.6vw,34px);box-shadow:0 10px 0 rgba(35,40,94,.18)}
+.espuma-texto h2{font-size:clamp(34px,4.4vw,66px)}
+.espuma-texto p{margin-top:12px}
+.espuma .t2{display:block;margin-top:16px}
+.espuma .t2 blockquote{margin:0;font-family:var(--titulo);font-weight:600;font-size:clamp(22px,2.4vw,34px);line-height:1.15}
+.espuma .t2 figcaption{font-size:14px;margin-top:10px;opacity:.85}
+html.has-motion .espuma .antes{display:block}
+html.has-motion .espuma .depois{clip-path:inset(0 0 100% 0)}
+html.has-motion .espuma .bolhas-cena,html.has-motion .espuma .linha-agua{display:block}
+html.has-motion .espuma .cartao{display:grid}
+html.has-motion .espuma .t1,html.has-motion .espuma .t2{grid-area:1/1;margin:0}
+html.has-motion .espuma .t2{align-self:center;visibility:hidden}
+.dica-dedo{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:15px}
+.dica-dedo::before{content:"";width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 18%,var(--agua) 60%);box-shadow:inset 0 0 0 1.5px var(--mirtilo)}
+html:not(.has-motion) .dica-dedo{display:none}
+
+/* ============ CENA 3 · SERVIÇOS ============ */
+.servicos{position:relative;background:var(--patinho);overflow:hidden}
+.trilha{display:block}
+.painel{position:relative;min-height:100vh;min-height:100svh;display:grid;grid-template-columns:62% 38%;background:var(--espuma)}
+.painel-foto{position:relative;overflow:hidden}
+.painel-foto img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.painel-texto{display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,4vw,64px)}
+.painel-texto .num{font-family:var(--titulo);font-weight:700;font-size:20px;color:var(--melancia)}
+.painel-texto h3{font-size:clamp(34px,3.8vw,60px);margin-top:8px}
+.painel-texto p{margin-top:14px}
+.ficha{margin:22px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:16px}
+.ficha dt{font-weight:700}
+.ficha dd{margin:0}
+.confirmar{background:rgba(255,200,58,.55);border-radius:6px;padding:0 6px}
+.painel-texto .btn{margin-top:26px;align-self:flex-start}
+.painel-abre{background:var(--patinho);display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,6vw,96px)}
+.painel-abre h2{font-size:clamp(46px,8vw,132px);line-height:.92}
+.painel-abre p{margin-top:22px;font-size:clamp(17px,1.5vw,22px);max-width:40ch}
+.painel-abre .seta{margin-top:28px;font-family:var(--titulo);font-weight:600;font-size:18px;display:inline-flex;gap:10px;align-items:center}
+html.has-motion .trilha{display:flex;width:max-content;height:100vh;height:100svh}
+html.has-motion .painel,html.has-motion .painel-abre{width:100vw;height:100vh;height:100svh;min-height:0;flex:none}
+html:not(.has-motion) .painel-abre .seta{display:none}
+@media (max-width:800px){
+  .painel{grid-template-columns:1fr;grid-template-rows:52% 48%}
+  .painel-foto{min-height:46vh}
+  .painel-texto{padding:20px 18px 28px;justify-content:flex-start}
+  .painel-texto h3{font-size:32px}
+  .painel-texto p{margin-top:8px;font-size:16px}
+  .ficha{margin-top:12px;font-size:15px}
+  .painel-texto .btn{margin-top:16px}
+}
+
+/* ============ CENA 4 · PROVA ============ */
+.prova{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:clamp(80px,10vh,120px) clamp(16px,4vw,56px)}
+.prova .fundo{position:absolute;inset:0}
+.prova .fundo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.prova .fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(35,40,94,.15), rgba(35,40,94,.55))}
+.prova-conteudo{position:relative;z-index:3;width:100%;max-width:1240px}
+.prova h2{color:#fff;font-size:clamp(34px,4.6vw,70px);text-align:center;text-shadow:0 2px 18px rgba(35,40,94,.45)}
+.bolhas-prova{display:flex;justify-content:center;gap:clamp(14px,2.5vw,40px);margin-top:clamp(24px,5vh,56px);flex-wrap:wrap}
+.bp{width:clamp(150px,19vw,290px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;
+  background:radial-gradient(circle at 30% 25%, rgba(255,255,255,1) 0 12%, rgba(234,246,250,.95) 40%, rgba(191,230,241,.95) 100%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.9), 0 18px 40px rgba(35,40,94,.28)}
+.bp:nth-child(2){background:radial-gradient(circle at 30% 25%, #fff 0 12%, #FFE6A3 45%, var(--patinho) 100%)}
+.bp .n{font-family:var(--titulo);font-weight:700;font-size:clamp(48px,6.4vw,104px);line-height:.9}
+.bp .r{font-weight:700;font-size:clamp(13px,1.1vw,17px);margin-top:6px;max-width:14ch;line-height:1.25}
+.prova-nota{color:#fff;text-align:center;margin-top:22px;font-size:16px;text-shadow:0 1px 8px rgba(35,40,94,.6)}
+.prova .acoes{justify-content:center}
+.prova .btn-linha{background:#fff}
+@media (max-width:700px){
+  .bp{width:44vw}
+  .bp:nth-child(3){width:52vw}
+  .prova .acoes .btn{width:100%}
+}
+
+/* ============ CENA 5 · ONDE ============ */
+.onde{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(16px,4vw,56px)}
+.onde .fundo{position:absolute;inset:-12% 0 -12% 0}
+.onde .fundo img{width:100%;height:100%;object-fit:cover}
+.onde-cartao{position:relative;z-index:3;max-width:640px}
+@media (min-width:900px){.onde{justify-content:flex-end}}
+.onde h2{font-size:clamp(40px,5.6vw,86px)}
+.endereco{font-family:var(--titulo);font-weight:600;font-size:clamp(24px,2.6vw,38px);line-height:1.1;margin-top:12px;font-style:normal}
+.endereco .pin{display:inline-block;width:.7em;height:.7em;border-radius:50% 50% 50% 0;background:var(--melancia);transform:rotate(-45deg);margin-right:.25em;vertical-align:.05em}
+.onde-info{margin-top:16px;display:grid;gap:6px;font-size:17px}
+.onde .acoes{margin-top:20px}
+.link-bio{margin-top:22px;border-top:2px dashed rgba(35,40,94,.25);padding-top:16px;font-size:16px}
+.dominio{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;margin-top:6px;font-family:var(--titulo);font-weight:600;font-size:clamp(20px,2vw,28px)}
+.dominio .velho{text-decoration:line-through;text-decoration-color:var(--melancia);text-decoration-thickness:3px;opacity:.55;font-size:.75em}
+.dominio .novo{color:var(--mirtilo);border-bottom:4px solid var(--patinho)}
+.dominio .cursor{display:inline-block;width:3px;height:1em;background:var(--mirtilo);vertical-align:-.12em;margin-left:2px;animation:pisca 1s steps(1) infinite}
+@keyframes pisca{50%{opacity:0}}
+.link-bio small{display:block;margin-top:8px;opacity:.8;font-size:14px}
+
+/* ============ CENA 6 · MARCAR ============ */
+.marcar{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;display:flex;align-items:center;padding:clamp(24px,5vw,72px) clamp(16px,4vw,56px)}
+.marcar .fundo{position:absolute;inset:0}
+.marcar .fundo img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.marcar-cartao{position:relative;z-index:3;width:min(720px,100%)}
+@media (min-width:1100px){
+  .marcar-cartao{width:min(1020px,100%)}
+  .form{grid-template-columns:1fr 1fr;column-gap:32px;align-items:start}
+  .marcar h2{font-size:clamp(38px,4vw,60px)}
+}
+.marcar h2{font-size:clamp(38px,4.8vw,72px)}
+.marcar .lead{margin-top:10px}
+.form{margin-top:18px;display:grid;gap:14px}
+.form .col{display:grid;gap:14px}
+.form fieldset{border:0;margin:0;padding:0}
+.form legend,.form label.rot{font-weight:700;font-size:15px;margin-bottom:6px;display:block;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--mirtilo);background:#fff;font-weight:700;font-size:16px;cursor:pointer;user-select:none}
+.chip input:checked + span{background:var(--mirtilo);color:#fff}
+.chip input:focus-visible + span{outline:3px solid var(--patinho-esc);outline-offset:2px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form input[type=text]{width:100%;min-height:48px;border-radius:14px;border:2px solid var(--mirtilo);padding:0 14px;font:inherit;font-size:16px;background:#fff;color:var(--mirtilo)}
+.previa{background:#fff;border-radius:16px;border:2px dashed var(--agua);padding:12px 14px;font-size:15px;white-space:pre-wrap;min-height:84px}
+.previa-rot{font-weight:700;font-size:15px;margin-bottom:6px}
+.form .acoes{margin-top:4px}
+.aviso-demo{font-size:14px;opacity:.85}
+#porte-grupo[hidden]{display:none}
+@media (max-width:700px){
+  .marcar{align-items:flex-end;padding-top:38vh}
+  .marcar .fundo img{object-position:50% 20%}
+  .duas{grid-template-columns:1fr}
+  .form .acoes .btn{width:100%}
+}
+
+/* ============ PERGUNTAS ============ */
+.perguntas{padding:clamp(64px,10vw,120px) clamp(16px,4vw,56px);max-width:1000px;margin:0 auto}
+.perguntas h2{font-size:clamp(36px,4.4vw,64px)}
+.perguntas details{border-bottom:2px solid rgba(35,40,94,.15)}
+.perguntas summary{list-style:none;cursor:pointer;font-family:var(--titulo);font-weight:600;font-size:clamp(19px,1.8vw,24px);padding:18px 44px 18px 0;position:relative;min-height:44px}
+.perguntas summary::-webkit-details-marker{display:none}
+.perguntas summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--patinho);display:grid;place-items:center;font-size:22px;line-height:1}
+.perguntas details[open] summary::after{content:"–"}
+.perguntas details p{padding:0 0 18px;max-width:70ch}
+.perguntas .intro{margin-top:12px;margin-bottom:18px}
+
+/* ============ RODAPÉ ============ */
+.rodape{background:var(--mirtilo);color:#fff;padding:56px clamp(16px,4vw,56px) 110px}
+.rodape-grade{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;max-width:1240px;margin:0 auto}
+.rodape h2{font-size:28px}
+.rodape h3{font-size:18px;margin-bottom:8px}
+.rodape p,.rodape li{font-size:15px}
+.rodape ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rodape a{text-decoration-color:rgba(255,255,255,.5)}
+.privacidade,.creditos{max-width:1240px;margin:28px auto 0;font-size:13px;opacity:.85}
+.selo-linha{max-width:1240px;margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.feito-por{display:inline-flex;align-items:center;gap:12px;min-height:60px;color:inherit;text-decoration:none;font-size:15px;opacity:.9}
+.feito-por:hover,.feito-por:focus-visible{opacity:1}
+.feito-por:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.feito-por img{height:56px;width:auto;display:block}
+@media (max-width:800px){.rodape-grade{grid-template-columns:1fr}}
+
+/* WhatsApp fixo: fica acima da borda de baixo e respeita a barra do iPhone */
+.zap-fixo{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:40;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:var(--patinho);color:var(--mirtilo);font-family:var(--titulo);font-weight:600;text-decoration:none;border:2.5px solid var(--mirtilo);box-shadow:0 4px 0 var(--mirtilo)}
+.zap-fixo svg{width:22px;height:22px}
+.zap-fixo{transition:opacity .25s ease, visibility .25s}
+.zap-fixo.some{opacity:0;visibility:hidden}
+@media (max-width:700px){.zap-fixo{width:56px;height:56px;padding:0;justify-content:center}.zap-fixo .txt{display:none}.zap-fixo svg{width:26px;height:26px}}
+
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"LocalBusiness",
+      "additionalType":"https://schema.org/PetStore",
+      "name":"Ateliê Pata Feliz",
+      "description":"Banho e tosa de cães e gatos, com hora marcada, na Vila Aurora (SP). Desde 2019.",
+      "address":{"@type":"PostalAddress","streetAddress":"Rua do Lago, 45","addressLocality":"Vila Aurora","addressRegion":"SP","addressCountry":"BR"},
+      "telephone":"+55-11-96788-6969",
+      "foundingDate":"2019",
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"48","bestRating":"5"},
+      "makesOffer":[
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Banho e tosa para cães"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Tosa higiênica"}},
+        {"@type":"Offer","itemOffered":{"@type":"Service","name":"Banho e tosa para gatos"}}
+      ]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"Onde fica o Ateliê Pata Feliz?","acceptedAnswer":{"@type":"Answer","text":"Na Rua do Lago, 45, Vila Aurora (SP), pertinho do lago."}},
+        {"@type":"Question","name":"O ateliê atende cães e gatos?","acceptedAnswer":{"@type":"Answer","text":"Sim. Banho e tosa para cães e para gatos, e tosa higiênica."}},
+        {"@type":"Question","name":"Precisa marcar horário?","acceptedAnswer":{"@type":"Answer","text":"Sim. O atendimento é com hora marcada, pela agenda online ou pelo WhatsApp."}},
+        {"@type":"Question","name":"Quem cuida do meu animal?","acceptedAnswer":{"@type":"Answer","text":"A Marina, tosadora formada pelo Instituto Pet Estilo em 2018, que atende na Vila Aurora desde 2019."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="faixa" role="note">
+  <a href="https://nocodeiaww.com/?utm_source=atelie-pata-feliz&amp;utm_medium=faixa-modelo&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener" aria-label="Modelo de site com empresa fictícia, criado pela Nocodeia (abre o site da Nocodeia)">
+    <span>Modelo de site com empresa fictícia, criado pela</span>
+    <img src="img/nocodeia-selo.webp" alt="Nocodeia" width="71" height="26">
+  </a>
+  <span class="sep ilu-faixa" aria-hidden="true">|</span>
+  <span class="ilu-faixa">fotos ilustrativas</span>
+</div>
+
+<main>
+
+<!-- CENA 1 · ABERTURA -->
+<section id="inicio" class="abertura" aria-labelledby="titulo-principal">
+  <header class="topo">
+    <a class="marca" href="#inicio"><span class="pata" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="6" cy="9" rx="2.2" ry="2.8"/><ellipse cx="10" cy="5.5" rx="2.2" ry="2.8"/><ellipse cx="14" cy="5.5" rx="2.2" ry="2.8"/><ellipse cx="18" cy="9" rx="2.2" ry="2.8"/><path d="M12 11c-3.3 0-6 3.4-6 6.2 0 1.8 1.4 2.8 3 2.8 1.2 0 2-.6 3-.6s1.8.6 3 .6c1.6 0 3-1 3-2.8C18 14.4 15.3 11 12 11z"/></svg></span>Ateliê Pata Feliz</a>
+    <nav aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#onde">Onde fica</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="btn btn-sol" href="#marcar" data-evento="clique_marcar_topo">Marcar horário</a>
+  </header>
+
+  <div class="bolhas-topo" aria-hidden="true"></div>
+
+  <div class="abertura-conteudo">
+    <h1 id="titulo-principal">
+      <span class="h1-palavra"><span class="linha">Banho e tosa</span> <span class="linha">com carinho</span></span>
+      <span class="h1-resto">para cães e gatos, pertinho do lago: <strong>Ateliê Pata Feliz</strong>, na Vila Aurora</span>
+    </h1>
+    <p class="sub">Hora marcada na Rua do Lago, 45. Desde 2019, com a Marina, tosadora formada pelo Instituto Pet Estilo.</p>
+    <div class="acoes">
+      <a class="btn btn-sol" href="#marcar" data-evento="clique_marcar_abertura">Marcar horário</a>
+      <a class="btn btn-linha js-zap" href="#marcar" data-evento="clique_whatsapp_abertura">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+        Chamar no WhatsApp
+      </a>
+    </div>
+    <p class="prova-mini"><span class="estrelas" aria-hidden="true">★★★★★</span><b>4,9 no Google</b> com 48 avaliações <small>(Perfil do ateliê, 27/11/2026)</small></p>
+  </div>
+
+  <div class="abertura-foto" aria-hidden="true">
+    <img src="img/fotos/1617400284860-1a36cc70f088-w1800.webp" alt="" width="1800" height="1200">
+  </div>
+  <span class="ilu">imagem ilustrativa</span>
+</section>
+
+<!-- CENA 2 · ASSINATURA: PASSE O DEDO NA ESPUMA -->
+<section id="banho" class="espuma" aria-labelledby="titulo-banho">
+  <div class="camada antes" aria-hidden="true">
+    <img src="img/fotos/1617400284860-1a36cc70f088-w1800.webp" alt="" width="1800" height="1200" loading="lazy">
+  </div>
+  <div class="camada depois">
+    <img src="img/fotos/1789846958812-69b5ecfe3b6c-w1800.webp" alt="Poodle branco depois do banho, com laços vermelhos no pelo" width="1800" height="1200" loading="lazy">
+  </div>
+  <div class="linha-agua" aria-hidden="true"></div>
+  <div class="bolhas-cena" aria-hidden="true"></div>
+  <div class="espuma-texto">
+    <div class="cartao">
+      <div class="t1">
+        <h2 id="titulo-banho">Passe o dedo na espuma</h2>
+        <p>Role a página ou passe o dedo na foto: a espuma sai e aparece o jeito que cada um volta para casa.</p>
+        <span class="dica-dedo">Estoure as bolhas</span>
+      </div>
+      <figure class="t2">
+        <blockquote>“A Mel veio de laço novo, obrigada pela confiança, tutora!”</blockquote>
+        <figcaption>Legenda de um post do Instagram do ateliê. As fotos desta cena são ilustrativas.</figcaption>
+      </figure>
+    </div>
+  </div>
+  <span class="ilu">imagens ilustrativas</span>
+</section>
+
+<!-- CENA 3 · SERVIÇOS -->
+<section id="servicos" class="servicos" aria-labelledby="titulo-servicos">
+  <div class="trilha">
+    <div class="painel-abre">
+      <h2 id="titulo-servicos">Escolha o serviço</h2>
+      <p>Banho e tosa para cães e gatos, e tosa higiênica. Veja a duração e o preço de cada um.</p>
+      <span class="seta" aria-hidden="true">Role para ver os três</span>
+    </div>
+
+    <article class="painel" aria-labelledby="s1">
+      <div class="painel-foto">
+        <img src="img/fotos/1719464454959-9cf304ef4774-w1400.webp" alt="Cão branco pequeno sendo tosado com tesoura" width="1400" height="933" loading="lazy">
+        <span class="ilu">imagem ilustrativa</span>
+      </div>
+      <div class="painel-texto">
+        <span class="num">1 de 3</span>
+        <h3 id="s1">Banho e tosa para cães</h3>
+        <p>O banho e a tosa do seu cão, com hora marcada, no ateliê da Rua do Lago.</p>
+        <dl class="ficha">
+          <dt>Duração</dt><dd>de 1h30 a 3h, conforme o porte</dd>
+          <dt>Preço</dt><dd>de R$ 90 a R$ 160, conforme o porte</dd>
+        </dl>
+        <button class="btn btn-sol js-quero" type="button" data-servico="Banho e tosa para cães" data-animal="cão" data-evento="clique_servico_banho_tosa_caes">Quero este</button>
+      </div>
+    </article>
+
+    <article class="painel" aria-labelledby="s2">
+      <div class="painel-foto">
+        <img src="img/fotos/1601299583228-1a74f6152ba7-w1400.webp" style="object-position:78% 30%" alt="Cão branco pequeno de pelo curto" width="1400" height="933" loading="lazy">
+        <span class="ilu">imagem ilustrativa</span>
+      </div>
+      <div class="painel-texto">
+        <span class="num">2 de 3</span>
+        <h3 id="s2">Tosa higiênica</h3>
+        <p>A tosa das patas, da barriga e da região íntima, para o dia a dia ficar mais limpo entre um banho e outro.</p>
+        <dl class="ficha">
+          <dt>Duração</dt><dd>cerca de 40 minutos</dd>
+          <dt>Preço</dt><dd>R$ 55</dd>
+        </dl>
+        <button class="btn btn-sol js-quero" type="button" data-servico="Tosa higiênica" data-evento="clique_servico_tosa_higienica">Quero este</button>
+      </div>
+    </article>
+
+    <article class="painel" aria-labelledby="s3">
+      <div class="painel-foto">
+        <img src="img/fotos/1547565527-389ccd19e85b-w1400.webp" alt="Filhote de gato laranja enrolado numa toalha branca" width="1400" height="934" loading="lazy">
+        <span class="ilu">imagem ilustrativa</span>
+      </div>
+      <div class="painel-texto">
+        <span class="num">3 de 3</span>
+        <h3 id="s3">Banho e tosa para gatos</h3>
+        <p>Gato também tem vez no ateliê: banho e tosa com hora marcada.</p>
+        <dl class="ficha">
+          <dt>Duração</dt><dd>cerca de 1h30</dd>
+          <dt>Preço</dt><dd>R$ 130</dd>
+        </dl>
+        <button class="btn btn-sol js-quero" type="button" data-servico="Banho e tosa para gatos" data-animal="gato" data-evento="clique_servico_banho_tosa_gatos">Quero este</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- CENA 4 · PROVA EM BOLHAS -->
+<section id="avaliacoes" class="prova" aria-labelledby="titulo-prova">
+  <div class="fundo" aria-hidden="true">
+    <img src="img/fotos/1652900186700-1266fdafd5a7-w1800.webp" alt="" width="1800" height="1200" loading="lazy">
+  </div>
+  <div class="prova-conteudo">
+    <h2 id="titulo-prova">Quem já trouxe, conta</h2>
+    <div class="bolhas-prova">
+      <div class="bp"><span class="n" data-conta="4.9" data-casas="1">4,9</span><span class="r">nota no Google</span></div>
+      <div class="bp"><span class="n" data-conta="48">48</span><span class="r">avaliações de tutores</span></div>
+      <div class="bp"><span class="n" data-conta="2019" data-de="2000">2019</span><span class="r">no bairro desde</span></div>
+    </div>
+    <p class="prova-nota">A Marina é tosadora formada pelo Instituto Pet Estilo (2018). Números do Perfil do ateliê no Google, vistos em 27/11/2026.</p>
+    <div class="acoes">
+      <a class="btn btn-sol" aria-disabled="true" title="Botão de exemplo" data-evento="clique_ver_avaliacoes">Ler as avaliações no Google</a>
+      <a class="btn btn-linha" aria-disabled="true" title="Botão de exemplo" data-evento="clique_deixar_avaliacao">Já veio? Deixe a sua avaliação</a>
+    </div>
+  </div>
+  <span class="ilu">imagem ilustrativa</span>
+</section>
+
+<!-- CENA 5 · PERTINHO DO LAGO -->
+<section id="onde" class="onde" aria-labelledby="titulo-onde">
+  <div class="fundo" aria-hidden="true">
+    <img src="img/fotos/1599895417673-3c8bece3820b-w1800.webp" alt="" width="1800" height="1350" loading="lazy">
+  </div>
+  <div class="onde-cartao cartao">
+    <h2 id="titulo-onde">Pertinho do lago</h2>
+    <address class="endereco"><span class="pin" aria-hidden="true"></span>Rua do Lago, 45, Vila Aurora (SP)</address>
+    <div class="onde-info">
+      <p><b>Horário:</b> de terça a sábado, das 9h às 18h.</p>
+      <p><b>Telefone e WhatsApp:</b> (11) 96788-6969</p>
+    </div>
+    <div class="acoes">
+      <a class="btn btn-sol" aria-disabled="true" title="Botão de exemplo" data-evento="clique_como_chegar">Como chegar</a>
+      <a class="btn btn-linha" href="tel:+5511967886969" data-evento="clique_ligar">Ligar</a>
+    </div>
+  </div>
+  <span class="ilu">imagem ilustrativa</span>
+</section>
+
+<!-- CENA 6 · MARCAR HORÁRIO -->
+<section id="marcar" class="marcar" aria-labelledby="titulo-marcar">
+  <div class="fundo" aria-hidden="true">
+    <img src="img/fotos/1599133718175-9c39750b8f2a-w1800.webp" alt="" width="1800" height="1200" loading="lazy">
+  </div>
+  <div class="marcar-cartao cartao">
+    <h2 id="titulo-marcar">Marque o banho</h2>
+    <p class="lead">Escolha aqui e a mensagem sai pronta no WhatsApp. Se preferir, use a agenda online do ateliê.</p>
+    <form class="form" id="form-marcar" novalidate>
+      <div class="col">
+      <fieldset>
+        <legend>Quem vem?</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="animal" value="cão" checked><span>Cão</span></label>
+          <label class="chip"><input type="radio" name="animal" value="gato"><span>Gato</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Serviço</legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="servico" value="Banho e tosa para cães"><span>Banho e tosa (cães)</span></label>
+          <label class="chip"><input type="checkbox" name="servico" value="Tosa higiênica"><span>Tosa higiênica</span></label>
+          <label class="chip"><input type="checkbox" name="servico" value="Banho e tosa para gatos"><span>Banho e tosa (gatos)</span></label>
+        </div>
+      </fieldset>
+      <fieldset id="porte-grupo">
+        <legend>Porte</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="porte" value="pequeno"><span>Pequeno</span></label>
+          <label class="chip"><input type="radio" name="porte" value="médio"><span>Médio</span></label>
+          <label class="chip"><input type="radio" name="porte" value="grande"><span>Grande</span></label>
+        </div>
+      </fieldset>
+      </div>
+      <div class="col">
+      <div class="duas">
+        <div><label class="rot" for="f-pet">Nome do pet</label><input type="text" id="f-pet" name="pet" autocomplete="off" placeholder="Ex.: Mel"></div>
+        <div><label class="rot" for="f-dia">Dia e horário que prefere</label><input type="text" id="f-dia" name="dia" autocomplete="off" placeholder="Ex.: sábado de manhã"></div>
+      </div>
+      <div><label class="rot" for="f-nome">Seu nome</label><input type="text" id="f-nome" name="nome" autocomplete="given-name" placeholder="Como a Marina te chama"></div>
+      <div>
+        <p class="previa-rot" id="previa-rot">A mensagem que vai sair:</p>
+        <div class="previa" id="previa" aria-live="polite" aria-labelledby="previa-rot"></div>
+      </div>
+      <div class="acoes">
+        <button class="btn btn-sol" type="submit" data-evento="clique_whatsapp_mensagem_pronta">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+        <a class="btn btn-linha" aria-disabled="true" title="Botão de exemplo" data-evento="clique_agenda_online">Agendar na agenda online</a>
+        <button class="btn btn-linha" type="reset" data-evento="clique_limpar">Limpar</button>
+      </div>
+      <p class="aviso-demo">Neste modelo nada é gravado: a mensagem abre no WhatsApp da Nocodeia.</p>
+      </div>
+    </form>
+  </div>
+  <span class="ilu">imagem ilustrativa</span>
+</section>
+
+<!-- PERGUNTAS E RESPOSTAS -->
+<section id="perguntas" class="perguntas" aria-labelledby="titulo-perguntas">
+  <h2 id="titulo-perguntas">Perguntas de quem vai trazer o pet</h2>
+  <p class="intro">Respostas curtas para as dúvidas de quem vai trazer o pet pela primeira vez.</p>
+  <details><summary>Onde fica o Ateliê Pata Feliz?</summary><p>Na Rua do Lago, 45, Vila Aurora (SP), pertinho do lago.</p></details>
+  <details><summary>O ateliê atende cães e gatos?</summary><p>Sim. Banho e tosa para cães e para gatos, e tosa higiênica.</p></details>
+  <details><summary>Precisa marcar horário?</summary><p>Sim. O atendimento é com hora marcada, pela agenda online ou pelo WhatsApp, com a mensagem pronta logo acima.</p></details>
+  <details><summary>Qual é o horário?</summary><p>De terça a sábado, das 9h às 18h.</p></details>
+  <details><summary>Quanto custa o banho e a tosa?</summary><p>Banho e tosa para cães: de R$ 90 (porte pequeno) a R$ 160 (porte grande). Tosa higiênica: R$ 55. Banho e tosa para gatos: R$ 130. Pelo muito embolado pode pedir um tempo a mais, e o valor sai junto com a confirmação do horário.</p></details>
+  <details><summary>Quem cuida do meu animal?</summary><p>A Marina, tosadora formada pelo Instituto Pet Estilo em 2018, que atende na Vila Aurora desde 2019.</p></details>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div>
+      <h2>Ateliê Pata Feliz</h2>
+      <p>Banho e tosa com carinho para cães e gatos, pertinho do lago, na Vila Aurora (SP). Desde 2019.</p>
+    </div>
+    <div>
+      <h3>Onde e quando</h3>
+      <ul>
+        <li>Rua do Lago, 45, Vila Aurora (SP)</li>
+        <li>(11) 96788-6969</li>
+        <li>Terça a sábado, das 9h às 18h</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Siga</h3>
+      <ul>
+        <li><a aria-disabled="true" title="Botão de exemplo" data-evento="clique_instagram">Instagram @marina.patafeliz</a></li>
+        <li><a href="#marcar">Marcar horário</a></li>
+        <li><a href="#perguntas">Perguntas e respostas</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="privacidade"><b>Privacidade.</b> Este é um modelo de site com empresa fictícia, criado pela Nocodeia. Ele não grava nada do que você digita, não usa cookies e não tem ferramentas de medição ligadas. Num site de cliente, entram o aviso de cookies, com aceitar e recusar, e a política de privacidade.</p>
+  <p class="creditos"><b>Fotos ilustrativas</b> (Unsplash), não são do ateliê: Darren Richardson, Helena Lopes, Buddy AN, or edri, Dan Wayman, Benoît Deschasaux, Josh Levey e Rebecca Campbell.</p>
+  <div class="selo-linha">
+    <span>© Ateliê Pata Feliz</span>
+    <a class="feito-por" href="https://nocodeiaww.com/?utm_source=atelie-pata-feliz&amp;utm_medium=selo-rodape&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener" aria-label="Site criado por Nocodeia (abre o site da Nocodeia)">
+      <span>Site criado por</span>
+      <img src="img/nocodeia-selo.webp" alt="Nocodeia" width="153" height="56" loading="lazy">
+    </a>
+  </div>
+</footer>
+
+<a class="zap-fixo js-zap" href="#marcar" data-evento="clique_whatsapp_fixo" aria-label="Chamar o ateliê no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+  <span class="txt">WhatsApp</span>
+</a>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script defer>
+/* Modelo de site: o WhatsApp é o da Nocodeia. */
+const WHATSAPP = "5511967886969";
+
+window.addEventListener("DOMContentLoaded", () => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const zapLink = (txt) => "https://wa.me/" + WHATSAPP +"?text=" + encodeURIComponent(txt);
+
+  /* ---------- Links de WhatsApp (funcionam com ou sem movimento) ---------- */
+  const msgSimples = "Olá, Ateliê Pata Feliz! Vim pelo site e quero marcar um horário.";
+  $$(".js-zap").forEach(a => { a.href = zapLink(msgSimples); a.target = "_blank"; a.rel = "noopener"; });
+
+  /* ---------- Montador da mensagem (formulário desligado: nada é gravado) ---------- */
+  const form = $("#form-marcar"), previa = $("#previa"), porte = $("#porte-grupo");
+  function montar() {
+    const fd = new FormData(form);
+    const animal = fd.get("animal") || "cão";
+    porte.hidden = animal !== "cão";
+    const servicos = fd.getAll("servico");
+    const linhas = ["Olá, Ateliê Pata Feliz! Quero marcar um horário."];
+    const pet = (fd.get("pet") || "").trim();
+    linhas.push("Pet: " + (pet ? pet + " (" + animal + ")" : animal));
+    if (animal === "cão" && fd.get("porte")) linhas.push("Porte: " + fd.get("porte"));
+    linhas.push("Serviço: " + (servicos.length ? servicos.join(", ") : "quero ajuda para escolher"));
+    const dia = (fd.get("dia") || "").trim(); if (dia) linhas.push("Prefiro: " + dia);
+    const nome = (fd.get("nome") || "").trim(); if (nome) linhas.push("Meu nome: " + nome);
+    previa.textContent = linhas.join("\n");
+    return previa.textContent;
+  }
+  form.addEventListener("input", montar);
+  form.addEventListener("change", montar);
+  form.addEventListener("reset", () => setTimeout(montar, 0));
+  form.addEventListener("submit", e => { e.preventDefault(); window.open(zapLink(montar()), "_blank", "noopener"); });
+  montar();
+
+  $$(".js-quero").forEach(b => b.addEventListener("click", () => {
+    const s = b.dataset.servico;
+    $$('input[name="servico"]').forEach(i => { if (i.value === s) i.checked = true; });
+    if (b.dataset.animal) $$('input[name="animal"]').forEach(i => { i.checked = i.value === b.dataset.animal; });
+    montar();
+    const alvo = $("#marcar");
+    if (window.__lenis) window.__lenis.scrollTo(alvo, { offset: 0 }); else alvo.scrollIntoView();
+    setTimeout(() => $("#f-pet").focus({ preventScroll: true }), 900);
+  }));
+
+  /* o botão fixo some enquanto o montador está na tela */
+  const zf = $(".zap-fixo");
+  /* e também no rodapé, para não cobrir o selo */
+  if ("IntersectionObserver" in window) {
+    const vistos = new Set();
+    const io = new IntersectionObserver(es => {
+      es.forEach(e => e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target));
+      zf.classList.toggle("some", vistos.size > 0);
+    }, { threshold: .15 });
+    io.observe($("#marcar")); io.observe($(".rodape"));
+  }
+
+  /* ---------- Movimento ---------- */
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !window.gsap || !window.ScrollTrigger) return;
+  document.documentElement.classList.add("has-motion");
+  gsap.registerPlugin(ScrollTrigger);
+  const celular = innerWidth < 768;
+  const fino = matchMedia("(pointer: fine)").matches;
+
+  const lenis = new Lenis({ lerp: 0.08, smoothWheel: true, wheelMultiplier: 0.9, anchors: true });
+  window.__lenis = lenis;
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+
+  // gerador fixo (as bolhas saem sempre no mesmo lugar)
+  let semente = 7;
+  const rnd = () => { semente = (semente * 9301 + 49297) % 233280; return semente / 233280; };
+
+  /* CENA 1 · abertura: bolhas sobem; a palavra vira janela para o banho */
+  const bt = $(".bolhas-topo");
+  for (let i = 0; i < (celular ? 9 : 16); i++) {
+    const b = document.createElement("span"); b.className = "bolha";
+    const t = (celular ? 26 : 34) + rnd() * (celular ? 70 : 120);
+    Object.assign(b.style, { width: t + "px", height: t + "px", left: (rnd() * 96) + "%", top: (18 + rnd() * 78) + "%" });
+    bt.appendChild(b);
+  }
+  gsap.from(".bolhas-topo .bolha", { y: () => 140 + rnd() * 200, autoAlpha: 0, scale: .4, duration: 1.6, ease: "power3.out", stagger: .06 });
+  gsap.to(".bolhas-topo .bolha", { y: "-=24", duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1, stagger: { each: .25, from: "random" }, delay: 1.6 });
+  gsap.fromTo(".h1-palavra", { backgroundPosition: "50% 60%" }, { backgroundPosition: "50% 22%", duration: 2.6, ease: "power2.out" });
+
+  const abre = gsap.timeline({ scrollTrigger: { trigger: ".abertura", start: "top top", end: () => "+=" + innerHeight * (celular ? .6 : .9), scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });
+  abre.to([".h1-resto", ".abertura .sub", ".abertura .acoes", ".prova-mini", ".topo"], { autoAlpha: 0, y: -30, duration: .3, ease: "none" }, 0)
+      .to(".h1-palavra", { scale: celular ? 5 : 7, transformOrigin: "30% 55%", ease: "none", duration: 1 }, 0)
+      .to(".bolhas-topo", { autoAlpha: 0, duration: .3, ease: "none" }, .1)
+      .fromTo(".abertura-foto", { autoAlpha: 0, scale: 1.25 }, { autoAlpha: 1, scale: 1, duration: .55, ease: "none" }, .4)
+      .to(".h1-palavra", { autoAlpha: 0, duration: .25, ease: "none" }, .75);
+
+  /* CENA 2 · assinatura: a água enxágua a espuma */
+  const cena = $(".espuma"), bc = $(".bolhas-cena");
+  const n = celular ? 34 : 58, bolhas = [];
+  for (let i = 0; i < n; i++) {
+    const o = document.createElement("span"), d = document.createElement("span");
+    const t = (celular ? 44 : 60) + rnd() * (celular ? 90 : 170);
+    const y = 8 + Math.pow(rnd(), .6) * 86;              // mais espuma embaixo
+    Object.assign(o.style, { position: "absolute", width: t + "px", height: t + "px", left: (rnd() * 100 - 6) + "%", top: y + "%" });
+    d.className = "bolha"; Object.assign(d.style, { position: "absolute", inset: 0 });
+    o.appendChild(d); bc.appendChild(o); bolhas.push({ o, d, y });
+  }
+  bolhas.sort((a, b) => a.y - b.y);                       // a água chega primeiro nas de cima
+  const ordem = bolhas.map(b => b.o);
+  const tl = gsap.timeline({ scrollTrigger: { trigger: cena, start: "top top", end: () => "+=" + innerHeight * (celular ? 1.1 : 1.5), scrub: 1.1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });
+  tl.fromTo(".espuma .depois", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", ease: "none", duration: 1 }, .1)
+    .fromTo(".linha-agua", { y: -64 }, { y: () => cena.offsetHeight + 10, ease: "none", duration: 1 }, .1)
+    .to(".linha-agua", { autoAlpha: 0, duration: .05, ease: "none" }, 1.08)
+    .to(ordem, { y: () => -(innerHeight * (.35 + rnd() * .5)), scale: 1.35, autoAlpha: 0, ease: "power1.in", duration: .32, stagger: .7 / ordem.length }, .1)
+    .to(".espuma .t1", { autoAlpha: 0, y: -16, duration: .15, ease: "none" }, .62)
+    .fromTo(".espuma .t2", { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, duration: .2, ease: "none" }, .78);
+
+  // estourar com o dedo ou o mouse
+  let pedido = false, px = 0, py = 0;
+  function estoura() {
+    pedido = false;
+    bolhas.forEach(b => {
+      if (b.estourada) return;
+      const r = b.d.getBoundingClientRect(); if (!r.width) return;
+      const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      if (Math.hypot(px - cx, py - cy) < r.width / 2 + 18) {
+        b.estourada = true;
+        gsap.to(b.d, { scale: 1.5, autoAlpha: 0, duration: .28, ease: "power2.out" });
+      }
+    });
+  }
+  cena.addEventListener("pointermove", e => { px = e.clientX; py = e.clientY; if (!pedido) { pedido = true; requestAnimationFrame(estoura); } }, { passive: true });
+  cena.addEventListener("pointerdown", e => { px = e.clientX; py = e.clientY; estoura(); }, { passive: true });
+
+  /* CENA 3 · serviços: galeria que anda para o lado */
+  const trilha = $(".trilha");
+  const anda = () => trilha.scrollWidth - innerWidth;
+  const corre = gsap.to(trilha, { x: () => -anda(), ease: "none",
+    scrollTrigger: { trigger: ".servicos", start: "top top", end: () => "+=" + anda(), scrub: 1, pin: true, anticipatePin: 1, invalidateOnRefresh: true } });
+  $$(".painel").forEach(p => {
+    gsap.fromTo(p.querySelector(".painel-foto img"), { scale: 1.18 }, { scale: 1, ease: "none",
+      scrollTrigger: { trigger: p, containerAnimation: corre, start: "left right", end: "left left", scrub: true } });
+  });
+
+  /* CENA 4 · prova: as bolhas crescem e os números contam */
+  gsap.fromTo(".bp", { scale: .55, y: 90, autoAlpha: 0 }, { scale: 1, y: 0, autoAlpha: 1, ease: "none", stagger: .15,
+    scrollTrigger: { trigger: ".prova", start: "top 75%", end: "top 15%", scrub: 1 } });
+  $$(".bp .n").forEach(el => {
+    const fim = parseFloat(el.dataset.conta), de = parseFloat(el.dataset.de || 0), casas = +(el.dataset.casas || 0);
+    const o = { v: de };
+    gsap.to(o, { v: fim, duration: 1.6, ease: "power2.out",
+      scrollTrigger: { trigger: ".prova", start: "top 45%", once: true },
+      onUpdate: () => { el.textContent = o.v.toFixed(casas).replace(".", ","); } });
+  });
+  gsap.fromTo(".prova .fundo img", { scale: 1.15 }, { scale: 1, ease: "none", scrollTrigger: { trigger: ".prova", start: "top bottom", end: "bottom top", scrub: true } });
+
+  /* CENA 5 · onde: a foto anda devagar */
+  gsap.fromTo(".onde .fundo", { yPercent: -8 }, { yPercent: 8, ease: "none", scrollTrigger: { trigger: ".onde", start: "top bottom", end: "bottom top", scrub: 1 } });
+  gsap.from(".onde-cartao", { y: 60, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".onde", start: "top 60%", once: true } });
+
+  /* CENA 6 · marcar */
+  gsap.from(".marcar-cartao", { y: 60, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".marcar", start: "top 60%", once: true } });
+
+  document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+  addEventListener("load", () => ScrollTrigger.refresh());
+});
+</script>
+</body>
+</html>

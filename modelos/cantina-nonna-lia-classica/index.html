@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cantina Nonna Lia | Cantina italiana de bairro em Vila Aurora, desde 1998</title>
+<meta name="description" content="Cantina Nonna Lia, cantina italiana de bairro em Vila Aurora (SP), com massa aberta à mão desde 1998. Pizzas, massas e lasanha de terça a domingo, das 18h às 23h, na Av. dos Imigrantes, 880. Reserve a mesa ou peça para casa. Modelo de site criado pela Nocodeia (empresa fictícia).">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2A0C12">
+<!-- Modelo de site da Nocodeia: empresa fictícia. Fotos: banco Unsplash, todas marcadas "imagem ilustrativa".
+     Fontes das fotos (fotógrafos no Unsplash): Emanuel Ekström, Benjamin Chambon, Zhanna Khachatryan, Mattia Golinucci, Giusi Borrasi, Karen Sewell,
+     stephan de Maranthi, Jennifer Pallian, joe boshra, Gabriella Clare Marino, Jessie Maxwell. -->
+
+<link rel="preload" as="image" href="img/fotos/1709429790175-b02bb1b19207-w1600.webp">
+<link rel="stylesheet" href="fontes/dm-serif-display/fonte.css">
+<link rel="stylesheet" href="fontes/bricolage-grotesque/fonte.css">
+<style>
+:root{
+  --vinho:#2A0C12; --vinho-2:#4B1A22; --farinha:#F2E6CF; --tomate:#C0432B; --oliva:#8E9A4E;
+  --papel:#FBF4E6; --tinta:#2A0C12;
+  --titulo:'DM Serif Display', Georgia, serif;
+  --texto:'Bricolage Grotesque', 'Segoe UI', Arial, sans-serif;
+  --faixa:36px; --topo:64px; --margem:clamp(16px,5vw,72px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--vinho);color:var(--farinha);font-family:var(--texto);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.04;margin:0;letter-spacing:-.005em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--oliva);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ilustr{position:absolute;right:12px;bottom:12px;z-index:3;font:600 12px/1 var(--texto);background:rgba(42,12,18,.82);color:var(--farinha);padding:6px 10px;border-radius:99px;pointer-events:none}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;border-radius:999px;font:600 17px/1.1 var(--texto);text-decoration:none;border:2px solid var(--farinha);cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn-cheio{background:var(--farinha);color:var(--vinho)}
+.btn-cheio:hover{background:#fff}
+.btn-linha{background:transparent;color:var(--farinha)}
+.btn-linha:hover{background:rgba(242,230,207,.12)}
+.btn-vinho{background:var(--vinho);color:var(--farinha);border-color:var(--vinho)}
+.btn-vinho:hover{background:var(--vinho-2)}
+.btn-vinho-linha{background:transparent;color:var(--vinho);border-color:var(--vinho)}
+
+/* faixa do modelo e topo */
+.faixa{position:fixed;inset:0 0 auto 0;height:var(--faixa);z-index:60;background:#170609;display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;border-bottom:1px solid rgba(242,230,207,.12)}
+.faixa a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--farinha);min-height:36px}
+.faixa img{height:26px;width:auto}
+.faixa .aviso{opacity:.75}
+@media (max-width:520px){.faixa .aviso{display:none}}
+@media (max-width:400px){.faixa{font-size:11px;line-height:1.15;padding:0 10px}.faixa a{text-align:right}}
+.topo{position:fixed;top:var(--faixa);left:0;right:0;height:var(--topo);z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--margem);transition:background .3s}
+.topo.cheio{background:rgba(42,12,18,.94)}
+.marca{text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.marca b{font:400 22px/1 var(--titulo)}
+.marca small{font-size:12.5px;opacity:.8;margin-top:3px}
+.topo nav{display:flex;gap:26px;margin-left:auto}
+.topo nav a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9;padding:10px 0}
+.topo nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.topo .btn{min-height:44px;padding:10px 20px;font-size:15px}
+@media (max-width:860px){.topo nav{display:none}.marca b{font-size:19px}}
+
+/* CENA 1 · abertura: a palavra recortando a foto */
+main{padding-top:var(--faixa)}
+.abertura{position:relative;height:calc(100vh - var(--faixa));height:calc(100svh - var(--faixa));min-height:560px;overflow:hidden;display:flex;flex-direction:column}
+.ab-foto{position:absolute;inset:0}
+.ab-foto img{width:100%;height:100%;object-fit:cover;object-position:62% 55%;transform-origin:60% 100%;transform:translateY(-18%) scale(1.3)}
+.ab-palco{position:relative;flex:1 1 auto;min-height:150px;margin-top:var(--topo);container-type:size}
+.ab-teto{position:absolute;left:0;right:0;top:0;height:calc(var(--topo) + 2px);background:var(--vinho);z-index:1}
+.ab-stencil{position:absolute;left:0;top:0;width:100%;height:calc(100% + 2px);will-change:transform}
+.ab-stencil text{font-family:var(--titulo);font-size:min(31vw,42vh);font-size:min(31vw,82cqh);letter-spacing:-.02em}
+.ab-texto{position:relative;background:var(--vinho);padding:8px var(--margem) clamp(22px,4vh,44px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 56px;align-items:end}
+.ab-texto h1{font-size:clamp(40px,4.6vw,70px);max-width:15.5em}
+.ab-sub{font-size:clamp(17px,1.35vw,20px);max-width:34em;margin:0 0 20px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.ab-cardapio{display:inline-block;margin-top:14px;font-size:15px;font-weight:600;text-underline-offset:4px}
+@media (max-width:860px){
+  .ab-texto{grid-template-columns:1fr;gap:12px}
+  .ab-texto h1{font-size:clamp(40px,10.4vw,46px)}
+  .ab-stencil text{font-size:33vw;font-size:min(33vw,82cqh)}
+  .ab-sub{margin-bottom:14px;font-size:16px}
+  .botoes .btn{flex:1 1 140px;padding:12px 14px;white-space:nowrap;font-size:16px}
+}
+@media (max-height:520px) and (min-width:600px){
+  .abertura{min-height:0}
+  .ab-palco{min-height:70px}
+  .ab-stencil text{font-size:min(24vw,30vh)}
+  .ab-texto{grid-template-columns:1.3fr 1fr;padding-bottom:14px}
+  .ab-texto h1{font-size:clamp(26px,3.4vw,34px)}
+  .ab-sub{font-size:15px;margin-bottom:10px}
+  .ab-cardapio{display:none}
+  .abertura .ilustr{top:calc(var(--topo) + 8px);bottom:auto}
+}
+@media (max-width:380px){.faixa .aviso{display:none}.marca small{display:none}.topo .btn{padding:8px 14px}}
+@media (max-width:380px) and (max-height:700px){
+  .ab-palco{min-height:56px}
+  .ab-sub{font-size:15px;margin-bottom:10px}
+  .ab-texto{gap:8px;padding-bottom:14px}
+  .ab-cardapio{display:none}
+  .abertura .ilustr{top:calc(var(--topo) + 4px);bottom:auto;right:6px;font-size:10px;padding:4px 7px}
+}
+
+/* cabeçalho de seção */
+.cab{padding:0 var(--margem)}
+.cab h2{font-size:clamp(36px,5vw,76px);max-width:14em}
+.cab p{max-width:36em;font-size:clamp(17px,1.3vw,20px);opacity:.92;margin-top:14px}
+.mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w{display:inline-block}
+
+/* CENA 2 · a lasanha em camadas (assinatura) */
+.lasanha{position:relative;background:var(--vinho)}
+.las-fixa{position:relative;min-height:100vh;padding:calc(var(--faixa) + var(--topo) + 24px) 0 48px;display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:28px 40px;overflow:hidden}
+.las-fixa .cab{grid-column:1 / -1}
+.las-fixa .cab h2{font-size:clamp(34px,4.4vw,66px)}
+.capitulos{list-style:none;margin:0;padding:0 0 0 var(--margem);display:flex;flex-direction:column;justify-content:flex-end;gap:14px;counter-reset:cap}
+.capitulos li{border-top:1px solid rgba(242,230,207,.22);padding-top:10px;transition:opacity .35s}
+.capitulos .quando{display:block;font:400 26px/1 var(--titulo);color:var(--farinha)}
+.capitulos .quando::before{counter-increment:cap;content:"camada " counter(cap) ". ";font:600 13px var(--texto);color:var(--oliva);margin-right:4px;vertical-align:middle}
+.capitulos p{margin:6px 0 0;font-size:16px;max-width:30em;opacity:.9}
+.pilha{position:relative;align-self:end;display:flex;flex-direction:column-reverse;gap:4px;padding-right:0}
+.pilha .camada{border-radius:6px 0 0 6px}
+.camada{position:relative;height:clamp(56px,10.5vh,116px);border-radius:6px;background-size:cover;background-position:center;box-shadow:inset 0 -10px 18px rgba(0,0,0,.35),inset 0 6px 10px rgba(255,255,255,.08)}
+.camada span{position:absolute;left:14px;top:50%;transform:translateY(-50%);font:600 13px/1 var(--texto);background:rgba(42,12,18,.78);padding:6px 10px;border-radius:99px}
+.c-massa{background-image:url("img/fotos/1625407406725-201fad3682b1-w1400.webp");background-position:center 40%}
+.c-molho{background-image:url("img/fotos/1752627559682-9b7f0f0ded4e-w1400.webp")}
+.c-ragu{background-image:url("img/fotos/1524257062421-04872383ea43-w1400.webp");background-position:80% 62%}
+.c-massa2{background-image:url("img/fotos/1606091484089-089fa86fad4f-w1400.webp")}
+.c-gratinado{background-image:url("img/fotos/1792354395730-901f4255c402-w1400.webp");background-position:center 38%}
+.pilha .ilustr{position:static;align-self:flex-end;margin-bottom:6px}
+.las-fatia{position:relative;margin:0;height:86vh;min-height:420px;grid-column:1 / -1}
+.las-fatia img{width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.las-fatia figcaption{position:absolute;left:var(--margem);bottom:clamp(24px,7vh,72px);max-width:min(640px,86vw);z-index:2}
+.las-fatia figcaption h3{font-size:clamp(34px,4.6vw,68px)}
+.las-fatia figcaption p{font-size:clamp(17px,1.4vw,21px);margin-top:12px}
+.las-fatia::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(42,12,18,.92) 0%,rgba(42,12,18,.35) 45%,rgba(42,12,18,0) 70%)}
+html.has-motion .las-fatia{position:absolute;inset:0;height:auto;min-height:0;z-index:4;clip-path:inset(100% 0% 0% 0%);-webkit-clip-path:inset(100% 0% 0% 0%)}
+@media (max-width:860px){
+  .las-fixa{grid-template-columns:1fr;grid-template-rows:auto auto 1fr;gap:18px;padding-bottom:28px}
+  .capitulos{padding:0 var(--margem)}
+  .pilha{padding:0}
+  .camada{border-radius:0;height:clamp(48px,8vh,72px)}
+  .las-fixa .cab p{display:none}
+  html.has-motion .capitulos{position:relative;min-height:132px;display:block}
+  html.has-motion .capitulos li{position:absolute;left:var(--margem);right:var(--margem);top:0}
+}
+
+/* CENA 3 · a massa aberta à mão (galeria horizontal) */
+.massa{position:relative;background:#1E080C;overflow:hidden}
+.trilho{display:flex;height:100vh;height:100svh;overflow-x:auto;scroll-snap-type:x mandatory}
+html.has-motion .trilho{overflow:visible;scroll-snap-type:none;width:max-content}
+.quadro{position:relative;flex:0 0 auto;width:72vw;height:100%;scroll-snap-align:start;overflow:hidden}
+.quadro img{width:100%;height:100%;object-fit:cover}
+.quadro::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(30,8,12,.88) 0%,rgba(30,8,12,0) 46%)}
+.quadro .leg{position:absolute;left:clamp(20px,3vw,48px);bottom:clamp(28px,8vh,80px);z-index:2;max-width:22em}
+.quadro .leg b{display:block;font:400 clamp(32px,4vw,60px)/1.02 var(--titulo)}
+.quadro .leg span{display:block;margin-top:10px;font-size:17px;opacity:.92}
+.quadro-texto{width:min(560px,86vw);display:flex;flex-direction:column;justify-content:center;padding:calc(var(--faixa) + var(--topo)) var(--margem) 40px;background:#1E080C}
+.quadro-texto::after{display:none}
+.quadro-texto h2{font-size:clamp(40px,5vw,78px)}
+.quadro-texto p{margin-top:18px;font-size:18px;opacity:.92}
+.quadro-texto .nota{font-size:15px;opacity:.75;border-left:3px solid var(--tomate);padding-left:12px}
+.quadro-fim{width:min(620px,92vw);background:var(--vinho-2)}
+.quadro-fim::after{display:none}
+.quadro-fim .leg{position:static;padding:calc(var(--faixa) + var(--topo)) var(--margem) 40px;height:100%;display:flex;flex-direction:column;justify-content:center;max-width:none}
+.quadro-fim .botoes{margin-top:22px}
+@media (max-width:860px){.quadro{width:100vw}.quadro-texto,.quadro-fim{width:100vw}.quadro .leg{bottom:104px}.quadro-fim .leg{padding-bottom:110px}}
+
+/* CENA 4 · a comanda */
+.comanda-cena{position:relative;min-height:100vh;padding:calc(var(--faixa) + var(--topo) + 20px) var(--margem) 56px;display:flex;align-items:center;justify-content:flex-end;overflow:hidden}
+.cm-fundo{position:absolute;inset:0}
+.cm-fundo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.cm-fundo img.fora{opacity:0}
+.cm-fundo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,12,18,.15) 0%,rgba(42,12,18,.55) 55%,rgba(42,12,18,.85) 100%)}
+.cm-chamada{position:absolute;left:var(--margem);top:calc(var(--faixa) + var(--topo) + 28px);z-index:2;width:min(44vw,640px)}
+.cm-chamada h2{font-size:clamp(40px,5.4vw,84px);text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.comanda{position:relative;z-index:3;width:min(470px,100%);background:var(--papel);color:var(--tinta);border-radius:4px 4px 0 0;padding:28px 26px 22px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.comanda::before{content:"";position:absolute;left:0;right:0;top:-9px;height:10px;background:radial-gradient(circle at 7px 10px,var(--papel) 6px,transparent 6.5px) 0 0/14px 10px repeat-x}
+.cm-topo{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--tinta);padding-bottom:10px;margin-bottom:14px}
+.cm-topo h3{font-size:28px}
+.cm-topo small{font-size:13px;opacity:.75}
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:16px}
+.abas button{min-height:46px;border:2px solid var(--tinta);background:transparent;color:var(--tinta);font:600 16px var(--texto);border-radius:999px;cursor:pointer}
+.abas button[aria-selected="true"]{background:var(--tinta);color:var(--papel)}
+.campo{display:block;margin-bottom:12px}
+.campo>span{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.campo select,.campo input,.campo textarea{width:100%;min-height:46px;font:16px var(--texto);color:var(--tinta);background:#fff;border:1.5px solid rgba(42,12,18,.45);border-radius:6px;padding:10px 12px}
+.campo textarea{min-height:64px;resize:vertical}
+.linha2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.itens{border:0;margin:0 0 12px;padding:0}
+.itens legend{font-size:14px;font-weight:600;margin-bottom:6px;padding:0}
+.item{display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px dashed rgba(42,12,18,.35)}
+.item b{font:400 20px var(--titulo)}
+.item small{display:block;font-size:13px;opacity:.75}
+.qtd{display:flex;align-items:center;gap:8px}
+.qtd button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);font:600 20px var(--texto);cursor:pointer}
+.qtd output{min-width:22px;text-align:center;font-weight:600}
+.msg-titulo{font-size:13px;font-weight:600;margin:14px 0 6px;letter-spacing:.01em}
+.msg{white-space:pre-wrap;font:15px/1.5 var(--texto);background:#F4E8D2;border-top:2px dashed rgba(42,12,18,.5);padding:12px;margin:0 0 12px;min-height:70px}
+.cm-acoes{display:flex;flex-wrap:wrap;gap:8px}
+.cm-acoes .btn{flex:1 1 180px;min-height:48px;font-size:16px}
+.cm-aviso{font-size:13px;opacity:.8;margin:10px 0 0}
+.cm-erro{color:#9B1C1C;font-size:14px;font-weight:600;margin:0 0 8px;min-height:0}
+[hidden]{display:none!important}
+@media (max-width:860px){
+  .comanda-cena{flex-direction:column;align-items:stretch;justify-content:flex-start;padding-top:calc(var(--faixa) + var(--topo))}
+  .cm-chamada{position:relative;left:auto;top:auto;margin:0 0 20px;min-height:40vh;display:flex;align-items:flex-end}
+  .cm-fundo{height:60vh;bottom:auto}
+  .cm-fundo::after{background:linear-gradient(0deg,var(--vinho) 0%,rgba(42,12,18,.2) 60%,rgba(42,12,18,.35) 100%)}
+  .comanda{padding:24px 18px 18px}
+}
+
+/* CENA 5 · bairro e provas */
+.bairro{padding:clamp(80px,14vh,160px) 0 clamp(60px,10vh,120px);background:var(--vinho)}
+.contagens{list-style:none;margin:48px 0 0;padding:0 var(--margem);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.contagens li{border-top:2px solid var(--tomate);padding:18px 18px 0 0}
+.contagens b{display:block;font:400 clamp(52px,6.6vw,104px)/1 var(--titulo);font-variant-numeric:tabular-nums}
+.contagens span{display:block;margin-top:8px;font-size:16px;max-width:14em}
+.nota-fonte{padding:0 var(--margem);margin-top:20px;font-size:14px;opacity:.78}
+.gazeta{margin:64px var(--margem) 0;padding:28px 0;border-top:1px solid rgba(242,230,207,.25);border-bottom:1px solid rgba(242,230,207,.25);display:grid;grid-template-columns:auto 1fr;gap:12px 32px;align-items:baseline}
+.gazeta q{font:400 clamp(30px,3.6vw,54px)/1.05 var(--titulo);quotes:"“" "”"}
+.gazeta p{margin:0;font-size:16px;opacity:.9}
+.dados{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;padding:0 var(--margem);margin-top:64px}
+.dados h3{font-size:30px;margin-bottom:14px}
+.dados dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:17px}
+.dados dt{font-weight:600;opacity:.75}
+.dados dd{margin:0}
+.confirmar{color:#E9B8A8;font-weight:600}
+details{border-top:1px solid rgba(242,230,207,.22)}
+details:last-child{border-bottom:1px solid rgba(242,230,207,.22)}
+summary{cursor:pointer;list-style:none;padding:14px 36px 14px 0;font-weight:600;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:10px;font:400 26px/1 var(--titulo);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 16px;opacity:.92;max-width:40em}
+@media (max-width:860px){
+  .contagens{grid-template-columns:1fr 1fr;row-gap:28px}
+  .gazeta{grid-template-columns:1fr}
+  .dados{grid-template-columns:1fr;gap:40px}
+}
+
+/* CENA 6 · fim e rodapé */
+.fim{position:relative;overflow:hidden;min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding:clamp(72px,14vh,150px) var(--margem);text-align:left;background:var(--vinho-2)}
+.fim>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.fim::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,12,18,.96) 0%,rgba(42,12,18,.78) 42%,rgba(42,12,18,.1) 80%)}
+.fim>*:not(img):not(.ilustr){position:relative;z-index:2}.fim>.ilustr{z-index:3}
+@media (max-width:860px){.fim::after{background:linear-gradient(0deg,rgba(42,12,18,.96) 0%,rgba(42,12,18,.8) 55%,rgba(42,12,18,.3) 100%)}.fim{justify-content:flex-end}}
+.fim h2{font-size:clamp(40px,6vw,96px);max-width:12em}
+.fim p{font-size:clamp(17px,1.4vw,21px);max-width:32em;margin:18px 0 26px}
+.rodape{padding:40px var(--margem) calc(28px + env(safe-area-inset-bottom));background:#170609;font-size:15px}
+.rodape .colunas{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:32px}
+.rodape h3{font-size:22px;margin-bottom:8px}
+.rodape p{opacity:.88}
+.feito-por{display:inline-flex;align-items:center;gap:12px;min-height:60px;color:inherit;text-decoration:none;font-size:15px;opacity:.9;margin-top:24px}
+.feito-por:hover,.feito-por:focus-visible{opacity:1}
+.feito-por:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.feito-por img{height:56px;width:auto;display:block}
+@media (max-width:860px){.rodape .colunas{grid-template-columns:1fr}}
+
+/* botão fixo de reservar no celular */
+.fixo{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;display:none}
+@media (max-width:860px){.fixo{display:flex;gap:8px}.fixo .btn{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.4)}.fixo.oculto{transform:translateY(140%)}.fixo{transition:transform .3s}}
+
+html.has-motion [data-reveal]{visibility:hidden}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Cantina Nonna Lia","servesCuisine":["Italiana","Pizza","Massas"],"foundingDate":"1998",
+ "address":{"@type":"PostalAddress","streetAddress":"Av. dos Imigrantes, 880","addressLocality":"Vila Aurora","addressRegion":"SP","addressCountry":"BR"},
+ "telephone":"+55-11-96788-6969",
+ "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"18:00","closes":"23:00"}],
+ "acceptsReservations":true}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+ {"@type":"Question","name":"Qual é o horário da Cantina Nonna Lia?","acceptedAnswer":{"@type":"Answer","text":"De terça a domingo, das 18h às 23h. Segunda-feira a casa fecha."}},
+ {"@type":"Question","name":"Onde fica a Cantina Nonna Lia?","acceptedAnswer":{"@type":"Answer","text":"Na Av. dos Imigrantes, 880, em Vila Aurora (SP)."}},
+ {"@type":"Question","name":"Como reservo uma mesa?","acceptedAnswer":{"@type":"Answer","text":"Pela comanda do site: escolha o dia, o horário e quantas pessoas, e a reserva é enviada à cantina."}}
+]}
+</script>
+</head>
+<body>
+
+<div class="faixa" role="note">
+  <a href="https://nocodeiaww.com/?utm_source=cantina-nonna-lia&amp;utm_medium=faixa-modelo&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener">
+    <span>Modelo de site com empresa fictícia, criado pela</span><img src="img/nocodeia-selo.webp" alt="Nocodeia" width="71" height="26">
+  </a>
+  <span class="aviso">fotos ilustrativas</span>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#abertura"><b>Cantina Nonna Lia</b><small>Vila Aurora, desde 1998</small></a>
+  <nav aria-label="Seções">
+    <a href="#casa">A casa</a>
+    <a href="#massa">A massa</a>
+    <a href="#bairro">Onde fica</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="btn btn-cheio" href="#comanda" data-abre="reserva" data-evento="reservar_topo">Reservar mesa</a>
+</header>
+
+<main>
+<!-- CENA 1 -->
+<section class="abertura" id="abertura" aria-labelledby="titulo">
+  <div class="ab-foto">
+    <img src="img/fotos/1709429790175-b02bb1b19207-w1600.webp"
+         srcset="img/fotos/1709429790175-b02bb1b19207-w800.webp 800w, img/fotos/1709429790175-b02bb1b19207-w1600.webp 1600w, img/fotos/1709429790175-b02bb1b19207-w2400.webp 2400w"
+         sizes="100vw" width="1600" height="900" alt="Fatia de lasanha em camadas, com ragu e queijo gratinado, num prato branco" fetchpriority="high">
+  </div>
+  <div class="ab-teto" aria-hidden="true"></div>
+  <div class="ab-palco">
+    <svg class="ab-stencil" aria-hidden="true" focusable="false">
+      <defs>
+        <mask id="m-nonna" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+          <rect width="100%" height="100%" fill="#fff"/>
+          <text x="50%" y="52%" text-anchor="middle" dominant-baseline="central" fill="#000">Nonna</text>
+        </mask>
+      </defs>
+      <rect width="100%" height="100%" style="fill:var(--vinho)" mask="url(#m-nonna)"/>
+      <text x="50%" y="52%" text-anchor="middle" dominant-baseline="central" fill="none" stroke="#F2E6CF" stroke-opacity=".35" stroke-width="1">Nonna</text>
+    </svg>
+  </div>
+  <div class="ab-texto">
+    <h1 id="titulo">Cantina Nonna Lia: cantina italiana de bairro em Vila Aurora, com massa aberta à mão desde 1998</h1>
+    <div>
+      <p class="ab-sub">Pizzas, massas e lasanha de terça a domingo, das 18h às 23h, na Av. dos Imigrantes, 880. Reserve a mesa da família ou peça para comer em casa.</p>
+      <div class="botoes">
+        <a class="btn btn-cheio" href="#comanda" data-abre="reserva" data-evento="reservar_abertura">Reservar mesa</a>
+        <a class="btn btn-linha" href="#comanda" data-abre="pedido" data-evento="pedir_abertura">Pedir para casa</a>
+      </div>
+      <a class="ab-cardapio" href="#massa" data-evento="cardapio_abertura">Ver o que sai da cozinha</a>
+    </div>
+  </div>
+  <span class="ilustr">imagem ilustrativa</span>
+</section>
+
+<!-- CENA 2 · cena-assinatura -->
+<section class="lasanha" id="casa" aria-labelledby="t-casa">
+  <div class="las-fixa">
+    <div class="cab">
+      <h2 id="t-casa" data-split>A casa, camada por camada</h2>
+      <p>De 1998 até hoje, uma camada de cada vez. Role a página e veja a lasanha da casa se montar.</p>
+    </div>
+    <ol class="capitulos">
+      <li><span class="quando">1998</span><p>O ano que está no letreiro da fachada até hoje: “Cantina Nonna Lia, desde 1998”.</p></li>
+      <li><span class="quando">A nonna de verdade</span><p>O segundo post mais curtido do Instagram da casa: 2.100 curtidas e 210 comentários.</p></li>
+      <li><span class="quando">A mesa de domingo</span><p>O post da mesa de família no domingo passou de 1.500 curtidas no Instagram da casa.</p></li>
+      <li><span class="quando">2025</span><p>A Gazeta de Vila Aurora cita a cantina na matéria “As cantinas que resistem”.</p></li>
+      <li><span class="quando">Hoje</span><p>De terça a domingo, das 18h às 23h, no salão ou na sua casa.</p></li>
+    </ol>
+    <div class="pilha" aria-hidden="true">
+      <div class="camada c-massa"><span>massa</span></div>
+      <div class="camada c-molho"><span>molho</span></div>
+      <div class="camada c-ragu"><span>ragu</span></div>
+      <div class="camada c-massa2"><span>massa</span></div>
+      <div class="camada c-gratinado"><span>gratinado</span></div>
+      <span class="ilustr">imagens ilustrativas</span>
+    </div>
+    <figure class="las-fatia">
+      <img src="img/fotos/1762631883229-95cfb6a063ad-w1800.webp" loading="lazy" width="1800" height="1125" alt="Fatia de lasanha com queijo derretido, vista de perto">
+      <figcaption>
+        <h3>A lasanha que sai do forno de terça a domingo</h3>
+        <p>Foi o terceiro post mais curtido da casa: 1.800 curtidas. Peça para a mesa ou para casa.</p>
+        <a class="btn btn-cheio" href="#comanda" data-abre="pedido" data-evento="pedir_lasanha">Pedir a lasanha</a>
+      </figcaption>
+      <span class="ilustr">imagem ilustrativa</span>
+    </figure>
+  </div>
+</section>
+
+<!-- CENA 3 -->
+<section class="massa" id="massa" aria-labelledby="t-massa">
+  <div class="trilho">
+    <div class="quadro quadro-texto">
+      <h2 id="t-massa" data-split>A massa é aberta à mão</h2>
+      <p>É o vídeo que mais rendeu no Instagram da cantina: 2.900 curtidas e 140 comentários.</p>
+      <p class="nota">Num site de cliente, esta faixa pode virar o vídeo da própria cozinha. Neste modelo, fotos ilustrativas.</p>
+    </div>
+    <figure class="quadro" style="margin:0">
+      <img src="img/fotos/1625407406725-201fad3682b1-w1400.webp" loading="lazy" width="1400" height="1866" alt="Massa aberta sobre a mesa de madeira, com farinha e rolo">
+      <figcaption class="leg"><b>Primeiro, a mesa e a farinha</b><span>A massa nasce na bancada.</span></figcaption>
+      <span class="ilustr">imagem ilustrativa</span>
+    </figure>
+    <figure class="quadro" style="margin:0">
+      <img src="img/fotos/1612390070157-75a63e9a6e8b-w1400.webp" loading="lazy" width="1400" height="2488" alt="Mão abrindo a massa com o rolo de madeira">
+      <figcaption class="leg"><b>Depois, o rolo</b><span>Aberta à mão, sem pressa.</span></figcaption>
+      <span class="ilustr">imagem ilustrativa</span>
+    </figure>
+    <figure class="quadro" style="margin:0">
+      <img src="img/fotos/1692640911594-d6d8da5e05a2-w1400.webp" loading="lazy" width="1400" height="2100" alt="Mão segurando fitas de massa fresca recém-cortadas">
+      <figcaption class="leg"><b>Cortada em fitas</b><span>Dela saem o talharim, o fettuccine e o pappardelle de cada noite.</span></figcaption>
+      <span class="ilustr">imagem ilustrativa</span>
+    </figure>
+    <figure class="quadro" style="margin:0">
+      <img src="img/fotos/1606091484089-089fa86fad4f-w1400.webp" loading="lazy" width="1400" height="1750" alt="Ninhos de massa fresca sobre uma bandeja">
+      <figcaption class="leg"><b>Pronta para a panela</b><span>E daí para a lasanha, para o prato e para a sua mesa.</span></figcaption>
+      <span class="ilustr">imagem ilustrativa</span>
+    </figure>
+    <div class="quadro quadro-fim">
+      <div class="leg">
+        <b>Massa feita na casa, na mesa ou em casa</b>
+        <span>Lasanha à bolonhesa por R$ 72, massas a partir de R$ 58 e pizzas a partir de R$ 76. O cardápio completo está no QR code de cada mesa.</span>
+        <div class="botoes">
+          <a class="btn btn-cheio" href="#comanda" data-abre="reserva" data-evento="reservar_massa">Reservar mesa</a>
+          <a class="btn btn-linha" href="#comanda" data-abre="pedido" data-evento="pedir_massa">Pedir para casa</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CENA 4 -->
+<section class="comanda-cena" id="comanda" aria-labelledby="t-comanda">
+  <div class="cm-fundo">
+    <img data-fundo="reserva" src="img/fotos/1596641069082-b1d5ac2b6fc1-w1800.webp" loading="lazy" width="1800" height="1200" alt="Mesa de madeira com cadeiras de palha e prateleiras de vinho ao fundo">
+    <img data-fundo="pedido" class="fora" src="img/fotos/1762922425256-621f056e1ebb-w1800.webp" loading="lazy" width="1800" height="1200" alt="Duas pizzas sobre tábuas de madeira e uma taça de vinho tinto">
+    <span class="ilustr">imagem ilustrativa</span>
+  </div>
+  <div class="cm-chamada"><h2 id="t-comanda" data-split>A mesa ou a casa: você escolhe</h2></div>
+
+  <div class="comanda" data-reveal>
+    <div class="cm-topo"><h3>Comanda</h3><small>Cantina Nonna Lia</small></div>
+    <div class="abas" role="tablist" aria-label="Reservar ou pedir">
+      <button type="button" role="tab" id="aba-reserva" aria-controls="p-reserva" aria-selected="true" data-aba="reserva">Reservar mesa</button>
+      <button type="button" role="tab" id="aba-pedido" aria-controls="p-pedido" aria-selected="false" data-aba="pedido" tabindex="-1">Pedir para casa</button>
+    </div>
+    <noscript><p>Para reservar ou pedir, ligue para <a href="tel:+5511967886969">(11) 96788-6969</a>.</p></noscript>
+
+    <form id="p-reserva" role="tabpanel" aria-labelledby="aba-reserva" novalidate>
+      <div class="linha2">
+        <label class="campo"><span>Dia</span><select id="r-dia" required><option value="">Escolha o dia</option></select></label>
+        <label class="campo"><span>Horário</span><select id="r-hora" required>
+          <option value="">Escolha</option><option>18h</option><option>18h30</option><option>19h</option><option>19h30</option><option>20h</option><option>20h30</option><option>21h</option><option>21h30</option><option>22h</option></select></label>
+      </div>
+      <div class="item" style="border:0;padding-top:0"><div><b>Pessoas</b><small>quantas vêm à mesa</small></div>
+        <div class="qtd"><button type="button" data-menos="r-pessoas" aria-label="Uma pessoa a menos">−</button><output id="r-pessoas" aria-live="polite">4</output><button type="button" data-mais="r-pessoas" aria-label="Uma pessoa a mais">+</button></div></div>
+      <label class="campo"><span>Seu nome</span><input id="r-nome" autocomplete="given-name" required></label>
+      <label class="campo"><span>Algum pedido para a mesa? (opcional)</span><input id="r-obs" placeholder="Ex.: aniversário, cadeira alta"></label>
+      <p class="cm-erro" id="r-erro" role="alert" hidden></p>
+      <p class="msg-titulo">A mensagem que vai sair</p>
+      <p class="msg" id="r-msg" aria-live="polite"></p>
+      <div class="cm-acoes">
+        <button class="btn btn-vinho" type="submit" data-evento="enviar_reserva">Enviar a reserva pelo WhatsApp</button>
+      </div>
+      <p class="cm-aviso">Neste modelo nada é gravado: a mensagem abre no WhatsApp da Nocodeia.</p>
+    </form>
+
+    <form id="p-pedido" role="tabpanel" aria-labelledby="aba-pedido" novalidate hidden>
+      <fieldset class="itens"><legend>O que vai no pedido</legend>
+        <div class="item"><div><b>Lasanha</b><small>à bolonhesa, R$ 72</small></div><div class="qtd"><button type="button" data-menos="q-lasanha" aria-label="Uma lasanha a menos">−</button><output id="q-lasanha">0</output><button type="button" data-mais="q-lasanha" aria-label="Uma lasanha a mais">+</button></div></div>
+        <div class="item"><div><b>Massa</b><small>a partir de R$ 58; tipo e molho nas observações</small></div><div class="qtd"><button type="button" data-menos="q-massa" aria-label="Uma massa a menos">−</button><output id="q-massa">0</output><button type="button" data-mais="q-massa" aria-label="Uma massa a mais">+</button></div></div>
+        <div class="item"><div><b>Pizza</b><small>margherita, calabresa, quatro queijos ou da nonna; a partir de R$ 76</small></div><div class="qtd"><button type="button" data-menos="q-pizza" aria-label="Uma pizza a menos">−</button><output id="q-pizza">0</output><button type="button" data-mais="q-pizza" aria-label="Uma pizza a mais">+</button></div></div>
+      </fieldset>
+      <label class="campo"><span>Endereço de entrega</span><input id="p-end" autocomplete="street-address" placeholder="Rua, número e bairro"></label>
+      <div class="linha2">
+        <label class="campo"><span>Pagamento</span><select id="p-pag"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select></label>
+        <label class="campo"><span>Troco para</span><input id="p-troco" inputmode="decimal" placeholder="Se for dinheiro"></label>
+      </div>
+      <label class="campo"><span>Seu nome</span><input id="p-nome" autocomplete="given-name"></label>
+      <label class="campo"><span>Observações</span><textarea id="p-obs" placeholder="Sabor da pizza, tipo da massa, sem cebola..."></textarea></label>
+      <p class="cm-erro" id="p-erro" role="alert" hidden></p>
+      <p class="msg-titulo">A mensagem que vai sair</p>
+      <p class="msg" id="p-msg" aria-live="polite"></p>
+      <div class="cm-acoes">
+        <button class="btn btn-vinho" type="submit" data-evento="enviar_pedido">Enviar o pedido pelo WhatsApp</button>
+        <button class="btn btn-vinho-linha" type="button" id="p-limpar">Limpar e montar outro</button>
+      </div>
+      <p class="cm-aviso">Entrega em até 4 km, de 40 a 60 minutos, com taxa de R$ 8. Pix, cartão na entrega ou dinheiro. Neste modelo nada é gravado: a mensagem abre no WhatsApp da Nocodeia.</p>
+    </form>
+  </div>
+</section>
+
+<!-- CENA 5 -->
+<section class="bairro" id="bairro" aria-labelledby="t-bairro">
+  <div class="cab">
+    <h2 id="t-bairro" data-split>Vila Aurora conhece esta mesa</h2>
+    <p>Os números são os que estão à vista de qualquer pessoa, contados em 27/11/2026.</p>
+  </div>
+  <ul class="contagens">
+    <li data-reveal><b data-conta="640">640</b><span>avaliações no Google</span></li>
+    <li data-reveal><b data-conta="310">310</b><span>avaliações no MesaCerta</span></li>
+    <li data-reveal><b data-conta="8200">8.200</b><span>pessoas seguem a cozinha no Instagram</span></li>
+    <li data-reveal><b data-conta="1998" data-sem-ponto>1998</b><span>o ano no letreiro da fachada</span></li>
+  </ul>
+  <p class="nota-fonte">Notas vistas em 27/11/2026: 3,8 no Google e 4,1 no MesaCerta. Fontes: Perfil da Empresa no Google e guia MesaCerta.</p>
+  <div class="gazeta" data-reveal>
+    <q>As cantinas que resistem</q>
+    <p>Matéria da Gazeta de Vila Aurora, 2025, que cita a Cantina Nonna Lia, na Av. dos Imigrantes, 880.</p>
+  </div>
+  <div class="dados">
+    <div>
+      <h3>Onde e quando</h3>
+      <dl>
+        <dt>Endereço</dt><dd>Av. dos Imigrantes, 880, Vila Aurora (SP)</dd>
+        <dt>Horário</dt><dd>Terça a domingo, das 18h às 23h</dd>
+        <dt>Telefone</dt><dd><a href="tel:+5511967886969">(11) 96788-6969</a></dd>
+        <dt>Instagram</dt><dd>@cantinanonnalia</dd>
+        <dt>Cardápio</dt><dd>no QR code de cada mesa e, para casa, na comanda acima</dd>
+      </dl>
+    </div>
+    <div id="perguntas">
+      <h3>Perguntas de quem vem</h3>
+      <details><summary>Qual é o horário?</summary><p>De terça a domingo, das 18h às 23h. Segunda-feira a casa fecha.</p></details>
+      <details><summary>Como reservo uma mesa?</summary><p>Pela comanda acima: escolha o dia, o horário e quantas pessoas. A reserva sai pronta numa mensagem.</p></details>
+      <details><summary>Vocês entregam?</summary><p>Sim, em até 4 km da cantina. O pedido sai pela comanda acima ou pelo WhatsApp, a taxa é de R$ 8 e a entrega leva de 40 a 60 minutos. Pagamento por Pix, cartão na entrega ou dinheiro.</p></details>
+      <details><summary>Tem estacionamento?</summary><p>Tem manobrista na porta, de terça a domingo, por R$ 25. Na rua também há vagas depois das 19h.</p></details>
+      <details><summary>Tem opção sem glúten?</summary><p>Tem: talharim sem glúten, com qualquer molho da casa, por R$ 64. A cozinha também usa farinha de trigo, então avise na reserva ou nas observações do pedido se for doença celíaca.</p></details>
+      <details><summary>Onde fica?</summary><p>Na Av. dos Imigrantes, 880, em Vila Aurora (SP).</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CENA 6 -->
+<section class="fim" aria-labelledby="t-fim">
+  <img src="img/fotos/1709429790175-b02bb1b19207-w1800.webp" loading="lazy" width="1800" height="1012" alt="Fatia de lasanha com manjericão, num prato branco">
+  <span class="ilustr">imagem ilustrativa</span>
+  <h2 id="t-fim" data-split>Terça a domingo, a partir das 18h</h2>
+  <p>Reserve a mesa da família ou peça a lasanha para casa. A mensagem sai pronta.</p>
+  <div class="botoes">
+    <a class="btn btn-cheio" href="#comanda" data-abre="reserva" data-evento="reservar_fim">Reservar mesa</a>
+    <a class="btn btn-linha" href="#comanda" data-abre="pedido" data-evento="pedir_fim">Pedir para casa</a>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="colunas">
+    <div>
+      <h3>Cantina Nonna Lia</h3>
+      <p>Av. dos Imigrantes, 880, Vila Aurora (SP)<br>Terça a domingo, das 18h às 23h<br><a href="tel:+5511967886969">(11) 96788-6969</a></p>
+    </div>
+    <div>
+      <h3>Desde 1998</h3>
+      <p>Cantina italiana de bairro: pizzas, massas e lasanha, no salão e para casa.</p>
+    </div>
+    <div>
+      <h3>Privacidade</h3>
+      <p>Este é um modelo de site com empresa fictícia, criado pela Nocodeia. Ele não grava nada do que você digita, não usa cookies e não tem ferramentas de medição ligadas. Num site de cliente, entram o aviso de cookies, com aceitar e recusar, e a política de privacidade.</p>
+    </div>
+  </div>
+  <a class="feito-por" href="https://nocodeiaww.com/?utm_source=cantina-nonna-lia&amp;utm_medium=selo-rodape&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener" aria-label="Site criado por Nocodeia (abre o site da Nocodeia)">
+    <span>Site criado por</span>
+    <img src="img/nocodeia-selo.webp" alt="Nocodeia" width="153" height="56" loading="lazy">
+  </a>
+</footer>
+
+<div class="fixo" id="fixo">
+  <a class="btn btn-cheio" href="#comanda" data-abre="reserva" data-evento="reservar_fixo">Reservar mesa</a>
+  <a class="btn btn-linha" href="#comanda" data-abre="pedido" data-evento="pedir_fixo" style="background:rgba(42,12,18,.92)">Pedir para casa</a>
+</div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="demo.js" defer></script>
+</body>
+</html>

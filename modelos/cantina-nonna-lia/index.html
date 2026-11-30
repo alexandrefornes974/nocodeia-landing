@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cantina Nonna Lia | Pizza e massa aberta à mão em Vila Aurora, desde 1998</title>
+<meta name="description" content="Cantina italiana em Vila Aurora (SP) desde 1998: pizza, massa aberta à mão e lasanha. Terça a domingo, das 18h às 23h, na Av. dos Imigrantes, 880. Reserve a sua mesa. Modelo de site criado pela Nocodeia (empresa fictícia).">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1B1F14">
+<!-- Modelo de site da Nocodeia: empresa fictícia. -->
+
+<link rel="stylesheet" href="fontes/anton/fonte.css">
+<link rel="stylesheet" href="fontes/manrope/fonte.css">
+<script>
+  /* liga o modo de movimento antes do primeiro desenho (a porta da abertura depende disso) */
+  (function(){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("has-motion")}}catch(e){}})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Cantina Nonna Lia",
+  "servesCuisine": ["Italiana", "Pizza", "Massas"],
+  "foundingDate": "1998",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. dos Imigrantes, 880",
+    "addressLocality": "Vila Aurora",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "telephone": "+55-11-96788-6969",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "18:00",
+    "closes": "23:00"
+  }],
+  "acceptsReservations": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Qual o horário da Cantina Nonna Lia?", "acceptedAnswer": {"@type": "Answer", "text": "De terça a domingo, das 18h às 23h. Às segundas a casa não abre."}},
+    {"@type": "Question", "name": "Onde fica a Cantina Nonna Lia?", "acceptedAnswer": {"@type": "Answer", "text": "Na Av. dos Imigrantes, 880, em Vila Aurora (SP)."}},
+    {"@type": "Question", "name": "Como reservo uma mesa na Cantina Nonna Lia?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo botão Reservar mesa do site: você escolhe o dia, o horário e quantas pessoas, e a mensagem sai pronta. A cantina confirma a reserva."}}
+  ]
+}
+</script>
+<style>
+:root{
+  --azeite-escuro:#1B1F14;
+  --azeite:#2A3020;
+  --farinha:#F2E8D0;
+  --farinha-2:rgba(242,232,208,.76);
+  --pomodoro:#C2321A;
+  --pomodoro-escuro:#A32913;
+  --ouro:#C9A548;
+  --tabua:#A87C4F;
+  --faixa:32px;
+  --gutter:clamp(16px,4vw,64px);
+  --titulo:"Anton","Arial Narrow",Impact,sans-serif;
+  --texto:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--azeite-escuro);color:var(--farinha);font-family:var(--texto);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;letter-spacing:.005em;line-height:.98;margin:0}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.visualmente-oculto{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:absolute;left:12px;top:-60px;z-index:100;background:var(--farinha);color:var(--azeite-escuro);padding:10px 14px;border-radius:8px;font-weight:800}
+.pular:focus{top:44px}
+
+/* ---------- faixa do modelo ---------- */
+.faixa-demo{position:fixed;inset:0 0 auto 0;height:var(--faixa);z-index:60;display:flex;align-items:center;justify-content:center;gap:8px;background:#0F120B;color:var(--farinha-2);font-size:12.5px;line-height:1;padding:0 12px;white-space:nowrap}
+.faixa-demo a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--farinha)}
+.faixa-demo img{height:26px;width:auto}
+.faixa-demo .fi{opacity:.8}
+@media (max-width:560px){.faixa-demo .fi{display:none}}
+@media (max-width:400px){.faixa-demo{font-size:11px;padding:0 8px}.faixa-demo img{height:22px}}
+a[aria-disabled="true"]{cursor:default}
+
+/* ---------- topo ---------- */
+.topo{position:fixed;left:0;right:0;top:var(--faixa);z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px var(--gutter);transition:background-color .35s ease,box-shadow .35s ease}
+.topo.cheio{background:#1B1F14;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(242,232,208,.08)}
+.marca{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.marca b{font-family:var(--titulo);font-weight:400;font-size:24px;letter-spacing:.01em}
+.marca span{font-size:12.5px;color:var(--farinha-2);margin-top:4px}
+.menu{display:none;gap:26px;font-weight:600;font-size:15px}
+.menu a{text-decoration:none;opacity:.86}
+.menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+@media (min-width:1024px){.menu{display:flex}}
+.reservar{white-space:nowrap}
+@media (max-width:380px){
+  .marca b{font-size:18px;white-space:nowrap}
+  .marca span{display:none}
+  .topo .reservar{min-height:44px;padding:0 14px;font-size:14.5px}
+  .abertura .descer{display:none}
+  .abertura .sub{font-size:15px}
+  .abertura .conteudo{gap:12px}
+}
+
+/* ---------- o botão único ---------- */
+.reservar{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;background:var(--pomodoro);color:var(--farinha);font-family:var(--texto);font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px -10px rgba(194,50,26,.7);transition:background-color .2s ease,transform .2s ease}
+.reservar:hover{background:var(--pomodoro-escuro)}
+.reservar:active{transform:scale(.98)}
+.topo .reservar{min-height:46px;padding:0 20px;font-size:15.5px}
+.reservar.grande{min-height:60px;padding:0 34px;font-size:19px}
+
+.aberto{justify-self:start;width:max-content;max-width:100%;display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14.5px;color:var(--farinha);background:rgba(15,18,11,.62);border:1px solid rgba(201,165,72,.45);padding:7px 14px 7px 12px;border-radius:999px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.aberto i{width:9px;height:9px;border-radius:50%;background:var(--ouro);box-shadow:0 0 0 4px rgba(201,165,72,.18)}
+.aberto[data-estado="fechado"] i{background:#8a8a7a;box-shadow:none}
+
+.ilustrativa{position:absolute;right:10px;bottom:10px;z-index:4;font-size:11.5px;font-weight:600;color:var(--farinha);background:rgba(15,18,11,.72);padding:4px 9px;border-radius:999px;pointer-events:none}
+
+/* ---------- cena 1: abertura ---------- */
+.abertura{position:relative;margin-top:var(--faixa);height:calc(100vh - var(--faixa));height:calc(100svh - var(--faixa));min-height:560px;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.abertura .foto{position:absolute;inset:0;z-index:-2}
+.abertura .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.abertura::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(27,31,20,.55) 0%,rgba(27,31,20,0) 26%,rgba(27,31,20,.15) 48%,rgba(27,31,20,.92) 82%,var(--azeite-escuro) 100%)}
+.abertura .conteudo{width:100%;padding:0 var(--gutter) clamp(28px,6vh,64px);display:grid;gap:18px}
+.abertura h1{font-size:clamp(42px,min(8.6vw,10.2vh),138px);max-width:15ch;text-wrap:balance}
+.abertura h1 .nome{display:block;font-size:.42em;letter-spacing:.02em;margin-bottom:.18em;color:var(--farinha)}
+.abertura .sub{font-size:clamp(16px,1.35vw,20px);max-width:46ch;color:var(--farinha)}
+.abertura .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.ligar{font-weight:700;font-size:15.5px;text-decoration:none;min-height:44px;display:inline-flex;flex-direction:column;justify-content:center;gap:2px}
+.ligar u{text-underline-offset:5px}
+.ligar small{display:block;font-weight:500;font-size:12.5px;color:var(--farinha-2)}
+.porta{display:none}
+html.has-motion .porta{display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(0,0,0,.0) 0 92%,rgba(0,0,0,.55) 92% 100%),
+    repeating-linear-gradient(180deg,#3a4030 0 9px,#4b523e 9px 11px,#2b3022 11px 22px,#1e2218 22px 24px);
+  animation:portaSobe 1.55s cubic-bezier(.77,0,.18,1) .35s forwards}
+html.has-motion .porta::after{content:"desde 1998";position:absolute;right:7%;top:30%;font-family:var(--titulo);font-size:clamp(28px,5vw,64px);color:rgba(242,232,208,.22);letter-spacing:.04em}
+@keyframes portaSobe{0%{transform:translateY(0)}100%{transform:translateY(-102%)}}
+html.has-motion .abertura .foto img{animation:acende 2.6s ease-out .2s both}
+@keyframes acende{0%{transform:scale(1.12);filter:brightness(.55)}100%{transform:scale(1);filter:brightness(1)}}
+@media (max-height:500px) and (orientation:landscape){
+  .abertura{min-height:0}
+  .abertura .conteudo{gap:8px;padding-bottom:12px}
+  .abertura h1{max-width:32ch;font-size:40px}
+  .abertura h1 .nome{display:inline;font-size:1em}
+  .abertura .sub,.abertura .descer,.ligar small,.abertura .aberto{display:none}
+  .abertura .reservar.grande{min-height:48px}
+}
+/* Telas baixas: a abertura reserva a altura do topo e, se o texto não couber, cresce para baixo, nunca para cima. */
+.abertura{padding-top:84px;align-items:safe flex-end}
+@media (max-height:780px) and (min-height:501px){
+  .abertura h1{font-size:clamp(34px,min(8.6vw,7.8vh),138px)}
+  .abertura .conteudo{gap:12px;padding-bottom:clamp(18px,4vh,40px)}
+  .abertura .descer{display:none}
+}
+.descer{font-size:13px;color:var(--farinha-2);display:flex;align-items:center;gap:10px}
+.descer::before{content:"";width:34px;height:1px;background:currentColor}
+
+/* ---------- cenas: base ---------- */
+.cena{position:relative;overflow:hidden}
+.titulo-cena{font-family:var(--titulo);font-weight:400;line-height:.98;font-size:clamp(40px,min(6.2vw,10vh),104px);text-wrap:balance}
+.lead{font-size:clamp(16px,1.3vw,19px);color:var(--farinha-2);max-width:44ch}
+.nota-demo{font-size:13px;color:var(--farinha-2);max-width:46ch;border-left:2px solid var(--ouro);padding-left:12px}
+.mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.w{display:inline-block}
+html.has-motion [data-reveal]{visibility:hidden}
+
+/* ---------- cena 2: a fatia (assinatura) ---------- */
+.pizza{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:1fr;background:#121510}
+.pizza .texto{padding:calc(var(--faixa) + 84px) var(--gutter) 24px;display:grid;gap:16px;align-content:start;z-index:2}
+.palco{position:relative;width:100%;height:58vh;height:58svh;overflow:hidden;background:#101310}
+.palco img.base,.palco .fatia{position:absolute;left:var(--bx,0);top:var(--by,0);width:var(--bs,100%);height:var(--bs,100%)}
+.palco img.base{object-fit:cover}
+.palco .fatia{will-change:transform;filter:drop-shadow(0 26px 30px rgba(0,0,0,.55))}
+.palco .fatia img{width:100%;height:100%}
+.palco svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.legenda-fatia{position:absolute;left:var(--gutter);bottom:18px;z-index:3;font-family:var(--titulo);font-size:clamp(22px,2.4vw,34px);color:var(--farinha);text-shadow:0 2px 14px rgba(0,0,0,.85)}
+.legenda-fatia span{position:absolute;left:0;bottom:0;white-space:nowrap;opacity:0;transition:opacity .4s ease}
+.legenda-fatia span.on{opacity:1}
+html:not(.js-fatia) .legenda-fatia span:first-child{opacity:1}
+@media (max-width:899px){
+  .pizza{height:100vh;height:100svh;display:flex;flex-direction:column;padding-bottom:112px}
+  .pizza .texto{padding-top:calc(var(--faixa) + 78px);gap:10px}
+  .pizza .texto .reservar{display:none}
+  .pizza .nota-demo{font-size:12px}
+  .palco{flex:1;min-height:0;height:auto}
+}
+@media (max-width:1023px){
+  .massa .texto{bottom:140px}
+  .forno .texto,.onde .texto{padding-bottom:120px}
+}
+@media (max-width:640px){
+  .forno{flex-direction:column;justify-content:flex-end}
+  .forno .foto{bottom:auto;height:62vh}
+  .forno .foto img{object-position:50% 50%}
+  .forno .texto{padding-top:50vh}
+}
+@media (min-width:900px){
+  .pizza{grid-template-columns:38fr 62fr;height:100vh}
+  .pizza .texto{align-content:center;padding-top:calc(var(--faixa) + 60px)}
+  .palco{height:100vh}
+}
+
+/* ---------- cena 3: a massa (troca de quadros) ---------- */
+.massa{height:100vh;height:100svh;min-height:560px;background:#0E100B}
+.quadros{position:absolute;inset:0}
+.quadro{position:absolute;inset:0;margin:0}
+.quadro img{width:100%;height:100%;object-fit:cover}
+.quadro figcaption{position:absolute;right:var(--gutter);top:calc(var(--faixa) + 96px);font-family:var(--titulo);font-size:clamp(24px,2.6vw,40px);color:var(--farinha);text-shadow:0 2px 18px rgba(0,0,0,.6)}
+html.has-motion .quadro+.quadro{opacity:0}
+.massa::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,16,11,.55) 0%,rgba(14,16,11,0) 30%,rgba(14,16,11,.25) 55%,rgba(14,16,11,.94) 100%);pointer-events:none}
+.stories{position:absolute;left:var(--gutter);right:var(--gutter);top:calc(var(--faixa) + 76px);z-index:3;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.stories i{height:3px;border-radius:3px;background:rgba(242,232,208,.28);overflow:hidden;display:block}
+.stories b{display:block;height:100%;width:100%;background:var(--farinha);transform-origin:left;transform:scaleX(0)}
+html:not(.has-motion) .stories b{transform:none}
+.massa .texto{position:absolute;left:var(--gutter);right:var(--gutter);bottom:clamp(28px,6vh,64px);z-index:3;display:grid;gap:14px;max-width:820px}
+.selo-insta{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14.5px}
+.selo-insta svg{width:20px;height:20px}
+/* sem movimento: os quadros viram uma sequência de fotos */
+html:not(.has-motion) .massa{height:auto}
+html:not(.has-motion) .massa .quadros{position:relative;display:grid;grid-template-columns:1fr 1fr}
+html:not(.has-motion) .massa .quadro{position:relative;height:50vh}
+html:not(.has-motion) .massa .texto{position:relative;padding:28px 0 40px;left:auto;right:auto;margin:0 var(--gutter)}
+html:not(.has-motion) .massa::after{display:none}
+html:not(.has-motion) .stories{display:none}
+html:not(.has-motion) .quadro figcaption{top:16px}
+
+/* ---------- cena 4: o forno ---------- */
+.forno{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;background:#0E100B}
+.forno .foto{position:absolute;inset:0}
+.forno .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.forno::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,16,11,.94) 0%,rgba(14,16,11,.7) 38%,rgba(14,16,11,0) 70%),linear-gradient(0deg,rgba(14,16,11,.9) 0%,rgba(14,16,11,0) 45%);pointer-events:none}
+.forno .texto{position:relative;z-index:2;padding:120px var(--gutter) clamp(36px,8vh,80px);display:grid;gap:18px;max-width:760px}
+.pratos{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0;border-top:1px solid rgba(242,232,208,.18)}
+.pratos li{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;padding:14px 0;border-bottom:1px solid rgba(242,232,208,.18)}
+.pratos h3{font-size:clamp(26px,2.4vw,36px);grid-row:span 2}
+.pratos p{font-size:15px;color:var(--farinha-2)}
+.pratos .preco{font-size:13px;color:var(--ouro)}
+.link-texto{font-weight:700;text-decoration:underline;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:640px){.forno::after{background:linear-gradient(180deg,rgba(14,16,11,.35) 0%,rgba(14,16,11,0) 18%,rgba(14,16,11,.2) 40%,rgba(14,16,11,.94) 56%,#0E100B 66%)}.pratos li{grid-template-columns:1fr}.pratos h3{grid-row:auto}}
+
+/* ---------- bloco: desde 1998 ---------- */
+.casa{padding:clamp(72px,12vh,140px) var(--gutter);background:var(--azeite);display:grid;gap:36px}
+.casa .cabeca{display:grid;gap:16px;max-width:900px}
+.numeros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin:0;padding:0;list-style:none}
+.numeros li{border-top:1px solid rgba(242,232,208,.22);padding-top:14px}
+.numeros strong{display:block;font-family:var(--titulo);font-weight:400;font-size:clamp(44px,5.6vw,88px);line-height:1;color:var(--farinha)}
+.numeros span{display:block;font-size:14.5px;color:var(--farinha-2);margin-top:6px;max-width:26ch}
+.fonte-nota{font-size:13px;color:var(--farinha-2)}
+@media (min-width:900px){.numeros{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* ---------- cena 5: reservar ---------- */
+.reserva{min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:flex-end;padding:calc(var(--faixa) + 90px) var(--gutter) 64px;background:#0E100B}
+.reserva .foto{position:absolute;inset:-8% 0;}
+.reserva .foto img{width:100%;height:100%;object-fit:cover}
+.reserva::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,16,11,.25) 0%,rgba(14,16,11,.78) 60%);pointer-events:none}
+.reserva .chamada{position:absolute;left:var(--gutter);top:calc(var(--faixa) + 100px);z-index:2;max-width:9ch}
+.painel{position:relative;z-index:3;width:min(520px,100%);background:var(--farinha);color:var(--azeite-escuro);border-radius:22px;padding:22px 24px 20px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);display:grid;gap:14px}
+.painel h2{font-size:clamp(34px,3.2vw,46px);color:var(--azeite-escuro)}
+.painel fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+.painel legend,.painel label{font-weight:800;font-size:14.5px;padding:0;margin-bottom:2px}
+.fichas{display:flex;flex-wrap:wrap;gap:8px}
+.ficha{min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1.5px solid rgba(27,31,20,.28);background:#fff8e8;color:var(--azeite-escuro);font:600 15px/1 var(--texto);cursor:pointer}
+.ficha[aria-pressed="true"]{background:var(--azeite-escuro);color:var(--farinha);border-color:var(--azeite-escuro)}
+.ficha:disabled{opacity:.35;cursor:not-allowed}
+.contador{display:flex;align-items:center;gap:14px}
+.contador button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(27,31,20,.35);background:#fff8e8;font:800 20px/1 var(--texto);color:var(--azeite-escuro);cursor:pointer}
+.contador output{font:800 22px/1 var(--texto);min-width:2ch;text-align:center}
+.painel input[type=text]{width:100%;min-height:48px;border-radius:12px;border:1.5px solid rgba(27,31,20,.35);background:#fff;padding:0 14px;font:500 16px var(--texto);color:var(--azeite-escuro)}
+.painel input[aria-invalid="true"]{border-color:var(--pomodoro)}
+.erro{color:var(--pomodoro-escuro);font-weight:700;font-size:14px;min-height:0}
+.previa{background:#efe3c6;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.5;white-space:pre-line;font-family:var(--texto);color:#3a3a2c}
+.previa-rot{font-size:12.5px;font-weight:800;color:#5a5a48;margin-bottom:-12px}
+.painel .reservar{width:100%}
+.painel .miudo{font-size:12.5px;color:#55553f;line-height:1.5}
+.painel .miudo a{font-weight:800}
+@media (max-width:899px){
+  .reserva{flex-direction:column;align-items:stretch;justify-content:flex-start;padding-top:calc(var(--faixa) + 80px)}
+  .reserva .chamada{position:relative;left:auto;top:auto;max-width:none;margin-bottom:22px}
+  .reserva .foto{inset:0 0 auto 0;height:62vh}
+  .reserva::after{background:linear-gradient(180deg,rgba(14,16,11,.35) 0%,rgba(14,16,11,.6) 35%,#0E100B 62vh)}
+  .painel{width:100%}
+}
+
+/* ---------- cena 6: onde fica ---------- */
+.onde{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;background:#0E100B}
+.onde .foto{position:absolute;inset:0}
+.onde .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.onde::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,16,11,.96) 0%,rgba(14,16,11,.7) 40%,rgba(14,16,11,.15) 80%);pointer-events:none}
+.onde .texto{position:relative;z-index:2;padding:140px var(--gutter) clamp(40px,9vh,96px);display:grid;gap:18px;width:100%}
+.onde .titulo-cena{max-width:16ch}
+.dados{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:16px}
+.dados div{display:grid;gap:2px}
+.dados dt{font-size:12.5px;color:var(--farinha-2);font-weight:600}
+.dados dd{margin:0;font-weight:700}
+.links-onde{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px}
+
+/* ---------- perguntas ---------- */
+.perguntas{padding:clamp(72px,12vh,140px) var(--gutter);display:grid;gap:28px;max-width:980px}
+.perguntas details{border-bottom:1px solid rgba(242,232,208,.18)}
+.perguntas summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;position:relative;font-weight:800;font-size:clamp(17px,1.5vw,20px)}
+.perguntas summary::-webkit-details-marker{display:none}
+.perguntas summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--titulo);font-size:28px;color:var(--ouro)}
+.perguntas details[open] summary::after{content:"–"}
+.perguntas details p{padding:0 0 22px;color:var(--farinha-2);max-width:62ch}
+
+/* ---------- rodapé ---------- */
+.rodape{padding:56px var(--gutter) 120px;background:#0F120B;display:grid;gap:26px;font-size:14.5px;color:var(--farinha-2)}
+.rodape .linha{display:flex;flex-wrap:wrap;gap:24px 56px}
+.rodape h2{font-size:30px;color:var(--farinha)}
+.rodape .priv{max-width:72ch;font-size:13px}
+.creditos{font-size:12px;max-width:90ch}
+.feito-por{display:inline-flex;align-items:center;gap:12px;min-height:60px;color:inherit;text-decoration:none;font-size:15px;opacity:.9}
+.feito-por:hover,.feito-por:focus-visible{opacity:1}
+.feito-por:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.feito-por img{height:56px;width:auto;display:block}
+
+/* ---------- barra do celular ---------- */
+.barra{position:fixed;left:12px;right:12px;bottom:calc(58px + env(safe-area-inset-bottom));z-index:55;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:999px;background:rgba(15,18,11,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(242,232,208,.12);transform:translateY(calc(100% + 90px));transition:transform .35s ease}
+.barra.on{transform:none}
+.barra .aberto{background:none;border:0;padding:0;font-size:13px;-webkit-backdrop-filter:none;backdrop-filter:none;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra .reservar{min-height:48px;padding:0 22px;font-size:16px;flex:none}
+@media (min-width:1024px){.barra{display:none}}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="faixa-demo" role="note">
+  <a href="https://nocodeiaww.com/?utm_source=cantina-nonna-lia&amp;utm_medium=faixa-modelo&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener">Modelo de site com empresa fictícia, criado pela <img src="img/nocodeia-selo.webp" alt="Nocodeia" width="71" height="26"></a>
+  <span class="fi">Fotos ilustrativas</span>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#conteudo"><b>Cantina Nonna Lia</b><span>Vila Aurora, desde 1998</span></a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#pizza">A pizza</a>
+    <a href="#massa">A massa</a>
+    <a href="#forno">O cardápio</a>
+    <a href="#onde">Onde fica</a>
+    <a href="#perguntas">Perguntas</a>
+  </nav>
+  <a class="reservar" href="#reservar" data-evento="reservar_topo">Reservar mesa</a>
+</header>
+
+<main id="conteudo">
+
+<!-- CENA 1 · abertura -->
+<section class="abertura" id="abertura" aria-labelledby="h1">
+  <div class="foto">
+    <picture>
+      <source media="(max-width: 767px)" srcset="img/fotos/1776810250102-7459c4e0edc9-w780.webp 780w, img/fotos/1776810250102-7459c4e0edc9-w1100.webp 1100w" sizes="100vw">
+      <img src="img/fotos/1542834369-f10ebf06d3e0-w1920.webp" srcset="img/fotos/1542834369-f10ebf06d3e0-w1280.webp 1280w, img/fotos/1542834369-f10ebf06d3e0-w1920.webp 1920w, img/fotos/1542834369-f10ebf06d3e0-w2560.webp 2560w" sizes="100vw" alt="Fatias de pizza sendo levantadas, com o queijo derretido esticando" width="1920" height="1280" fetchpriority="high">
+    </picture>
+    <span class="ilustrativa">imagem ilustrativa</span>
+  </div>
+  <div class="porta" aria-hidden="true"></div>
+  <div class="conteudo">
+    <span class="aberto" data-aberto data-estado="aberto"><i></i><span>Terça a domingo, das 18h às 23h</span></span>
+    <h1 id="h1"><span class="nome">Cantina Nonna Lia:</span> pizza e massa aberta à mão em Vila Aurora, desde 1998</h1>
+    <p class="sub">Pizza, massa feita na casa e lasanha saindo do forno, de terça a domingo, na Av. dos Imigrantes, 880. Escolha o dia e a mesa fica com você.</p>
+    <div class="acoes">
+      <a class="reservar grande" href="#reservar" data-evento="reservar_abertura">Reservar mesa</a>
+      <a class="ligar" href="tel:+5511967886969" data-evento="ligar_abertura"><u>ou ligue (11) 96788-6969</u></a>
+    </div>
+    <p class="descer" aria-hidden="true">Role devagar: a primeira fatia é sua</p>
+  </div>
+</section>
+
+<!-- CENA 2 · a fatia que puxa o queijo (cena-assinatura) -->
+<section class="cena pizza" id="pizza" aria-labelledby="h-pizza">
+  <div class="texto">
+    <h2 class="titulo-cena" id="h-pizza" data-split>Pizzaria em Vila Aurora: a fatia que puxa o queijo</h2>
+    <p class="lead">A pizza sai do forno inteira e vai para a mesa. Role a página e tire a primeira fatia.</p>
+    <p class="nota-demo">Margherita, calabresa, quatro queijos e a da nonna, com linguiça da casa e abobrinha. A grande, de 8 fatias, sai de R$ 69 a R$ 94.</p>
+    <a class="reservar" href="#reservar" data-evento="reservar_pizza">Reservar mesa</a>
+  </div>
+  <div class="palco" id="palco">
+    <img class="base" src="img/fotos/1669490883041-2d0ac48bc4c8-w1400.webp" alt="Pizza inteira vista de cima, numa tábua de madeira, com folhas de manjericão" width="1400" height="1400" loading="lazy">
+    <svg id="buraco" aria-hidden="true"><defs><radialGradient id="gTabua" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#2e1f12"/><stop offset=".6" stop-color="#4a321d"/><stop offset="1" stop-color="#5e4026"/></radialGradient></defs><path fill="url(#gTabua)" stroke="rgba(150,52,18,.55)" stroke-width="7" stroke-linejoin="round" opacity="0"/></svg>
+    <svg id="fios" aria-hidden="true"></svg>
+    <div class="fatia" aria-hidden="true"><img src="img/fotos/1669490883041-2d0ac48bc4c8-w1400.webp" alt="" width="1400" height="1400" loading="lazy"></div>
+    <p class="legenda-fatia" aria-hidden="true"><span>o corte</span><span>o queijo estica</span><span>pronta para a mesa</span></p>
+    <span class="ilustrativa">imagem ilustrativa</span>
+  </div>
+</section>
+
+<!-- CENA 3 · a massa aberta à mão -->
+<section class="cena massa" id="massa" aria-labelledby="h-massa">
+  <div class="quadros">
+    <figure class="quadro"><img src="img/fotos/1513553016575-0ccd93e15315-w1800.webp" alt="Farinha na bancada com um ovo no meio" width="1800" height="1200" loading="lazy"><figcaption>A farinha na bancada</figcaption></figure>
+    <figure class="quadro"><img src="img/fotos/1517686469429-8bdb88b9f907-w1800.webp" alt="Mãos sovando a massa na bancada enfarinhada, com um rolo ao lado" width="1800" height="1200" loading="lazy"><figcaption>As mãos na massa</figcaption></figure>
+    <figure class="quadro"><img src="img/fotos/1615502731859-ff87646c51bd-w1800.webp" alt="Mãos levantando fitas de massa fresca recém-cortada" width="1800" height="1200" loading="lazy"><figcaption>Aberta e cortada</figcaption></figure>
+    <figure class="quadro"><img src="img/fotos/1628169822580-ca53b886cdc9-w1800.webp" alt="Ninhos de massa fresca na bancada" width="1800" height="1200" loading="lazy"><figcaption>Pronta para a panela</figcaption></figure>
+  </div>
+  <div class="stories" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
+  <div class="texto">
+    <span class="selo-insta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>O vídeo que mais rendeu no Instagram da casa: 2.900 curtidas e 140 comentários</span>
+    <h2 class="titulo-cena" id="h-massa" data-split>Massa artesanal aberta à mão, em Vila Aurora</h2>
+    <p class="nota-demo">Neste modelo, fotos ilustrativas fazem as vezes do vídeo. Num site de cliente, entra aqui o vídeo da própria cozinha.</p>
+  </div>
+  <span class="ilustrativa">imagens ilustrativas</span>
+</section>
+
+<!-- CENA 4 · o forno e o cardápio -->
+<section class="cena forno" id="forno" aria-labelledby="h-forno">
+  <div class="foto"><img src="img/fotos/1792354382800-ddef537c5da7-w1920.webp" alt="Lasanha dourando dentro do forno aceso" width="1920" height="2880" loading="lazy"></div>
+  <div class="texto">
+    <h2 class="titulo-cena" id="h-forno" data-split>Cantina italiana em Vila Aurora: o que sai da cozinha</h2>
+    <ul class="pratos">
+      <li><h3>Pizzas</h3><p>Da casa, para dividir na mesa.</p><p class="preco">Margherita, calabresa, quatro queijos e da nonna: R$ 69 a R$ 94 a grande</p></li>
+      <li><h3>Massas</h3><p>Abertas à mão, como no vídeo da casa.</p><p class="preco">Talharim, pappardelle ou nhoque, ao sugo, à bolonhesa ou ao ragu de linguiça: R$ 58 a R$ 76</p></li>
+      <li><h3>Lasanha</h3><p>Saindo do forno: o terceiro post mais curtido da casa, 1.800 curtidas.</p><p class="preco">À bolonhesa: R$ 72 a individual, R$ 165 a travessa para três</p></li>
+    </ul>
+    <a class="link-texto" aria-disabled="true" title="Botão de exemplo" data-evento="cardapio">Ver o cardápio completo (o mesmo do QR code das mesas)</a>
+    <a class="reservar" href="#reservar" data-evento="reservar_cardapio" style="justify-self:start">Reservar mesa</a>
+  </div>
+  <span class="ilustrativa">imagem ilustrativa</span>
+</section>
+
+<!-- BLOCO · desde 1998 -->
+<section class="casa" id="casa" aria-labelledby="h-casa">
+  <div class="cabeca">
+    <h2 class="titulo-cena" id="h-casa" data-split>Desde 1998 na mesma avenida</h2>
+    <p class="lead">O letreiro da fachada diz "Cantina Nonna Lia, desde 1998". Quem abriu a porta foi a nonna Lia, com as receitas da família. Hoje o neto, Caio, cuida do salão, e a massa continua sendo aberta à mão todo fim de tarde.</p>
+  </div>
+  <ul class="numeros">
+    <li><strong data-conta="1998" data-sem-milhar>1998</strong><span>o ano no letreiro da fachada</span></li>
+    <li><strong data-conta="640">640</strong><span>avaliações no Google</span></li>
+    <li><strong data-conta="8200">8.200</strong><span>pessoas seguem a casa no Instagram</span></li>
+    <li><strong data-conta="2100">2.100</strong><span>curtidas no post "a nonna de verdade"</span></li>
+  </ul>
+  <p class="lead">Citada pela Gazeta de Vila Aurora na matéria "As cantinas que resistem" (2025).</p>
+  <p class="fonte-nota">Fontes, consultadas em 27/11/2026: Perfil da cantina no Google (640 avaliações, nota 3,8); Instagram @cantinanonnalia; Gazeta de Vila Aurora (2025).</p>
+</section>
+
+<!-- CENA 5 · reservar -->
+<section class="cena reserva" id="reservar" aria-labelledby="h-reservar">
+  <div class="foto"><img src="img/fotos/1561305385-5597da08e688-w1800.webp" alt="Salão de restaurante à noite, com as mesas postas e vazias" width="1800" height="2700" loading="lazy"></div>
+  <p class="titulo-cena chamada" aria-hidden="true" data-reveal>A mesa de hoje à noite</p>
+  <form class="painel" id="form-reserva" data-reveal novalidate>
+    <h2 id="h-reservar">Reservar mesa</h2>
+    <fieldset>
+      <legend>Dia</legend>
+      <div class="fichas" id="dias"><button type="button" class="ficha" aria-pressed="true" data-dia="terça">Terça</button><button type="button" class="ficha" aria-pressed="false" data-dia="sábado">Sábado</button><button type="button" class="ficha" aria-pressed="false" data-dia="domingo">Domingo</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Horário</legend>
+      <div class="fichas" id="horas"><button type="button" class="ficha" aria-pressed="false" data-h="18">18h</button><button type="button" class="ficha" aria-pressed="false" data-h="19">19h</button><button type="button" class="ficha" aria-pressed="true" data-h="20">20h</button><button type="button" class="ficha" aria-pressed="false" data-h="21">21h</button><button type="button" class="ficha" aria-pressed="false" data-h="22">22h</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Pessoas</legend>
+      <div class="contador"><button type="button" id="menos" aria-label="Uma pessoa a menos">−</button><output id="pessoas" aria-live="polite">4</output><button type="button" id="mais" aria-label="Uma pessoa a mais">+</button></div>
+    </fieldset>
+    <div>
+      <label for="nome">Seu nome</label>
+      <input type="text" id="nome" name="nome" autocomplete="given-name" aria-describedby="erro-nome">
+      <p class="erro" id="erro-nome" role="alert"></p>
+    </div>
+    <p class="previa-rot">A mensagem que vai sair</p>
+    <p class="previa" id="previa" aria-live="polite">Olá, Cantina Nonna Lia! Quero reservar uma mesa.</p>
+    <button type="submit" class="reservar grande" data-evento="reservar_enviar">Enviar reserva pelo WhatsApp</button>
+    <p class="miudo">Neste modelo nada é gravado: a mensagem abre no WhatsApp da Nocodeia. Prefere ligar? <a href="tel:+5511967886969" data-evento="ligar_reserva">(11) 96788-6969</a>.</p>
+  </form>
+  <span class="ilustrativa">imagem ilustrativa</span>
+</section>
+
+<!-- CENA 6 · onde fica -->
+<section class="cena onde" id="onde" aria-labelledby="h-onde">
+  <div class="foto"><img src="img/fotos/1646076620791-f42c8cf73cb6-w1800.webp" alt="Rua de pedra à noite, com mesas na calçada e luzes acesas" width="1800" height="2700" loading="lazy"></div>
+  <div class="texto">
+    <span class="aberto" data-aberto data-estado="aberto"><i></i><span>Terça a domingo, das 18h às 23h</span></span>
+    <h2 class="titulo-cena" id="h-onde" data-split>Restaurante italiano na Av. dos Imigrantes, 880</h2>
+    <dl class="dados">
+      <div><dt>Bairro</dt><dd>Vila Aurora (SP)</dd></div>
+      <div><dt>Horário</dt><dd>Terça a domingo, das 18h às 23h</dd></div>
+      <div><dt>Telefone</dt><dd>(11) 96788-6969</dd></div>
+    </dl>
+    <div class="links-onde">
+      <a class="reservar" href="#reservar" data-evento="reservar_onde">Reservar mesa</a>
+      <a class="link-texto" aria-disabled="true" title="Botão de exemplo" data-evento="rotas">Como chegar</a>
+      <a class="link-texto" href="tel:+5511967886969" data-evento="ligar_onde">Ligar</a>
+    </div>
+  </div>
+  <span class="ilustrativa">imagem ilustrativa</span>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="perguntas" id="perguntas" aria-labelledby="h-perguntas">
+  <h2 class="titulo-cena" id="h-perguntas" data-split>Perguntas de quem vem pela primeira vez</h2>
+  <div>
+    <details open><summary>Qual o horário da Cantina Nonna Lia?</summary><p>De terça a domingo, das 18h às 23h. Às segundas a casa não abre.</p></details>
+    <details><summary>Onde fica a cantina?</summary><p>Na Av. dos Imigrantes, 880, em Vila Aurora (SP).</p></details>
+    <details><summary>Como reservo uma mesa?</summary><p>Pelo botão "Reservar mesa": você escolhe o dia, o horário e quantas pessoas, e a mensagem sai pronta. A cantina confirma a reserva.</p></details>
+    <details><summary>A cantina entrega em casa?</summary><p>Entrega, sim: pelo WhatsApp da casa, de terça a domingo, das 18h30 às 22h30, num raio de 4 km de Vila Aurora. A taxa é de R$ 8 e o pedido chega em 40 a 60 minutos. Aceitamos Pix, cartão de débito e crédito, e dinheiro.</p></details>
+    <details><summary>Tem estacionamento?</summary><p>Tem: o estacionamento conveniado fica ao lado, na própria avenida, e quem janta na cantina paga R$ 15 por até 3 horas. Também há vaga na rua depois das 19h.</p></details>
+    <details><summary>Tem opção sem glúten?</summary><p>Tem talharim sem glúten e massa de pizza sem glúten, feitos em separado, com acréscimo de R$ 10. Avise na reserva. A cozinha trabalha com farinha de trigo, então quem tem doença celíaca deve falar com a equipe antes de pedir.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="linha">
+    <div>
+      <h2>Cantina Nonna Lia</h2>
+      <p>Av. dos Imigrantes, 880, Vila Aurora (SP)<br>Terça a domingo, das 18h às 23h<br>(11) 96788-6969</p>
+    </div>
+    <div>
+      <p>Instagram: @cantinanonnalia</p>
+    </div>
+  </div>
+  <p class="priv"><strong>Privacidade.</strong> Este é um modelo de site com empresa fictícia, criado pela Nocodeia. Ele não grava nada do que você digita, não usa cookies e não tem ferramentas de medição ligadas. Num site de cliente, entram o aviso de cookies, com aceitar e recusar, e a política de privacidade.</p>
+  <p class="creditos">Fotos ilustrativas do Unsplash, não são da cantina: Brenna Huff e Brelyn Bashrum (abertura), Narek Petrosyan (pizza), Elle Hughes, Nadya Spetnitskaya, Margaret Jaszowska e Anima Visual (massa), Benjamin Chambon (lasanha), Nina Hill (salão), Rohit Tandon (rua).</p>
+  <a class="feito-por" href="https://nocodeiaww.com/?utm_source=cantina-nonna-lia&amp;utm_medium=selo-rodape&amp;utm_campaign=modelos-de-site" target="_blank" rel="noopener" aria-label="Site criado por Nocodeia (abre o site da Nocodeia)">
+    <span>Site criado por</span>
+    <img src="img/nocodeia-selo.webp" alt="Nocodeia" width="153" height="56" loading="lazy">
+  </a>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <span class="aberto" data-aberto data-estado="aberto"><i></i><span>Terça a domingo, das 18h às 23h</span></span>
+  <a class="reservar" href="#reservar" tabindex="-1" data-evento="reservar_barra">Reservar mesa</a>
+</div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
+<script>
+const WHATSAPP_NUMERO = "5511967886969"; // WhatsApp da Nocodeia
+
+/* ---------- horário de São Paulo: aberto agora? ---------- */
+const DIAS = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+function agoraSP(){ try{ return new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"})); }catch(e){ return new Date(); } }
+function abreNoDia(d){ return d !== 1; } // terça a domingo; segunda fecha
+function estado(){
+  const n = agoraSP(), d = n.getDay(), h = n.getHours() + n.getMinutes()/60;
+  if (abreNoDia(d) && h >= 18 && h < 23) return {aberto:true, txt:"Aberto agora, até as 23h"};
+  if (abreNoDia(d) && h < 18) return {aberto:false, txt:"Abre hoje às 18h"};
+  let k = 1; while(!abreNoDia((d+k)%7)) k++;
+  return {aberto:false, txt: k===1 ? "Abre amanhã às 18h" : "Abre " + DIAS[(d+k)%7] + " às 18h"};
+}
+(function marcaEstado(){
+  const e = estado();
+  document.querySelectorAll("[data-aberto]").forEach(el => {
+    el.dataset.estado = e.aberto ? "aberto" : "fechado";
+    el.querySelector("span").textContent = e.txt;
+  });
+})();
+
+/* ---------- reserva: dias, horas, pessoas, mensagem ---------- */
+(function reserva(){
+  const form = document.getElementById("form-reserva");
+  const boxDias = document.getElementById("dias"), boxHoras = document.getElementById("horas");
+  const out = document.getElementById("pessoas"), nome = document.getElementById("nome");
+  const erro = document.getElementById("erro-nome"), previa = document.getElementById("previa");
+  const n = agoraSP(); const hAgora = n.getHours() + n.getMinutes()/60;
+  const dd = x => String(x).padStart(2,"0");
+  let dias = [], k = 0;
+  while (dias.length < 5 && k < 14){
+    const dt = new Date(n); dt.setDate(n.getDate()+k);
+    if (abreNoDia(dt.getDay()) && !(k===0 && hAgora >= 22)){
+      const rot = k===0 ? "Hoje" : k===1 ? "Amanhã" : DIAS[dt.getDay()].replace(/^./,c=>c.toUpperCase()) + " " + dd(dt.getDate()) + "/" + dd(dt.getMonth()+1);
+      dias.push({rot, hoje:k===0, msg: DIAS[dt.getDay()] + ", " + dd(dt.getDate()) + "/" + dd(dt.getMonth()+1)});
+    }
+    k++;
+  }
+  boxDias.innerHTML = "";
+  dias.forEach((d,i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "ficha"; b.textContent = d.rot; b.setAttribute("aria-pressed", i===0 ? "true":"false");
+    b.dataset.i = i; boxDias.appendChild(b);
+  });
+  let sel = {dia:0, h:20, p:4};
+  function marca(box, attr, val){ box.querySelectorAll(".ficha").forEach(b => b.setAttribute("aria-pressed", String(b.dataset[attr]) === String(val) ? "true":"false")); }
+  function ajustaHoras(){
+    const hoje = dias[sel.dia] && dias[sel.dia].hoje;
+    let primeira = null;
+    boxHoras.querySelectorAll(".ficha").forEach(b => {
+      const passou = hoje && Number(b.dataset.h) <= hAgora;
+      b.disabled = passou; if (!passou && primeira === null) primeira = Number(b.dataset.h);
+    });
+    if (hoje && sel.h <= hAgora && primeira !== null) sel.h = primeira;
+    marca(boxHoras, "h", sel.h);
+  }
+  function texto(){
+    const d = dias[sel.dia];
+    return "Olá, Cantina Nonna Lia! Quero reservar uma mesa.\nDia: " + (d ? d.msg : "") + "\nHorário: " + sel.h + "h\nPessoas: " + sel.p + "\nNome: " + (nome.value.trim() || "(seu nome)");
+  }
+  function atualiza(){ out.textContent = sel.p; previa.textContent = texto(); }
+  boxDias.addEventListener("click", e => { const b = e.target.closest(".ficha"); if(!b) return; sel.dia = Number(b.dataset.i); marca(boxDias,"i",sel.dia); ajustaHoras(); atualiza(); });
+  boxHoras.addEventListener("click", e => { const b = e.target.closest(".ficha"); if(!b || b.disabled) return; sel.h = Number(b.dataset.h); marca(boxHoras,"h",sel.h); atualiza(); });
+  document.getElementById("menos").addEventListener("click", () => { sel.p = Math.max(1, sel.p-1); atualiza(); });
+  document.getElementById("mais").addEventListener("click", () => { sel.p = Math.min(30, sel.p+1); atualiza(); });
+  nome.addEventListener("input", () => { if (nome.value.trim()){ erro.textContent = ""; nome.removeAttribute("aria-invalid"); } atualiza(); });
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    if (!nome.value.trim()){ erro.textContent = "Escreva o seu nome para a cantina saber de quem é a mesa."; nome.setAttribute("aria-invalid","true"); nome.focus(); return; }
+    window.open("https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(texto()), "_blank", "noopener");
+  });
+  ajustaHoras(); atualiza();
+})();
+
+/* ---------- topo e barra do celular ---------- */
+(function topoEBarra(){
+  const topo = document.getElementById("topo"), barra = document.getElementById("barra");
+  const abertura = document.getElementById("abertura"), reserva = document.getElementById("reservar");
+  let passouAbertura = false, naReserva = false;
+  const aplica = () => {
+    // Topo sólido já no primeiro movimento: o texto da abertura nunca passa por baixo dele (29/11/2026).
+    topo.classList.toggle("cheio", passouAbertura || window.scrollY > 8);
+    barra.classList.toggle("on", passouAbertura && !naReserva);
+  };
+  addEventListener("scroll", aplica, {passive:true}); aplica();
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(([e]) => { passouAbertura = !e.isIntersecting || e.intersectionRatio < .35; aplica(); }, {threshold:[0,.35,1]}).observe(abertura);
+    new IntersectionObserver(([e]) => { naReserva = e.isIntersecting; aplica(); }, {threshold:.25}).observe(reserva);
+  }
+})();
+
+/* ---------- geometria da fatia (cena-assinatura) ---------- */
+const PIZZA = { cx:.509, cy:.544, r:.34, a0:81, a1:129, raio:1.05 }; // em fração da foto quadrada; ângulos em graus (0 = direita, sentido horário)
+const rad = a => a*Math.PI/180;
+function pontosFatia(){
+  const pts = [[PIZZA.cx, PIZZA.cy]];
+  for (let a = PIZZA.a0; a <= PIZZA.a1 + .01; a += 2){
+    pts.push([PIZZA.cx + PIZZA.r*PIZZA.raio*Math.cos(rad(a)), PIZZA.cy + PIZZA.r*PIZZA.raio*Math.sin(rad(a))]);
+  }
+  return pts;
+}
+function montaFatia(){
+  const palco = document.getElementById("palco"); if (!palco) return null;
+  const W = palco.clientWidth, H = palco.clientHeight, S = Math.max(W, H) * (W < 600 ? 1.22 : 1);
+  const bx = (W - S)/2, by = (H - S)/2;
+  palco.style.setProperty("--bs", S + "px"); palco.style.setProperty("--bx", bx + "px"); palco.style.setProperty("--by", by + "px");
+  const pts = pontosFatia();
+  const fatiaImg = palco.querySelector(".fatia img");
+  const poly = "polygon(" + pts.map(p => (p[0]*100).toFixed(2) + "% " + (p[1]*100).toFixed(2) + "%").join(",") + ")";
+  fatiaImg.style.clipPath = poly; fatiaImg.style.webkitClipPath = poly;
+  const px = p => [bx + p[0]*S, by + p[1]*S];
+  const d = pts.map((p,i) => (i?"L":"M") + px(p).map(v=>v.toFixed(1)).join(" ")).join(" ") + "Z";
+  const buraco = document.querySelector("#buraco path"); buraco.setAttribute("d", d);
+  const meio = rad((PIZZA.a0 + PIZZA.a1)/2);
+  const C = px([PIZZA.cx, PIZZA.cy]), R = PIZZA.r*S;
+  const O = [C[0] + Math.cos(meio)*R*.55, C[1] + Math.sin(meio)*R*.55]; // centro de giro da fatia
+  const amostras = [];
+  [PIZZA.a0, PIZZA.a1].forEach(a => [.2,.34,.48,.62,.76,.9].forEach(t => amostras.push([C[0] + Math.cos(rad(a))*R*t, C[1] + Math.sin(rad(a))*R*t, t])));
+  const svg = document.getElementById("fios");
+  svg.innerHTML = amostras.map(() => '<path fill="none" stroke="#F4D488" stroke-linecap="round"/>').join("");
+  return {palco, O, R, meio, amostras, fios:[...svg.querySelectorAll("path")], buraco, fatia: palco.querySelector(".fatia")};
+}
+let GEO = null;
+function desenhaFatia(p){
+  if (!GEO) return;
+  const ease = t => t<.5 ? 2*t*t : 1 - Math.pow(-2*t+2,2)/2;
+  const m = ease(Math.min(1, Math.max(0, (p - .12)/.7)));          // movimento da fatia
+  const dist = GEO.R * .52 * m;
+  const dx = Math.cos(GEO.meio)*dist, dy = Math.sin(GEO.meio)*dist;
+  const rot = -7*m, esc = 1 + .07*m;
+  gsap.set(GEO.fatia, {x:dx, y:dy, rotation:rot, scale:esc, transformOrigin: (GEO.O[0] - parseFloat(GEO.palco.style.getPropertyValue("--bx"))) + "px " + (GEO.O[1] - parseFloat(GEO.palco.style.getPropertyValue("--by"))) + "px"});
+  GEO.buraco.setAttribute("opacity", String(Math.min(1, m*2.2)));
+  const quebra = Math.min(1, Math.max(0, (m - .55)/.35));          // os fios arrebentam no fim
+  const c = Math.cos(rad(rot)), s = Math.sin(rad(rot));
+  GEO.amostras.forEach((q, i) => {
+    const vx = (q[0] - GEO.O[0])*esc, vy = (q[1] - GEO.O[1])*esc;
+    const x2 = GEO.O[0] + vx*c - vy*s + dx, y2 = GEO.O[1] + vx*s + vy*c + dy;
+    const len = Math.hypot(x2 - q[0], y2 - q[1]);
+    const largura = Math.max(1, (9 - q[2]*4.5) * (1 - m*.6));
+    const solta = quebra * (0.6 + (i%3)*.2);
+    const curva = (i%2 ? .22 : .3) * len, meioX = (q[0] + x2)/2 + (i%3 - 1)*len*.06, meioY = (q[1] + y2)/2 + curva;
+    const path = GEO.fios[i];
+    path.setAttribute("d", "M" + q[0].toFixed(1) + " " + q[1].toFixed(1) + " Q" + meioX.toFixed(1) + " " + meioY.toFixed(1) + " " + x2.toFixed(1) + " " + y2.toFixed(1));
+    path.setAttribute("stroke-width", largura.toFixed(2));
+    path.setAttribute("opacity", (m < .02 ? 0 : Math.max(0, .95 - solta)).toFixed(2));
+  });
+  const leg = document.querySelectorAll(".legenda-fatia span");
+  const passo = p < .3 ? 0 : p < .72 ? 1 : 2;
+  leg.forEach((el,i) => el.classList.toggle("on", i === passo));
+}
+
+/* ---------- movimento ---------- */
+window.addEventListener("DOMContentLoaded", () => {
+  const html = document.documentElement;
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!window.gsap || !window.ScrollTrigger){ html.classList.remove("has-motion"); return; }
+  gsap.registerPlugin(ScrollTrigger);
+  html.classList.add("js-fatia");
+  GEO = montaFatia();
+  const celular = () => innerWidth < 768;
+
+  if (reduz){ desenhaFatia(.62); return; } // sem rolagem suave, sem cena presa: estado final parado
+
+  const lenis = new Lenis({ lerp:.09, smoothWheel:true, wheelMultiplier:.9, anchors:{ offset:-90 } });
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t*1000));
+  gsap.ticker.lagSmoothing(0);
+
+  // títulos abaixo da primeira tela: palavra por palavra
+  gsap.utils.toArray("[data-split]").forEach(el => {
+    const txt = el.textContent; el.setAttribute("aria-label", txt.trim()); el.textContent = "";
+    txt.split(/(\s+)/).forEach(p => {
+      if (!p.trim()) return el.append(p);
+      const m = document.createElement("span"), w = document.createElement("span");
+      m.className = "mask"; m.setAttribute("aria-hidden","true"); w.className = "w"; w.textContent = p; m.append(w); el.append(m);
+    });
+    gsap.from(el.querySelectorAll(".w"), { yPercent:110, opacity:0, duration:.95, ease:"power4.out", stagger:.045,
+      scrollTrigger:{ trigger:el, start:"top 85%", once:true } });
+  });
+
+  // cena 1: a foto desce um pouco mais devagar que a página
+  gsap.to(".abertura .foto", { yPercent:14, ease:"none", scrollTrigger:{ trigger:".abertura", start:"top top", end:"bottom top", scrub:1 } });
+
+  // cena 2: a fatia (presa)
+  const estadoFatia = {p:0};
+  gsap.to(estadoFatia, { p:1, ease:"none", onUpdate:() => desenhaFatia(estadoFatia.p),
+    scrollTrigger:{ trigger:"#pizza", start:"top top", end:() => "+=" + innerHeight*(celular() ? 1.1 : 1.6), pin:true, scrub:1, anticipatePin:1, invalidateOnRefresh:true } });
+  desenhaFatia(0);
+
+  // cena 3: a massa (presa), quadros que trocam e barra dos stories
+  const quadros = gsap.utils.toArray(".quadro"), barras = gsap.utils.toArray(".stories b");
+  const tlMassa = gsap.timeline({ scrollTrigger:{ trigger:"#massa", start:"top top", end:() => "+=" + innerHeight*(celular() ? 1.2 : 2), pin:true, scrub:1, anticipatePin:1, invalidateOnRefresh:true } });
+  quadros.forEach((q, i) => {
+    tlMassa.to(barras[i], { scaleX:1, ease:"none", duration:1 }, i);
+    tlMassa.fromTo(q.querySelector("img"), { scale:1.08 }, { scale:1, ease:"none", duration:1 }, i);
+    if (i > 0) tlMassa.to(q, { opacity:1, ease:"none", duration:.25 }, i - .05);
+  });
+
+  // cena 4: o forno se abre de baixo para cima
+  gsap.fromTo(".forno .foto", { clipPath:"inset(38% 0% 0% 0%)" }, { clipPath:"inset(0% 0% 0% 0%)", ease:"none",
+    scrollTrigger:{ trigger:".forno", start:"top 90%", end:"top 10%", scrub:1 } });
+  gsap.fromTo(".forno .foto img", { scale:1.18 }, { scale:1, ease:"none", scrollTrigger:{ trigger:".forno", start:"top bottom", end:"bottom top", scrub:1 } });
+
+  // bloco desde 1998: contadores até o número real
+  gsap.utils.toArray("[data-conta]").forEach(el => {
+    const fim = Number(el.dataset.conta), semMilhar = el.hasAttribute("data-sem-milhar"), o = {v: semMilhar ? 1900 : 0};
+    const fmt = v => semMilhar ? String(Math.round(v)) : Math.round(v).toLocaleString("pt-BR");
+    gsap.to(o, { v:fim, duration:1.5, ease:"power2.out", scrollTrigger:{ trigger:el, start:"top 88%", once:true }, onUpdate:() => el.textContent = fmt(o.v), onComplete:() => el.textContent = fmt(fim) });
+  });
+
+  // cena 5: o salão em parallax e o painel que sobe
+  gsap.to(".reserva .foto", { yPercent:8, ease:"none", scrollTrigger:{ trigger:".reserva", start:"top bottom", end:"bottom top", scrub:1 } });
+  gsap.set("[data-reveal]", { y:48 });
+  ScrollTrigger.batch("[data-reveal]", { start:"top 85%", once:true, onEnter: b => gsap.to(b, { autoAlpha:1, y:0, stagger:.12, duration:1, ease:"power4.out" }) });
+
+  // cena 6: a rua se aproxima
+  gsap.fromTo(".onde .foto img", { scale:1.2 }, { scale:1, ease:"none", scrollTrigger:{ trigger:".onde", start:"top bottom", end:"bottom bottom", scrub:1 } });
+
+  let w = innerWidth;
+  addEventListener("resize", () => { if (Math.abs(innerWidth - w) > 40){ w = innerWidth; GEO = montaFatia(); desenhaFatia(estadoFatia.p); } });
+  addEventListener("load", () => { GEO = montaFatia(); desenhaFatia(estadoFatia.p); ScrollTrigger.refresh(); });
+  document.fonts && document.fonts.ready.then(() => ScrollTrigger.refresh());
+});
+</script>
+</body>
+</html>
