@@ -62,7 +62,7 @@ export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
 /**
  * Topo do site.
  * l: idioma; idiomas: { pt, en, es } com o endereço desta página em cada idioma;
- * naHome: true na própria home (links viram âncoras da página); atual: 'casos' | 'blog' marca o item do menu.
+ * naHome: true na própria home (links viram âncoras da página); atual: 'casos' | 'modelos' | 'blog' marca o item do menu.
  */
 export function topo(l, { idiomas, naHome = false, atual = null }) {
   const c = textos(l), emp = empresa(), base = IDIOMAS[l].base;
@@ -70,6 +70,8 @@ export function topo(l, { idiomas, naHome = false, atual = null }) {
   const itens = [
     [ancora('o-que-fazemos'), c.menu.o_que_fazemos, null],
     [naHome ? '#casos' : urlCasos(l), c.menu.casos, 'casos'],
+    // Modelos de site: só em português (a galeria /modelos/ não tem versão em inglês nem em espanhol)
+    ...(c.menu.modelos ? [['/modelos/', c.menu.modelos, 'modelos']] : []),
     [ancora('para-quem'), c.menu.para_quem, null],
     [ancora('como-funciona'), c.menu.como_funciona, null],
     [ancora('duvidas'), c.menu.duvidas, null],
@@ -102,7 +104,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a><a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }

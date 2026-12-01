@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { avisoCookies } from '../_blog/aviso-cookies.mjs';
 import { topo, rodape, zapFlutuante, gtmAdiado, gtmNoscript, pular, cssArquivo } from './casca.mjs';
+import { MODELOS } from './modelos.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const SITE = join(AQUI, '..');
@@ -72,10 +73,16 @@ function pagina(l, c, emp, disponiveis) {
   const paineis = c.servicos.itens.map((s, i) => {
     const ex = s.exemplo || {};
     const link = ex.link ? `<a href="${esc(ex.link)}"${linkExterno(ex.link)}>${esc(ex.link_texto || c.casos.ver_case)} →</a>` : '';
+    // faixa de modelos de site (só onde o conteúdo tiver o bloco "modelos": hoje, a aba Site em português)
+    const M = s.modelos;
+    const modelos = M ? `<div class="mods">
+<div class="mods-cab"><div><strong>${txt(M.titulo)}</strong><p>${txt(M.texto)}</p></div><a href="/modelos/">${esc(M.link_texto)} →</a></div>
+<ul>${MODELOS.map(m => `<li><a href="/modelos/${m.slug}/"><img src="/modelos/img/${m.slug}-mini.jpg" width="560" height="350" alt="" loading="lazy" decoding="async"><span>${esc(m.ramo)}</span><b>${esc(m.nome)}</b></a></li>`).join('')}</ul>
+</div>` : '';
     return `<div class="panel" role="tabpanel" id="painel-${s.id}" aria-labelledby="aba-${s.id}" tabindex="0"${i ? ' hidden' : ''}>
 <div><h3>${txt(s.titulo)}</h3><ul>${s.entregas.map(e => `<li>${txt(e)}</li>`).join('')}</ul><p class="time">${txt(s.prazo)}</p></div>
 ${ex.nome ? `<div class="case"><small>${esc(c.servicos.rotulo_exemplo)}</small><strong>${txt(ex.nome)}</strong><p>${txt(ex.texto)}</p>${link}</div>` : ''}
-</div>`;
+${modelos}</div>`;
   }).join('\n');
 
   const linhasCasos = c.casos.itens.map(k =>

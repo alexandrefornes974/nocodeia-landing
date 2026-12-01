@@ -9,6 +9,7 @@ meta:
 menu:
   o_que_fazemos: O que fazemos
   casos: Casos
+  modelos: Modelos
   para_quem: Para quem
   como_funciona: Como funciona
   duvidas: Dúvidas
@@ -53,6 +54,11 @@ servicos:
         texto: Página do produto com o texto pronto no código, que o Google e as IAs leem na primeira visita, e cadastro para teste de 14 dias sem cartão.
         link: https://proactacrm.com/
         link_texto: Ver o site
+      # faixa com as capas dos modelos (lista em _home/modelos.mjs); só existe em português
+      modelos:
+        titulo: Veja modelos de site que criamos
+        texto: Empresas fictícias, para você ver como pode ficar o da sua. Abra e navegue como se fosse o cliente.
+        link_texto: Ver todos os modelos
     - id: ia-no-atendimento
       nome: IA no atendimento
       titulo: IA que atende seus clientes no site, WhatsApp, Instagram ou Telegram

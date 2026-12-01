@@ -28,7 +28,7 @@ img{display:block;max-width:100%;height:auto}
 .nav .logo img{width:120px;height:44px}
 .menu{display:flex;align-items:center;gap:1.4rem}
 .menu ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;font-size:.95rem;color:var(--muted)}
-.menu ul a{text-decoration:none}
+.menu ul a{text-decoration:none;white-space:nowrap}
 .menu ul a:hover{color:var(--text)}
 .idiomas{display:flex;gap:.15rem;font-size:.8rem;font-weight:600}
 .idiomas a{min-width:2.2rem;min-height:2.2rem;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;text-decoration:none;color:var(--muted)}
@@ -42,6 +42,7 @@ img{display:block;max-width:100%;height:auto}
 .burger .painel a{padding:.7rem .8rem;border-radius:8px;text-decoration:none}
 .burger .painel a:hover{background:var(--raise)}
 .burger .idiomas{padding:.4rem .5rem 0;border-top:1px solid var(--line);margin-top:.3rem}
+@media (max-width:1180px){.menu{gap:1rem}.menu ul{gap:.9rem;font-size:.92rem}}
 @media (max-width:1060px){.menu ul{display:none}}
 @media (max-width:760px){.menu>.idiomas,.menu>.btn-cta{display:none}.burger{display:block}}
 
