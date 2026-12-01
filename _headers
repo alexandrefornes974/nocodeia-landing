@@ -15,5 +15,6 @@
 
 # Modelos de site com empresas fictícias (30/11/2026): servem de exemplo, mas não entram no Google
 # nem nas respostas de IA como se fossem negócios reais. A página também tem a meta robots noindex.
-/modelos/*
+# A galeria /modelos/ é indexada (gerada por _paginas/build.mjs); a regra abaixo vale só para as subpastas.
+/modelos/:nome/*
   X-Robots-Tag: noindex, nofollow

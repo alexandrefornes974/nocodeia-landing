@@ -2,6 +2,7 @@
 // Gera as páginas avulsas com o casco comum (_home/casca.mjs), nos três idiomas:
 //   - calculadora de WhatsApp: /calculadora-whatsapp/, /en/whatsapp-cost-calculator/, /es/calculadora-whatsapp/
 //   - política de privacidade: /privacidade/, /en/privacy/, /es/privacidad/
+//   - galeria de modelos de site (só PT): /modelos/ (os modelos ficam em site/modelos/<slug>/, estáticos)
 //   - página de erro: /404.html, /en/404.html, /es/404.html (o Cloudflare Pages usa o 404.html mais próximo da pasta)
 // O conteúdo fica em _paginas/<página>/<idioma>.html; este script só monta a página em volta.
 //
@@ -105,6 +106,46 @@ for (const l of LS) {
     corpo: `<div class="wrap"><article>
 <div class="trilha"><a class="volta" href="${inicio(l)}">${esc(P.volta)}</a></div>
 ${frag('privacidade', l)}</article></div>`,
+  }));
+}
+
+// ---------- modelos de site (só em português) ----------
+// Galeria dos modelos com empresas fictícias, em site/modelos/<slug>/ (páginas estáticas, com noindex).
+// A galeria em si é indexada; os modelos não (ver _headers). Capas: site/modelos/img/<slug>.jpg (print 1280x800).
+const MODELOS = [
+  { slug: 'atelie-pata-feliz', nome: 'Ateliê Pata Feliz', ramo: 'Banho e tosa', titulo: 'Banho e tosa com agendamento pelo WhatsApp',
+    texto: 'Título recheado de foto, espuma que sai com o dedo e um agendamento em que a pessoa escolhe o pet, o serviço e o porte e a mensagem sai pronta no WhatsApp.' },
+  { slug: 'cantina-nonna-lia', nome: 'Cantina Nonna Lia', ramo: 'Restaurante', titulo: 'Pizzaria com reserva e pedido para casa',
+    texto: 'Foto em tela cheia, aviso de aberto ou fechado na hora, cardápio com preços e uma comanda que monta a reserva ou o pedido e manda pelo WhatsApp.' },
+  { slug: 'cantina-nonna-lia-classica', nome: 'Cantina Nonna Lia, versão clássica', ramo: 'Restaurante', titulo: 'Cantina clássica: a lasanha se monta na rolagem',
+    texto: 'O mesmo restaurante com outro estilo: a palavra "Nonna" com a lasanha por dentro, a lasanha montada camada por camada e a comanda de reserva e pedido.' },
+  { slug: 'sorriso-vivo', nome: 'Sorriso Vivo Odontologia', ramo: 'Saúde', titulo: 'Clínica odontológica que explica antes de marcar',
+    texto: 'Tratamentos explicados em linguagem simples, como é a primeira consulta, quem cuida do paciente e a marcação com a mensagem já escrita no WhatsApp.' },
+];
+{
+  const url = '/modelos/', l = 'pt';
+  const titulo = 'Modelos de site para pequenas empresas | Nocodeia';
+  const h1 = 'Modelos de site';
+  const descricao = 'Quatro modelos de site que a Nocodeia criou para empresas fictícias: pet shop, pizzaria, cantina e dentista, com reserva e agendamento pelo WhatsApp.';
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': `${BASE_URL}${url}#pagina`, url: `${BASE_URL}${url}`, name: h1, description: descricao, inLanguage: IDIOMAS[l].html,
+      isPartOf: { '@id': `${BASE_URL}/#site` }, publisher: { '@id': `${BASE_URL}/#empresa` },
+      mainEntity: { '@type': 'ItemList', itemListElement: MODELOS.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.titulo, url: `${BASE_URL}${url}${m.slug}/` })) } },
+    breadcrumb(l, h1, url),
+  ] };
+  const cartoes = MODELOS.map(m => `<div class="cartao"><img src="/modelos/img/${m.slug}.jpg" width="1280" height="800" alt="Topo do modelo de site ${esc(m.nome)}" loading="lazy" decoding="async"><div class="corpo"><div class="linha"><span class="tag">${esc(m.ramo)}</span><span class="cliente">${esc(m.nome)}</span></div><h2><a href="/modelos/${m.slug}/">${esc(m.titulo)}</a></h2><p>${esc(m.texto)}</p><span class="mais" aria-hidden="true">Ver modelo →</span></div></div>`).join('\n');
+  gravar('modelos/index.html', pagina({
+    l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
+    imagem: '/modelos/img/atelie-pata-feliz.jpg', tipoOg: 'website', ld,
+    cssExtra: '.modelos .grade{grid-template-columns:repeat(auto-fill,minmax(min(26rem,100%),1fr))}.modelos .cartao>img{aspect-ratio:16/10;object-position:top}.modelos .aviso{color:var(--muted);font-size:.92rem;margin:1.5rem 0 0;max-width:46rem}',
+    corpo: `<div class="wrap modelos">
+<div class="cabeca"><h1>${esc(h1)}</h1><p>Sites que a Nocodeia criou para empresas fictícias, para você ver como pode ficar o da sua: cada um com um estilo, feito para o celular e com o contato pelo WhatsApp a um toque.</p></div>
+<div class="grade">
+${cartoes}
+</div>
+<p class="aviso">As empresas, os nomes, os endereços e os números dentro dos modelos são fictícios, e as fotos são ilustrativas (Unsplash). Os botões de WhatsApp e de telefone levam à Nocodeia.</p>
+${chamada(l, 'site', 'modelos')}
+</div>`,
   }));
 }
 
