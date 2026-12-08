@@ -19,7 +19,18 @@
     '#stcm-wrapper{--fontFamily:' + (cfg.fonte || 'inherit') + ';--primaryColor:' + cor +
     ';--backgroundColor:#ffffff;--textColor:' + (cfg.corTexto || '#1a1a1a') +
     ';--iconColor:#ffffff;--iconBackgroundColor:' + cor + '}' +
-    '#stcm-wrapper .stcm-button-primary{color:#fff}';
+    '#stcm-wrapper .stcm-button-primary{color:#fff}' +
+    // Celular (desde 08/12/2026, aprovado pelo Alexandre): faixa colada no rodapé, mais baixa, com
+    // "Aceitar" e "Recusar" lado a lado, do mesmo tamanho e com o mesmo destaque (LGPD).
+    '@media (max-width:599px){' +
+    '#stcm-wrapper #stcm-banner,#stcm-wrapper #stcm-banner.stcm-pos-bottom-left,#stcm-wrapper #stcm-banner.stcm-pos-bottom-center{' +
+    'left:0;right:0;bottom:0;width:100%;max-width:100%;max-height:45vh;border-radius:12px 12px 0 0;padding:14px 16px 6px}' +
+    '#stcm-wrapper #stcm-banner p{font-size:14px;line-height:20px;margin:0 0 10px}' +
+    '#stcm-wrapper #stcm-banner .stcm-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:0}' +
+    '#stcm-wrapper #stcm-banner .stcm-button{padding:8px 6px;font-size:14px;line-height:20px;min-height:44px}' +
+    '#stcm-wrapper #stcm-banner .stcm-actions-row{grid-column:1/-1}' +
+    '#stcm-wrapper #stcm-banner .stcm-preferences-button{padding:4px 0;font-size:14px;min-height:32px}' +
+    '#stcm-wrapper #stcm-banner a.stcm-logo{width:32px;height:32px}}';
   d.head.appendChild(estilo);
 
   // A escolha chega por tipo (um callback por categoria); junta tudo e envia uma vez s\u00f3.
