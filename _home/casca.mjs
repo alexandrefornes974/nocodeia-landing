@@ -43,17 +43,26 @@ const ICONE_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke
 export const linkWhatsapp = msg => `https://wa.me/${empresa().whatsapp}?text=${encodeURIComponent(msg)}`;
 export const urlCasos = l => ({ pt: '/casos/', en: '/en/cases/', es: '/es/casos/' })[l];
 
-// Google Tag Manager carregado depois da página (não trava a tela). A fila de dados existe desde o início.
-export const gtmAdiado = () => `<!-- Google Tag Manager carregado depois da página (não trava a tela). A fila de dados existe desde o início. -->
+// Google Tag Manager carregado depois da página (não trava a tela) e SÓ depois do aceite (NW-D02, 08/12/2026):
+// nada do Google sai antes da escolha, nem o sinal sem cookies do modo de consentimento (regra do Alexandre:
+// o ping conta como disparo). Com o aceite salvo de visita anterior, continua esperando 5 s ou a 1ª interação.
+// A fila de dados existe desde o início: o que foi empurrado antes do GTM carregar é lido quando ele chega.
+export const gtmAdiado = () => `<!-- Google Tag Manager: só depois do aceite (Estatísticas ou Marketing) e depois da página. A fila de dados existe desde o início. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-(function(w,d){var foi=0;function gtm(){if(foi)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=${GTM}';d.head.appendChild(j);}
-function depois(){setTimeout(gtm,5000);}
+(function(w,d){var foi=0,pronto=0,ns=(w.NOCODEIA_AVISO&&w.NOCODEIA_AVISO.namespace)||'nocodeia';
+function lido(id){try{return localStorage.getItem('stcm.'+ns+'.consent.'+id)==='true'}catch(e){return false}}
+var ok=lido('analytics')||lido('marketing');
+function gtm(){if(foi||!ok||!pronto)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=${GTM}';d.head.appendChild(j);}
+function ja(){pronto=1;gtm();}
+function depois(){setTimeout(ja,5000);}
 if(d.readyState==='complete')depois();else w.addEventListener('load',depois);
-['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,gtm,{once:true,passive:true});});
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,ja,{once:true,passive:true});});
+var nc=w.ncConsent;if(nc&&nc.atualizar){var at=nc.atualizar;nc.atualizar=function(a,m){at(a,m);var antes=ok;ok=!!(a||m);if(ok&&!antes)ja();};}
 })(window,document);
 </script>`;
-export const gtmNoscript = () => `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+// Sem o <noscript> do GTM: sem JavaScript o aviso de cookies não aparece, então não há aceite (NW-D02).
+export const gtmNoscript = () => '';
 
 const PULAR = { pt: 'Pular para o conteúdo', en: 'Skip to content', es: 'Saltar al contenido' };
 const RODAPE = { pt: 'Rodapé', en: 'Footer', es: 'Pie de página' };

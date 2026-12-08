@@ -17,13 +17,18 @@ w.ncConsent={atualizar:function(a,m){var s=estado(a,m);FILAS.forEach(function(n)
 })(window,document);
 </script>
 <script async src="/kit/aviso-cookies/v1/aviso-cookies.js"></script>
-<!-- Google Tag Manager carregado depois da página (não trava a tela). A fila de dados existe desde o início. -->
+<!-- Google Tag Manager: só depois do aceite (Estatísticas ou Marketing) e depois da página. A fila de dados existe desde o início. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-(function(w,d){var foi=0;function gtm(){if(foi)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-W3GSX8NZ';d.head.appendChild(j);}
-function depois(){setTimeout(gtm,5000);}
+(function(w,d){var foi=0,pronto=0,ns=(w.NOCODEIA_AVISO&&w.NOCODEIA_AVISO.namespace)||'nocodeia';
+function lido(id){try{return localStorage.getItem('stcm.'+ns+'.consent.'+id)==='true'}catch(e){return false}}
+var ok=lido('analytics')||lido('marketing');
+function gtm(){if(foi||!ok||!pronto)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-W3GSX8NZ';d.head.appendChild(j);}
+function ja(){pronto=1;gtm();}
+function depois(){setTimeout(ja,5000);}
 if(d.readyState==='complete')depois();else w.addEventListener('load',depois);
-['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,gtm,{once:true,passive:true});});
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,ja,{once:true,passive:true});});
+var nc=w.ncConsent;if(nc&&nc.atualizar){var at=nc.atualizar;nc.atualizar=function(a,m){at(a,m);var antes=ok;ok=!!(a||m);if(ok&&!antes)ja();};}
 })(window,document);
 </script>
 <meta charset="utf-8">
@@ -54,7 +59,7 @@ if(d.readyState==='complete')depois();else w.addEventListener('load',depois);
 </script>
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3GSX8NZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
 <a class="pular" href="#conteudo">Saltar al contenido</a>
 <header class="topo">
 <div class="wrap nav">

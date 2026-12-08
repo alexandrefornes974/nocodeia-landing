@@ -18,3 +18,8 @@
 # A galeria /modelos/ é indexada (gerada por _paginas/build.mjs); a regra abaixo vale só para as subpastas.
 /modelos/:nome/*
   X-Robots-Tag: noindex, nofollow
+
+# Cópia do site no endereço da Cloudflare Pages (NW-D04, 08/12/2026): fora do Google e das IAs.
+# A canônica já aponta para nocodeiaww.com; isto fecha a cópia a robôs. As prévias de ramo já saem sem indexação.
+https://nocodeia.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
