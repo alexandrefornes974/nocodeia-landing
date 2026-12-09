@@ -2,8 +2,8 @@
 # Campo vazio não aparece no site. Depois de preencher o CNPJ, ele entra no rodapé e no schema (taxID).
 
 nome: Nocodeia
-razao_social: ""        # pendente: o Alexandre vai informar
-cnpj: ""                # pendente: formato 00.000.000/0000-00
+razao_social: "A.V.Fornes Tecnologia e Soluções Digitais LTDA"   # confirmado pelo Alexandre em 08/12/2026
+cnpj: "10.393.653/0001-31"
 email: contato@nocodeiaww.com
 telefone: "+55-11-96788-6969"
 whatsapp: "5511967886969"   # só números, com país e DDD

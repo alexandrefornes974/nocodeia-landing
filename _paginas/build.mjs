@@ -90,7 +90,7 @@ ${chamada(l, 'agentes', 'calculadora')}
 
 // ---------- privacidade ----------
 const PRIV = {
-  pt: { url: '/privacidade/', titulo: 'Política de Privacidade | Nocodeia', volta: '← Voltar ao início', descricao: 'Política de Privacidade da Nocodeia e do aplicativo interno Carol CEO: quais dados do Google acessamos, como usamos, onde processamos e como revogar.' },
+  pt: { url: '/privacidade/', titulo: 'Política de Privacidade | Nocodeia', volta: '← Voltar ao início', descricao: 'Como o site da Nocodeia trata seus dados: formulário, cookies, Google Analytics, Clarity, Better Stack, Meta e LinkedIn, prazos e seus direitos pela LGPD.' },
   en: { url: '/en/privacy/', titulo: 'Privacy Policy | Nocodeia', volta: '← Back to home', descricao: 'How nocodeiaww.com handles visitor data: contact form, cookies, Google Analytics, Microsoft Clarity, Better Stack, Meta Pixel and LinkedIn Insight Tag.' },
   es: { url: '/es/privacidad/', titulo: 'Política de Privacidad | Nocodeia', volta: '← Volver al inicio', descricao: 'Cómo nocodeiaww.com trata los datos de visitantes: formulario, cookies, Google Analytics, Microsoft Clarity, Better Stack, Meta Pixel y LinkedIn Insight Tag.' },
 };
