@@ -27,7 +27,7 @@ O lance também não é o preço final. Segundo a [Ajuda do Google Ads](https://
 
 A página de custos do Google não fala em gasto mínimo. Você escolhe um orçamento médio por dia, e ela garante um teto: no mês, você não paga mais do que 30,4 vezes esse valor.
 
-Com R$ 30 por dia, o teto é de R$ 912 por mês. Em um dia movimentado, o gasto pode chegar ao dobro, ou seja, R$ 60, mas o teto do mês continua valendo.
+Com R$ 30 por dia, o teto é de R$ 912 por mês em anúncios, ou cerca de R$ 938 com o ajuste de 2,9%, que explicamos a seguir. Em um dia movimentado, o gasto pode chegar ao dobro, ou seja, R$ 60, mas o teto do mês continua valendo.
 
 Na nossa avaliação, a pergunta melhor é outra: quantos cliques a sua verba compra? Se forem três por dia, vai demorar para você descobrir o que funciona.
 
@@ -39,7 +39,7 @@ O Google passou a somar 2,9% ao custo dos anúncios das contas faturadas no Bras
 - **Quem coloca saldo antes** tem o valor descontado desse saldo.
 - **Os novos impostos, IBS e CBS,** são outra cobrança e aparecem à parte. Na nossa consulta, a página do Google ainda dizia que a alíquota definitiva não estava definida. Converse com o seu contador sobre o efeito na sua empresa.
 
-O ajuste não entra no orçamento da campanha: ele é somado por fora. Por isso, reserve uma folga.
+Se você definiu um orçamento para a conta, o ajuste é somado por cima dele. Por isso, reserve uma folga.
 
 ## Como calcular se o anúncio vale a pena?
 
@@ -63,7 +63,7 @@ Corte o clique que não vira contato antes de cortar a verba. Nesta ordem:
 
 1. **Meça os contatos.** Registre ligação, formulário e WhatsApp que vieram do anúncio. Sem isso, qualquer corte é no escuro.
 2. **Leia as buscas que geraram cliques.** O relatório de termos de pesquisa mostra o que as pessoas digitaram de verdade.
-3. **Bloqueie as buscas erradas.** São as [palavras-chave negativas](https://support.google.com/google-ads/answer/2453972?hl=pt-BR). O eletricista pode excluir "curso", "vaga" e "salário", porque quem busca isso não quer contratar.
+3. **Bloqueie as buscas erradas.** São as [palavras-chave negativas](https://support.google.com/google-ads/answer/2453972?hl=pt-BR). O eletricista pode excluir "curso", "vaga" e "salário", porque quem busca isso não quer contratar. Inclua também o plural, como "cursos" e "vagas".
 4. **Limite a região e o horário.** Mostre o anúncio só onde você atende e quando há alguém para responder.
 5. **Leve o clique para a página certa.** Quem busca "trocar chuveiro" deve cair na página desse serviço, com preço ou prazo e botão de contato.
 6. **Melhore o anúncio e a página.** O Google informa que [anúncios de qualidade mais alta costumam ter cliques mais baratos](https://support.google.com/google-ads/answer/1722122?hl=pt-BR).
@@ -79,7 +79,7 @@ Para começar pela parte gratuita, veja [como fazer minha empresa aparecer no Go
 
 ## Como o BI ajuda a decidir onde cortar?
 
-O painel do Google Ads mostra cliques e conversões. Ele não sabe, sozinho, quem fechou negócio nem quais buscas já trazem visita sem anúncio. O BI, sigla de business intelligence, junta esses dados em um só lugar.
+O BI, sigla de business intelligence, mostra qual anúncio traz venda, e não só clique. Ele junta em um só lugar os dados do Google Ads, das vendas e das visitas que chegam sem anúncio. Sem essa ligação, o painel de anúncios não sabe quem fechou negócio.
 
 Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira gera 20 contatos, e a segunda, 8. Pelo painel, você cortaria a segunda. Quando entram as vendas, aparece o contrário: a primeira fechou 1 cliente, e a segunda, 4.
 
@@ -87,9 +87,9 @@ Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira ger
 
 ## Perguntas frequentes
 
-### Qual é o valor mínimo para anunciar no Google Ads?
+### Google Ads ou SEO: qual escolher?
 
-O Google não apresenta um gasto mínimo na página de custos: você define o orçamento por dia. Na prática, a verba precisa comprar cliques suficientes para mostrar o que funciona no seu serviço.
+Se você precisa de contatos neste mês, comece pelo anúncio. Se quer depender menos de verba, comece pelo SEO. Quando der, use os dois: o anúncio mostra quais buscas trazem cliente, e o SEO trabalha essas buscas.
 
 ### Anunciar no Google Ads vale a pena?
 
@@ -101,7 +101,7 @@ Bloqueie buscas que não têm a ver com o seu serviço, escreva anúncios mais e
 
 ### Quanto custa anunciar no Google Maps?
 
-Aparecer no Maps com o Perfil da Empresa é gratuito. Para ter destaque pago, o anúncio é feito pelo Google Ads e segue a mesma lógica de orçamento.
+Aparecer no Maps com o Perfil da Empresa é gratuito. Para ter destaque pago, o anúncio é feito pelo Google Ads.
 
 ### Pagar anúncio melhora a posição do meu site?
 
@@ -109,4 +109,4 @@ Não. O Google afirma que [não aceita pagamento para dar uma classificação ma
 
 ## Descubra para onde vai a sua verba
 
-No diagnóstico grátis de 45 minutos, olhamos com você o que os anúncios trazem hoje e quais buscas dá para conquistar sem pagar por clique. Conheça a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/), que também cuida de Google Ads, ou [marque seu diagnóstico](/#diagnostico).
+No diagnóstico grátis de 45 minutos, olhamos a sua empresa no Google e nas IAs e mostramos o primeiro passo. Conheça a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/), que também cuida de Google Ads, ou [marque seu diagnóstico](/#diagnostico).
