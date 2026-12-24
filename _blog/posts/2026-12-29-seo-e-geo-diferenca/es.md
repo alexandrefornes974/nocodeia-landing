@@ -1,6 +1,6 @@
 # SEO y GEO: cuál es la diferencia y por dónde empezar
 
-El SEO es el trabajo para que tu sitio aparezca en los resultados de Google. El GEO es el trabajo para que tu empresa sea citada en las respuestas de IA como ChatGPT, Gemini y Perplexity. Los dos usan la misma base: un sitio que los robots pueden leer, con respuestas claras. Para una pequeña empresa, el orden es arreglar primero el SEO y después sumar el GEO.
+El SEO es el trabajo para que tu sitio aparezca en Google. El GEO es el trabajo para que tu empresa sea citada en las respuestas de IA como ChatGPT, Gemini y Perplexity. Los dos usan la misma base: un sitio que los robots pueden leer, con respuestas claras. Si eres pyme, empieza por el SEO y suma el GEO.
 
 Si escuchaste hablar de GEO hace poco, no eres el único. En Brasil, donde tenemos nuestra base, la búsqueda "seo e geo" pasó de 260 a 720 al mes en un año, según el Planificador de palabras clave de Google Ads, en una consulta nuestra del 24/12/2026. Esta guía explica la diferencia sin complicaciones y muestra qué hacer con poco tiempo y poco presupuesto.
 
@@ -34,13 +34,13 @@ Fíjate en que las filas se complementan. Una página que responde bien a una du
 
 No. El propio Google trata los dos como el mismo trabajo. En su [guía sobre funciones de IA generativa](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es), la empresa explica que optimizar para la búsqueda con IA generativa es optimizar "para la experiencia de búsqueda".
 
-El comportamiento de las personas apunta en la misma dirección. En el [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (en portugués), encuesta de la agencia Hedgehog Digital con Opinion Box, el 77,8% de los usuarios de IA en Brasil dijo que siguió usando Google. Y el 94,6% dijo que verifica al menos una recomendación que recibió de la IA. Participaron 4.327 personas entre julio y agosto de 2026, y los porcentajes están en el [resumen de Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (en portugués).
+El comportamiento de las personas apunta en la misma dirección. En el [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (en portugués), encuesta de la agencia Hedgehog Digital con Opinion Box, el 77,8% de los usuarios de IA en Brasil dijo que siguió usando Google. Y el 94,6% dijo que hace al menos una verificación después de que la IA le recomienda un producto. Participaron 4.327 personas entre julio y agosto de 2026, y los porcentajes están en el [resumen de Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (en portugués).
 
 En nuestra lectura, el camino del cliente quedó así: le pregunta a la IA, recibe un nombre y va a verificarlo. Si tu empresa es citada, pero el sitio está mal o ni aparece en Google, pierdes el contacto en la segunda etapa.
 
 ## ¿Qué no hace falta hacer para aparecer en la IA?
 
-Como el tema es nuevo, hay muchas promesas en el mercado. La misma guía de Google dice que, para su Búsqueda, **no** necesitas:
+No necesitas archivos especiales ni un texto escrito solo para la IA. El tema es nuevo y hay muchas promesas en el mercado, pero la misma guía de Google dice que, para su Búsqueda, **no** necesitas:
 
 - **Crear archivos especiales para IA**, como llms.txt. Google no usa ese archivo.
 - **Partir el texto en pedacitos** para que la IA lo entienda mejor.
@@ -57,8 +57,8 @@ Empieza por lo que sirve para los dos al mismo tiempo. En este orden:
 2. **Revisa si Google encuentra tu sitio.** Search Console, gratuito, muestra qué páginas están en Google y cuáles quedaron fuera.
 3. **Completa tu Perfil de Empresa en Google.** Si atiendes en una zona, es lo que aparece en el mapa. Google también lo recomienda a los negocios locales para aparecer en sus respuestas de IA.
 4. **Crea una página para cada servicio.** La clínica del ejemplo tendría una para implantes y otra para blanqueamiento, cada una con las respuestas a las dudas de ese servicio.
-5. **Permite la entrada de los robots de las IA.** ChatGPT usa el robot OAI-SearchBot para su búsqueda. Según [OpenAI](https://developers.openai.com/api/docs/bots) (en inglés), el sitio que bloquea ese robot queda fuera de las respuestas de búsqueda de ChatGPT. Pídele a quien cuida tu sitio que revise el archivo robots.txt, que dice qué robots pueden entrar, y la protección del hosting.
-6. **Escribe la respuesta al principio.** Qué haces, para quién, dónde atiendes y cómo contratarte. Ayuda a quien tiene prisa y facilita la cita.
+5. **Permite la entrada de los robots de las IA.** ChatGPT usa el robot OAI-SearchBot para su búsqueda. Según [OpenAI](https://developers.openai.com/api/docs/bots) (en inglés), el sitio que bloquea ese robot queda fuera de las respuestas de búsqueda de ChatGPT, aunque todavía puede aparecer como enlace simple. Pídele a quien cuida tu sitio que revise el archivo robots.txt, que dice qué robots pueden entrar, y la protección del hosting.
+6. **Escribe la respuesta al principio.** Qué haces, para quién, dónde atiendes y cómo contratarte. Ayuda a quien tiene prisa y facilita que te citen.
 7. **Haz que te encuentren fuera de tu sitio.** Pide reseñas a clientes reales y mantén los mismos datos en guías, redes y directorios del sector.
 8. **Prueba las IA una vez al mes.** Mira cómo en la próxima sección.
 
@@ -68,7 +68,7 @@ Los pasos 1 a 4 son la base del SEO. Los pasos 5 a 8 fortalecen el GEO. Para má
 
 Haz las mismas preguntas a las IA todos los meses y anota qué cambia. Una prueba simple, que cabe en una hoja de cálculo:
 
-1. Escribe 10 preguntas que haría un cliente **sin citar el nombre de tu empresa**. Ejemplo: "¿qué clínicas hacen implantes en tal ciudad?".
+1. Escribe 10 preguntas que haría un cliente **sin mencionar el nombre de tu empresa**. Ejemplo: "¿qué clínicas hacen implantes en tal ciudad?".
 2. Haz cada una en ChatGPT, Gemini y Perplexity, siempre en una conversación nueva.
 3. Anota si tu empresa apareció, quién apareció en su lugar y qué sitios usó la IA como fuente.
 4. Repite el mes siguiente con las mismas preguntas.
@@ -77,7 +77,7 @@ La respuesta de la IA cambia de una vez a otra. Por eso, mira la tendencia de al
 
 ## ¿Dónde entra la inteligencia de negocios (BI)?
 
-La hoja de cálculo alcanza al principio. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. Business intelligence, o BI, es reunir todo eso en un solo lugar para decidir qué hacer primero.
+El BI, sigla de business intelligence, entra cuando la hoja de cálculo ya no alcanza. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. El BI reúne todo eso en un solo lugar para decidir qué hacer primero.
 
 Un ejemplo: una página recibe muchas visitas y casi ningún contacto. Otra recibe pocas visitas, pero casi todas se convierten en conversación. Si miras solo las visitas, invertirías en la primera. Al cruzar los datos, ves que la segunda merece más atención.
 

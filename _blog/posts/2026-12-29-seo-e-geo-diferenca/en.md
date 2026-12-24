@@ -1,6 +1,6 @@
 # SEO vs GEO: What's the Difference and Where to Start
 
-SEO is the work of getting your website to show up in Google results. GEO is the work of getting your business cited in answers from AI tools like ChatGPT, Gemini and Perplexity. Both rest on the same base: a website that crawlers can read, with clear answers. For a small business, the order is to fix SEO first and then add GEO.
+SEO is the work of getting your website to show up on Google. GEO is the work of getting your business cited in answers from AI tools like ChatGPT, Gemini and Perplexity. Both rest on the same base: a website that crawlers can read, with clear answers. For a small business, start with SEO, then add GEO.
 
 If you only heard about GEO recently, you're not alone. In Brazil, where we're based, searches for "seo e geo" went from 260 to 720 a month in one year, according to Google Ads Keyword Planner data we checked on December 24, 2026. This guide explains the difference in plain language and shows what to do with little time and a small budget.
 
@@ -34,13 +34,13 @@ Notice how the rows complement each other. A page that answers a question well w
 
 No. Google itself treats them as the same work. In its [guide to generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en), the company says that optimizing for generative AI search is "optimizing for the search experience, and thus still SEO".
 
-People's behavior points the same way. In [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (in Portuguese), a survey by the agency Hedgehog Digital with Opinion Box, 77.8% of AI users in Brazil said they kept using Google. And 94.6% said they check at least one recommendation they got from AI. The survey heard 4,327 people in July and August 2026, and the percentages are in this [summary by Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (in Portuguese).
+People's behavior points the same way. In [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (in Portuguese), a survey by the agency Hedgehog Digital with Opinion Box, 77.8% of AI users in Brazil said they kept using Google. And 94.6% said they do at least one check after AI recommends a product. The survey heard 4,327 people in July and August 2026, and the percentages are in this [summary by Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (in Portuguese).
 
 In our view, the customer's path now looks like this: they ask AI, get a name and go check it. If your business is cited but your website is poor or doesn't show up on Google, you lose the lead at the second step.
 
 ## What don't you need to do to appear in AI answers?
 
-Because the topic is new, the market is full of promises. The same Google guide says that, for Google Search, you **don't** need to:
+You don't need special files or text written just for AI. The topic is new and the market is full of promises, but the same Google guide says that, for Google Search, you **don't** need to:
 
 - **Create special files for AI**, such as llms.txt. Google Search doesn't use that file.
 - **Chop your text into tiny pieces** so AI understands it better.
@@ -57,7 +57,7 @@ Start with what works for both at once. In this order:
 2. **Check that Google finds your website.** Search Console, which is free, shows which pages are on Google and which were left out.
 3. **Complete your Google Business Profile.** If you serve a specific area, it's what shows up on the map. Google also recommends it for local businesses that want to appear in its AI answers.
 4. **Create one page for each service.** The clinic in our example would have one for implants and another for whitening, each answering the questions about that service.
-5. **Let AI crawlers in.** ChatGPT uses a crawler called OAI-SearchBot for its search. According to [OpenAI](https://developers.openai.com/api/docs/bots), websites that block it are left out of ChatGPT's search answers. Ask whoever runs your website to check the robots.txt file, which says which crawlers may enter, and your hosting's protection settings.
+5. **Let AI crawlers in.** ChatGPT uses a crawler called OAI-SearchBot for its search. According to [OpenAI](https://developers.openai.com/api/docs/bots), websites that block it are left out of ChatGPT's search answers, though they can still show up as a simple link. Ask whoever runs your website to check the robots.txt file, which says which crawlers may enter, and your hosting's protection settings.
 6. **Put the answer at the top.** What you do, who it's for, where you work and how to hire you. It helps people in a hurry and makes you easier to cite.
 7. **Be found outside your website.** Ask real customers for reviews and keep the same details across directories, social media and industry listings.
 8. **Test the AI tools once a month.** The next section shows how.
@@ -77,9 +77,9 @@ AI answers change from one time to the next. So look at the trend over a few mon
 
 ## Where does business intelligence (BI) come in?
 
-A spreadsheet is enough at first. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. Business intelligence, or BI, means bringing all of that into one place to decide what to do first.
+Business intelligence, or BI, comes in when a spreadsheet is no longer enough. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. BI brings all of that into one place so you can decide what to do first.
 
-An example: one page gets many visits and almost no leads. Another gets few visits, but almost all of them turn into conversations. Looking only at visits, you'd invest in the first one. When you cross the data, you see that the second deserves more attention.
+An example: one page gets many visits and almost no leads. Another gets few visits, but almost all of them turn into conversations. Looking only at visits, you'd invest in the first one. When you combine the data, you see that the second deserves more attention.
 
 That's how we work at Nocodeia: the diagnosis shows the starting point, BI points to the priority and the client follows the results on their own dashboard.
 
@@ -117,4 +117,4 @@ In general, we assess the effect of each action between 4 and 12 weeks. Technica
 
 ## Find out who shows up instead of you
 
-Your customers already search on Google and already ask AI. The question is whether they find you or your competitor. In the free 45-minute consultation, we look at your business in both and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/) works or [book your consultation](/en/#vaga).
+Your customers already search on Google and already ask AI. The question is whether they find you or your competitor. In the free 45-minute diagnosis, we look at your business in both and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/) works or [book your diagnosis](/en/#vaga).
