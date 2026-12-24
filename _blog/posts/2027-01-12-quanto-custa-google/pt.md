@@ -2,7 +2,7 @@
 
 Anunciar no Google não tem preço fixo nem mensalidade: você define a verba e, na busca, costuma pagar por clique. Em serviços comuns no Brasil, o lance para aparecer no topo vai de cerca de R$ 2 a R$ 78. O que decide se sai caro é quantos cliques viram cliente.
 
-Desde 1º de janeiro de 2027, a conta também ficou um pouco maior: o Google passou a cobrar um ajuste de 2,9% no Brasil. Este guia mostra os valores, faz a conta com um exemplo e explica como gastar menos sem sumir da busca.
+Desde 1º de janeiro de 2027, a conta também ficou um pouco maior: o Google passou a cobrar um ajuste de 2,9% no Brasil. Este guia mostra os valores, faz a conta com um exemplo e explica como usar dados para gastar menos sem sumir da busca.
 
 ## Quanto custa um clique no Google Ads?
 
@@ -77,13 +77,24 @@ O caminho que recomendamos é usar um para alimentar o outro. O anúncio mostra 
 
 Para começar pela parte gratuita, veja [como fazer minha empresa aparecer no Google](/blog/como-fazer-minha-empresa-aparecer-no-google/).
 
-## Como o BI ajuda a decidir onde cortar?
+## Por que o anúncio e o SEO precisam dos mesmos dados?
 
-O BI, sigla de business intelligence, mostra qual anúncio traz venda, e não só clique. Para isso, os dados precisam estar reunidos em um data lake, um repositório único com histórico: os cliques do Google Ads, as páginas visitadas no seu site, os contatos, as vendas e as buscas que já trazem visita sem anúncio. Sem essa ligação, o painel de anúncios não sabe quem fechou negócio.
+Porque os dois dependem da mesma resposta: quais buscas trazem cliente para você. Sem medir, a palavra do anúncio e o tema da página são escolhidos no palpite. O erro custa verba em um caso e meses de trabalho no outro.
 
-Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira gera 20 contatos, e a segunda, 8. Pelo painel, você cortaria a segunda. Quando entram as vendas, aparece o contrário: a primeira fechou 1 cliente, e a segunda, 4.
+| O que você mede | O que decide no anúncio | O que decide no SEO |
+|---|---|---|
+| Buscas que geram contato | Onde colocar mais verba | Qual página criar ou melhorar primeiro |
+| Buscas que só geram clique | O que bloquear | O que deixar para depois |
+| Páginas em que a pessoa desiste | Para onde não mandar o clique | Qual página corrigir |
+| Buscas em que você já aparece sem pagar | Onde testar reduzir a verba | Quais posições proteger |
 
-É assim que cuidamos de anúncios na Nocodeia: o diagnóstico mostra o ponto de partida, o BI indica onde cortar e onde investir, e o cliente acompanha tudo em um painel próprio.
+Para cruzar tudo isso, os dados precisam estar no mesmo lugar. Esse é o papel do data lake, um repositório único que guarda, com histórico, os dados do seu site, dos anúncios, dos contatos, das vendas e do mercado. O histórico faz diferença: é ele que permite comparar um mês com o outro e saber se a mudança funcionou.
+
+Sobre o data lake trabalha o BI, sigla de business intelligence, ou inteligência de negócio. Ele cruza as informações e mostra o que fazer primeiro, no anúncio e no SEO.
+
+Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira gera 20 contatos, e a segunda, 8. Só pelo painel de anúncios, você cortaria a segunda. Quando entram as vendas, aparece o contrário: a primeira fechou 1 cliente, e a segunda, 4. A mesma informação orienta os dois trabalhos: a verba vai para a segunda campanha, e o SEO cria uma página para as buscas dela.
+
+Na Nocodeia, partimos do diagnóstico e medimos antes de mexer. O BI aponta a prioridade, o cliente acompanha o resultado em um painel próprio, e esse resultado orienta a próxima decisão.
 
 ## Perguntas frequentes
 
