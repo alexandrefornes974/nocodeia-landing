@@ -14,7 +14,7 @@ São três lugares, e cada um pede um trabalho diferente:
 | Resultados da busca | Site com páginas que respondem ao que a pessoa procura | Não se paga ao Google; o custo é fazer e cuidar do site |
 | Anúncios, com o aviso "Patrocinado" | Campanha no Google Ads | Você paga, em geral, por clique |
 
-Os dois primeiros não se compram. Sobre o mapa, o Google afirma que ["não há como solicitar ou pagar por uma classificação local melhor"](https://support.google.com/business/answer/7091?hl=pt-BR). Os resultados da busca seguem a mesma regra: o anúncio aparece em um espaço separado e não melhora a posição do site.
+Os dois primeiros não se compram. Sobre o mapa, o Google afirma que ["não há como solicitar ou pagar por uma classificação local melhor"](https://support.google.com/business/answer/7091?hl=pt-BR). Nos resultados da busca vale o mesmo: o Google afirma que [não aceita pagamento para dar uma classificação mais alta a um site](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=pt-BR). O anúncio aparece em um espaço separado e não melhora a posição do site.
 
 ## Como fazer minha empresa aparecer no Google, passo a passo?
 
@@ -22,7 +22,7 @@ Siga esta ordem, porque ela começa pelo que é gratuito e mais rápido:
 
 1. **Pesquise como um cliente.** Abra uma janela anônima e procure o nome da empresa. Depois, procure o serviço com a cidade, como "conserto de geladeira em Campinas". Anote quem aparece.
 2. **Crie ou assuma o seu perfil.** Acesse business.google.com/add, preencha os dados e faça a verificação. Se já existir um perfil da sua empresa que ninguém verificou, você pode [reivindicá-lo](https://support.google.com/business/answer/2911778?hl=pt-BR).
-3. **Complete tudo.** Categoria certa, horário, telefone, serviços e fotos reais. O Google diz que informações completas ajudam a mostrar a empresa nas buscas certas.
+3. **Complete tudo.** Categoria certa, horário, telefone, serviços e fotos reais. O Google diz que empresas com informações completas e precisas têm mais chance de aparecer na busca local.
 4. **Peça avaliações a clientes reais e responda a todas.** Mande o link logo depois do serviço feito. Nunca compre avaliação.
 5. **Tenha um site com uma página para cada serviço.** Quem conserta geladeira e máquina de lavar precisa de duas páginas. Cada uma diz o que você faz, em quais cidades atende e como chamar.
 6. **Cadastre o site no Search Console.** Essa ferramenta gratuita mostra quais páginas o Google conhece e por quais buscas elas aparecem.
@@ -55,7 +55,7 @@ Para um teste rápido do site, digite `site:` e o seu endereço na busca, sem es
 
 ## Quanto tempo leva para aparecer?
 
-Depende do lugar. No mapa, o Google avisa que um perfil novo ou recém-verificado [pode levar até 30 dias](https://support.google.com/business/answer/2911778?hl=en) (página em inglês) para aparecer de forma constante. No site, o guia diz que algumas mudanças fazem efeito em horas e outras levam meses, e sugere esperar algumas semanas antes de avaliar.
+Depende do lugar. Para o Perfil da Empresa, o Google avisa que um perfil novo ou recém-verificado [pode levar até 30 dias](https://support.google.com/business/answer/2911778?hl=en) (página em inglês) para aparecer de forma constante nos resultados da busca. No site, o guia diz que algumas mudanças fazem efeito em horas e outras levam meses, e sugere esperar algumas semanas antes de avaliar.
 
 Desconfie de quem promete o primeiro lugar. O mesmo guia afirma que não existe segredo que coloque um site automaticamente no topo.
 
@@ -87,7 +87,7 @@ Para o mapa, não: o perfil basta. Para aparecer em buscas de serviços e dúvid
 
 ### Quanto custa para minha empresa aparecer no Google?
 
-O perfil é gratuito, e o Google não cobra para mostrar o seu site. O investimento está em criar, cuidar e medir. Já os anúncios são pagos à parte.
+O perfil é gratuito, e o Google não cobra para mostrar o seu site. O investimento está em criar, cuidar e medir. Já os anúncios são pagos à parte, em geral por clique.
 
 ### O Google Meu Negócio ainda existe?
 
