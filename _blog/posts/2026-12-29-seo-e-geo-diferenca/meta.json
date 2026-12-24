@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "updated": "2026-12-29",
+  "draft": false,
+  "image": "capa.jpg",
+  "image_credit": "Nocodeia",
+  "service": "site-seo-geo",
+  "keyword": "seo e geo",
+  "audience": "pme",
+  "pt": {
+    "slug": "seo-e-geo-qual-a-diferenca",
+    "title": "SEO e GEO: qual a diferença e por onde começar",
+    "description": "SEO faz seu site aparecer no Google. GEO faz sua empresa ser citada pela IA. Veja a diferença na prática e por onde uma pequena empresa deve começar.",
+    "image_alt": "Ilustração comparando a lista de resultados do SEO com a resposta escrita do GEO"
+  },
+  "en": {
+    "slug": "seo-vs-geo-difference",
+    "title": "SEO vs GEO: What's the Difference and Where to Start",
+    "description": "SEO gets your website on Google. GEO gets your business cited by AI. See the difference in practice and where a small business should start.",
+    "image_alt": "Illustration comparing the SEO list of results with the written answer of GEO"
+  },
+  "es": {
+    "slug": "seo-y-geo-cual-es-la-diferencia",
+    "title": "SEO y GEO: cuál es la diferencia y por dónde empezar",
+    "description": "El SEO hace que tu sitio aparezca en Google. El GEO, que la IA cite tu empresa. Mira la diferencia en la práctica y por dónde empezar si eres pyme.",
+    "image_alt": "Ilustración que compara la lista de resultados del SEO con la respuesta escrita del GEO"
+  }
+}

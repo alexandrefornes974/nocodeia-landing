@@ -85,7 +85,7 @@ It's the set of adjustments that help a website be read and cited by AIs like Ch
 
 ### What's the difference between SEO and GEO?
 
-SEO is about your website showing up on Google; GEO is about your website being cited in the AI's answer. GEO depends on SEO: Google says "The best practices for SEO remain relevant" for its AI features.
+SEO is about your website showing up on Google; GEO is about your website being cited in the AI's answer. GEO depends on SEO: Google says "The best practices for SEO remain relevant" for its AI features. See the full comparison in [SEO vs GEO: what's the difference](/en/blog/seo-vs-geo-difference/).
 
 ### Where does ChatGPT get its information?
 

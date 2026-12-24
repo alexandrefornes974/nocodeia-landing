@@ -44,6 +44,7 @@ Base em Campinas (SP), com atendimento remoto em todo o Brasil e no exterior. At
 <!-- blog:inicio -->
 ## Blog
 
+- [SEO e GEO: qual a diferença e por onde começar](https://nocodeiaww.com/blog/seo-e-geo-qual-a-diferenca/): SEO faz seu site aparecer no Google. GEO faz sua empresa ser citada pela IA. Veja a diferença na prática e por onde uma pequena empresa deve começar.
 - [Importância de ter um site: por que o Instagram não basta](https://nocodeiaww.com/blog/importancia-de-ter-um-site/): A importância de ter um site vai além da imagem: ele reúne tudo da empresa, mostra o anúncio de novo a quem visitou e aparece no Google e nas IAs.
 - [Como criar um agente de IA para WhatsApp: comece pelo site](https://nocodeiaww.com/blog/como-criar-um-agente-de-ia-para-whatsapp/): Comece pelo chat do seu site, treine o agente com conversas reais e só depois ligue a API do WhatsApp. Veja os valores oficiais da Meta e o passo a passo.
 - [Prospecção B2B com IA: clientes entre 28 milhões de empresas](https://nocodeiaww.com/blog/prospeccao-b2b-com-ia/): Prospecção B2B com IA usa a base aberta do CNPJ para achar empresas parecidas com seus clientes. Veja como fazer, que ferramenta usar e o que pede a LGPD.

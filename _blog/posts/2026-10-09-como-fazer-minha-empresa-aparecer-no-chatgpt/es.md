@@ -85,7 +85,7 @@ Son los ajustes para que el sitio sea leído y citado por IAs como ChatGPT y Gem
 
 ### ¿Cuál es la diferencia entre SEO y GEO?
 
-El SEO se ocupa de que el sitio aparezca en Google; el GEO, de que el sitio sea citado en la respuesta de la IA. El GEO depende del SEO: Google afirma que "Las prácticas recomendadas de SEO siguen siendo relevantes" para sus funciones de IA.
+El SEO se ocupa de que el sitio aparezca en Google; el GEO, de que el sitio sea citado en la respuesta de la IA. El GEO depende del SEO: Google afirma que "Las prácticas recomendadas de SEO siguen siendo relevantes" para sus funciones de IA. Mira la comparación completa en [SEO y GEO: cuál es la diferencia](/es/blog/seo-y-geo-cual-es-la-diferencia/).
 
 ### ¿De dónde saca ChatGPT la información?
 
