@@ -96,7 +96,7 @@ For the map, no: the profile is enough. To show up in the regular results for se
 
 ### How much does it cost to get my business on Google?
 
-The profile is free, and Google doesn't charge to show your website. The investment goes into building, maintaining and measuring. Ads are paid separately, usually per click.
+The profile is free, and Google doesn't charge to show your website. The investment goes into building, maintaining and measuring. Ads are paid separately: see [how much it costs to advertise on Google](/en/blog/how-much-does-it-cost-to-advertise-on-google/).
 
 ### Does Google My Business still exist?
 
