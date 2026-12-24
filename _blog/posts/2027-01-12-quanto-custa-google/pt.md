@@ -71,7 +71,7 @@ Corte o clique que não vira contato antes de cortar a verba. Nesta ordem:
 
 ## O SEO substitui o anúncio?
 
-Não de uma vez. O anúncio traz visitas logo e para quando a verba acaba. O SEO, que é o trabalho para aparecer nos resultados não pagos, demora mais, mas não cobra por clique.
+Não de uma vez. O anúncio traz visitas logo, mas elas param quando a verba acaba. O SEO, que é o trabalho para aparecer nos resultados não pagos, demora mais, mas não cobra por clique.
 
 O caminho que recomendamos é usar um para alimentar o outro. O anúncio mostra em poucas semanas quais buscas trazem cliente. O SEO trabalha essas mesmas buscas. Conforme elas ganham posição, você testa reduzir a verba, uma busca por vez, e observa se os contatos se mantêm. Se caírem, volte atrás.
 
