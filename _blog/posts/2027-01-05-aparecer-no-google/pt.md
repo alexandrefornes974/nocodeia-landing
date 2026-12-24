@@ -2,7 +2,7 @@
 
 Para fazer sua empresa aparecer no Google, crie e verifique o Perfil da Empresa, que é gratuito e coloca você no mapa. Depois, tenha um site com uma página para cada serviço. O perfil ajuda quem procura por perto; o site ajuda quem pesquisa um serviço ou uma dúvida.
 
-Um cliente recebe a sua indicação, digita o nome da empresa e não acha nada. Ou pior: acha o concorrente. Este guia mostra onde você pode aparecer, o que fazer primeiro e por que tanta empresa boa fica de fora.
+Alguém indica a sua empresa. O cliente digita o nome e não acha nada. Ou pior: acha o concorrente. Este guia mostra onde você pode aparecer, o que fazer primeiro e por que tanta empresa boa fica de fora.
 
 ## Em quais lugares do Google minha empresa pode aparecer?
 
@@ -49,13 +49,13 @@ Quase sempre é uma destas causas:
 | Não aparece nem pelo nome | Perfil não criado, não verificado ou muito novo | Verificar o perfil e aguardar |
 | Aparece pelo nome, mas não pelo serviço | Categoria errada ou serviço que não está escrito em lugar nenhum | Corrigir a categoria e criar a página do serviço |
 | Aparece só perto da loja | Efeito da distância | Reforçar o site e as avaliações |
-| O site não aparece | O Google ainda não guardou as páginas ou está bloqueado | Conferir no Search Console |
+| O site não aparece | O Google ainda não guardou as páginas, ou o site bloqueia o robô dele | Conferir no Search Console |
 
 Para um teste rápido do site, digite `site:` e o seu endereço na busca, sem espaço, como em `site:suaempresa.com.br`. O [guia do Google para iniciantes](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=pt-br) explica que, se vierem resultados, o seu site está no índice, que é o catálogo de páginas do Google.
 
 ## Quanto tempo leva para aparecer?
 
-Depende do lugar. Para o Perfil da Empresa, o Google avisa que um perfil novo ou recém-verificado [pode levar até 30 dias](https://support.google.com/business/answer/2911778?hl=en) (página em inglês) para aparecer de forma constante nos resultados da busca. No site, o guia diz que algumas mudanças fazem efeito em horas e outras levam meses, e sugere esperar algumas semanas antes de avaliar.
+Depende do lugar. Para o Perfil da Empresa, o Google avisa que um perfil novo ou recém-verificado [pode levar até 30 dias](https://support.google.com/business/answer/2911778?hl=en) (página em inglês) para aparecer de forma constante nos resultados da busca. Para o site, o guia do Google para iniciantes diz que algumas mudanças fazem efeito em horas e outras levam meses, e sugere esperar algumas semanas antes de avaliar.
 
 Desconfie de quem promete o primeiro lugar. O mesmo guia afirma que não existe segredo que coloque um site automaticamente no topo.
 
@@ -65,7 +65,7 @@ Olhe onde você perde cliente hoje, e não onde o concorrente está gastando. É
 
 Um exemplo fictício: uma assistência técnica quer refazer o site inteiro. Ao cruzar os dados, percebe que o perfil no mapa recebe muitas visitas, mas quase ninguém liga. O horário estava errado, e a ficha mostrava "fechado" no sábado, dia de maior movimento. A correção levou minutos, e o site novo pôde esperar.
 
-Na Nocodeia, trabalhamos nessa ordem: o diagnóstico mostra onde a empresa está, o BI aponta a prioridade e o cliente acompanha o resultado em um painel próprio.
+Na Nocodeia, trabalhamos nesta ordem: o diagnóstico mostra onde a empresa está, o BI aponta a prioridade e o cliente acompanha o resultado em um painel próprio.
 
 ## E nas respostas da IA?
 
