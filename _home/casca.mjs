@@ -41,6 +41,7 @@ export const ICONE_ZAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M
 const ICONE_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 
 export const linkWhatsapp = msg => `https://wa.me/${empresa().whatsapp}?text=${encodeURIComponent(msg)}`;
+export const urlAgencia = l => ({ pt: '/agencia-de-seo-e-geo/', en: '/en/seo-geo-agency/', es: '/es/agencia-seo-y-geo/' })[l];
 export const urlCasos = l => ({ pt: '/casos/', en: '/en/cases/', es: '/es/casos/' })[l];
 
 // Google Tag Manager carregado depois da página (não trava a tela) e SÓ depois do aceite (NW-D02, 08/12/2026):
@@ -78,6 +79,7 @@ export function topo(l, { idiomas, naHome = false, atual = null }) {
   const ancora = id => (naHome ? `#${id}` : `${base}/#${id}`);
   const itens = [
     [ancora('o-que-fazemos'), c.menu.o_que_fazemos, null],
+    ...(c.menu.agencia ? [[urlAgencia(l), c.menu.agencia, 'agencia']] : []),
     [naHome ? '#casos' : urlCasos(l), c.menu.casos, 'casos'],
     // Modelos de site: só em português (a galeria /modelos/ não tem versão em inglês nem em espanhol)
     ...(c.menu.modelos ? [['/modelos/', c.menu.modelos, 'modelos']] : []),
@@ -113,7 +115,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }

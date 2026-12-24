@@ -101,4 +101,4 @@ Tem. Segundo o Canaltech, no Brasil desde agosto, nos planos gratuito e Go, sepa
 
 ## Por onde começar?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu site com você e mostra o que falta para os robôs lerem e para ele responder às perguntas dos seus clientes. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu site com você e mostra o que falta para os robôs lerem e para ele responder às perguntas dos seus clientes. Depois, a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/) pode cuidar do trabalho com você. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).

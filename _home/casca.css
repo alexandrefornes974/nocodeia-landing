@@ -42,8 +42,10 @@ img{display:block;max-width:100%;height:auto}
 .burger .painel a{padding:.7rem .8rem;border-radius:8px;text-decoration:none}
 .burger .painel a:hover{background:var(--raise)}
 .burger .idiomas{padding:.4rem .5rem 0;border-top:1px solid var(--line);margin-top:.3rem}
-@media (max-width:1180px){.menu{gap:1rem}.menu ul{gap:.9rem;font-size:.92rem}}
-@media (max-width:1060px){.menu ul{display:none}}
+/* com o item "Google + IA" o menu completo só cabe em telas largas; abaixo disso entra o botão de menu */
+.nav .logo{flex:none}.nav .btn-cta{white-space:nowrap}
+@media (max-width:1320px){.menu{gap:.9rem}.menu ul{gap:.85rem;font-size:.9rem}}
+@media (max-width:1240px){.menu>nav{display:none}.burger{display:block}}
 @media (max-width:760px){.menu>.idiomas,.menu>.btn-cta{display:none}.burger{display:block}}
 
 /* rodapé */

@@ -2,6 +2,7 @@
 // Gera as páginas avulsas com o casco comum (_home/casca.mjs), nos três idiomas:
 //   - calculadora de WhatsApp: /calculadora-whatsapp/, /en/whatsapp-cost-calculator/, /es/calculadora-whatsapp/
 //   - política de privacidade: /privacidade/, /en/privacy/, /es/privacidad/
+//   - agência de SEO e GEO: /agencia-de-seo-e-geo/, /en/seo-geo-agency/, /es/agencia-seo-y-geo/
 //   - galeria de modelos de site (só PT): /modelos/ (os modelos ficam em site/modelos/<slug>/, estáticos)
 //   - página de erro: /404.html, /en/404.html, /es/404.html (o Cloudflare Pages usa o 404.html mais próximo da pasta)
 // O conteúdo fica em _paginas/<página>/<idioma>.html; este script só monta a página em volta.
@@ -12,7 +13,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { pagina, chamada, esc, empresa, textos, BASE_URL, IDIOMAS } from '../_home/casca.mjs';
+import { pagina, chamada, esc, empresa, textos, linkWhatsapp, urlAgencia, ICONE_ZAP, BASE_URL, IDIOMAS } from '../_home/casca.mjs';
 import { MODELOS } from '../_home/modelos.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
@@ -138,6 +139,45 @@ ${cartoes}
 <p class="aviso">As empresas, os nomes, os endereços e os números dentro dos modelos são fictícios, e as fotos são ilustrativas (Unsplash). Os botões de WhatsApp e de telefone levam à Nocodeia.</p>
 ${chamada(l, 'site', 'modelos')}
 </div>`,
+  }));
+}
+
+// ---------- agência de SEO e GEO ----------
+const AG = {
+  pt: { nome: 'Agência de SEO e GEO', titulo: 'Agência de SEO e GEO com dados para PMEs | Nocodeia',
+    descricao: 'Seu cliente pesquisa no Google e na IA e não acha sua empresa? Usamos dados para você aparecer nos dois. Comece com um diagnóstico grátis.',
+    zap: 'Olá! Vim pela página da agência de SEO e GEO e quero agendar o diagnóstico grátis.', fim: 'Novo plano', publico: 'Pequenas e médias empresas', catalogo: 'Serviços da agência',
+    servicos: ['Consultoria de SEO', 'SEO para o Google', 'SEO para IA (Generative Engine Optimization)', 'Gestão do Google Meu Negócio (Perfil da Empresa) e Google Maps', 'Conteúdo para SEO', 'Google Ads e Meta Ads'],
+    area: [{ '@type': 'City', name: 'Campinas' }, { '@type': 'City', name: 'São Paulo' }, { '@type': 'State', name: 'São Paulo' }, { '@type': 'Country', name: 'Brasil' }] },
+  en: { nome: 'SEO and GEO Agency', titulo: 'SEO and GEO Agency for Small Businesses | Nocodeia',
+    descricao: 'Your customers search on Google and ask AI, but can\'t find your business? We use data to help you show up in both. Start with a free diagnosis.',
+    zap: 'Hi! I came from the SEO and GEO agency page and want to book the free diagnosis.', fim: 'New plan', publico: 'Small and mid-sized businesses', catalogo: 'Agency services',
+    servicos: ['SEO consulting', 'SEO for Google', 'AI SEO (Generative Engine Optimization)', 'Google Business Profile and Google Maps management', 'SEO content', 'Google Ads and Meta Ads'] },
+  es: { nome: 'Agencia SEO y GEO', titulo: 'Agencia SEO y GEO con datos para pymes | Nocodeia',
+    descricao: '¿Tu cliente busca en Google y en la IA y no encuentra tu empresa? Usamos datos para que aparezcas en los dos. Empieza con un diagnóstico gratis.',
+    zap: '¡Hola! Llegué por la página de la agencia SEO y GEO y quiero agendar el diagnóstico gratis.', fim: 'Nuevo plan', publico: 'Pequeñas y medianas empresas', catalogo: 'Servicios de la agencia',
+    servicos: ['Consultoría SEO', 'SEO para Google', 'SEO para IA (Generative Engine Optimization)', 'Gestión de Google Business Profile y Google Maps', 'Contenido SEO', 'Google Ads y Meta Ads'] },
+};
+const altAg = Object.fromEntries(LS.map(l => [l, urlAgencia(l)]));
+const faqAg = JSON.parse(readFileSync(join(AQUI, 'agencia', 'faq.json'), 'utf8'));
+const cssAg = readFileSync(join(AQUI, 'agencia', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
+for (const l of LS) {
+  const A = AG[l], url = altAg[l], faq = faqAg[l];
+  const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(A.zap))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: A.nome, serviceType: 'SEO, GEO (Generative Engine Optimization)', description: A.descricao, url: `${BASE_URL}${url}`,
+      ...(A.area ? { areaServed: A.area } : {}), audience: { '@type': 'BusinessAudience', name: A.publico },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: A.catalogo, itemListElement: A.servicos.map(n => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n } })) },
+      provider: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
+    { '@type': 'FAQPage', '@id': `${BASE_URL}${url}#faq`, inLanguage: IDIOMAS[l].html, mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
+    breadcrumb(l, A.nome, url),
+  ] };
+  const corpo = frag('agencia', l).replace('{{ZAP_TOPO}}', zap('agencia-topo')).replace('{{ZAP_FIM}}', zap('agencia-fim')).replace('id="c-prox"', `id="c-prox" data-fim="${esc(A.fim)}"`)
+    .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n'));
+  gravar(join(url.slice(1), 'index.html'), pagina({
+    l, titulo: A.titulo, descricao: A.descricao, canonico: url, alternativos: altAg, idiomas: altAg,
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, atual: 'agencia', cssExtra: cssAg, corpo,
+    scriptExtra: `\n<script>${readFileSync(join(AQUI, 'agencia', 'ciclo.js'), 'utf8')}</script>`,
   }));
 }
 

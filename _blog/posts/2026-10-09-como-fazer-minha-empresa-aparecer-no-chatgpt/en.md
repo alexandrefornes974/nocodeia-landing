@@ -101,4 +101,4 @@ It's a text file with a summary of the site for AIs. It's optional: Google doesn
 
 ## Where should you start?
 
-In the free 45-minute consultation, we look at your website with you and show what's missing for crawlers to read it and for it to answer your customers' questions. You walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).
+In the free 45-minute consultation, we look at your website with you and show what's missing for crawlers to read it and for it to answer your customers' questions. After that, our [SEO and GEO agency](/en/seo-geo-agency/) can do the work with you. You walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).

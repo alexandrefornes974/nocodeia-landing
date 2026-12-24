@@ -101,4 +101,4 @@ Es un archivo de texto con un resumen del sitio para IAs. Es opcional: Google no
 
 ## ¿Por dónde empezar?
 
-En el diagnóstico gratis de 45 minutos, revisamos tu sitio contigo y te mostramos qué falta para que los robots lo lean y para que responda las preguntas de tus clientes. Sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).
+En el diagnóstico gratis de 45 minutos, revisamos tu sitio contigo y te mostramos qué falta para que los robots lo lean y para que responda las preguntas de tus clientes. Después, nuestra [agencia SEO y GEO](/es/agencia-seo-y-geo/) puede hacer el trabajo contigo. Sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).

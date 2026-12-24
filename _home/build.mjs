@@ -80,7 +80,7 @@ function pagina(l, c, emp, disponiveis) {
 <ul>${MODELOS.map(m => `<li><a href="/modelos/${m.slug}/"><img src="/modelos/img/${m.slug}-mini.jpg" width="560" height="350" alt="" loading="lazy" decoding="async"><span>${esc(m.ramo)}</span><b>${esc(m.nome)}</b></a></li>`).join('')}</ul>
 </div>` : '';
     return `<div class="panel" role="tabpanel" id="painel-${s.id}" aria-labelledby="aba-${s.id}" tabindex="0"${i ? ' hidden' : ''}>
-<div><h3>${txt(s.titulo)}</h3><ul>${s.entregas.map(e => `<li>${txt(e)}</li>`).join('')}</ul><p class="time">${txt(s.prazo)}</p></div>
+<div><h3>${txt(s.titulo)}</h3><ul>${s.entregas.map(e => `<li>${txt(e)}</li>`).join('')}</ul><p class="time">${txt(s.prazo)}</p>${s.continuacao ? `<p class="time"><a href="${esc(s.continuacao.link)}" style="color:#B9A6FF">${txt(s.continuacao.texto)} →</a></p><p class="time" style="color:var(--muted);font-size:.875rem">${txt(s.continuacao.aviso)}</p>` : ''}</div>
 ${ex.nome ? `<div class="case"><small>${esc(c.servicos.rotulo_exemplo)}</small><strong>${txt(ex.nome)}</strong><p>${txt(ex.texto)}</p>${link}</div>` : ''}
 ${modelos}</div>`;
   }).join('\n');
