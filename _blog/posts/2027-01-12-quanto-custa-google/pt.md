@@ -79,7 +79,7 @@ Para começar pela parte gratuita, veja [como fazer minha empresa aparecer no Go
 
 ## Como o BI ajuda a decidir onde cortar?
 
-O BI, sigla de business intelligence, mostra qual anúncio traz venda, e não só clique. Para isso, os dados ficam reunidos em um data lake, um repositório único com histórico: os cliques do Google Ads, as páginas visitadas no seu site, os contatos, as vendas e as buscas que já trazem visita sem anúncio. Sem essa ligação, o painel de anúncios não sabe quem fechou negócio.
+O BI, sigla de business intelligence, mostra qual anúncio traz venda, e não só clique. Para isso, os dados precisam estar reunidos em um data lake, um repositório único com histórico: os cliques do Google Ads, as páginas visitadas no seu site, os contatos, as vendas e as buscas que já trazem visita sem anúncio. Sem essa ligação, o painel de anúncios não sabe quem fechou negócio.
 
 Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira gera 20 contatos, e a segunda, 8. Pelo painel, você cortaria a segunda. Quando entram as vendas, aparece o contrário: a primeira fechou 1 cliente, e a segunda, 4.
 
