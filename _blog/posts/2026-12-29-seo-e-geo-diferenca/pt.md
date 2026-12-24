@@ -87,7 +87,7 @@ Um exemplo: uma página recebe muitas visitas e quase nenhum contato. Outra rece
 
 Depende da sua urgência:
 
-- **Precisa de contatos neste mês?** O anúncio pode trazer visitas logo, mas elas param quando a verba acaba.
+- **Precisa de contatos neste mês?** O anúncio pode trazer visitas logo, mas elas param quando a verba acaba. Veja [quanto custa anunciar no Google](/blog/quanto-custa-anunciar-no-google/).
 - **Quer depender menos de anúncio?** Comece pelo SEO, que demora mais e continua trabalhando.
 - **Já tem um site em ordem?** Some o GEO, porque a base está pronta.
 

@@ -89,7 +89,7 @@ Así trabajamos en Nocodeia: el diagnóstico muestra el punto de partida, el BI 
 
 Depende de tu urgencia:
 
-- **¿Necesitas contactos este mes?** Los anuncios pueden traer visitas pronto, pero se detienen cuando se acaba el presupuesto.
+- **¿Necesitas contactos este mes?** Los anuncios pueden traer visitas pronto, pero se detienen cuando se acaba el presupuesto. Mira [cuánto cuesta anunciarse en Google](/es/blog/cuanto-cuesta-anunciarse-en-google/).
 - **¿Quieres depender menos de los anuncios?** Empieza por el SEO, que tarda más y sigue trabajando.
 - **¿Tu sitio ya está en orden?** Suma el GEO, porque la base está lista.
 

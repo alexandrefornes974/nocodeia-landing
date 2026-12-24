@@ -87,7 +87,7 @@ That's how we work at Nocodeia: the diagnosis shows the starting point, BI point
 
 It depends on how urgent it is:
 
-- **Need leads this month?** Ads can bring visits quickly, but they stop when the budget runs out.
+- **Need leads this month?** Ads can bring visits quickly, but they stop when the budget runs out. See [how much it costs to advertise on Google](/en/blog/how-much-does-it-cost-to-advertise-on-google/).
 - **Want to depend less on ads?** Start with SEO, which takes longer and keeps working.
 - **Is your website already in good shape?** Add GEO, because the base is ready.
 
