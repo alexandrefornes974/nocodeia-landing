@@ -14,7 +14,7 @@ Un ejemplo ficticio: una clínica dental quiere aparecer cuando alguien escribe 
 
 GEO es la sigla de Generative Engine Optimization, u optimización para motores generativos, que son las IA que escriben respuestas. Son los ajustes para que la IA entienda tu empresa y tenga un motivo para citarla.
 
-En la misma clínica, la persona abre ChatGPT y pregunta: "¿qué debo evaluar antes de ponerme un implante y qué clínicas atienden en mi zona?". No aparece una lista de diez enlaces. Aparece una respuesta lista, con algunos nombres y algunas fuentes. El GEO trabaja para que la clínica pueda ser uno de esos nombres.
+En la misma clínica, la persona abre ChatGPT y pregunta: "¿qué debo evaluar antes de ponerme un implante y qué clínicas atienden en mi zona?". En vez de diez enlaces, aparece una respuesta lista, con algunos nombres y algunas fuentes. El GEO trabaja para que la clínica pueda ser uno de esos nombres.
 
 ## ¿Cuál es la diferencia entre SEO y GEO en la práctica?
 
@@ -34,13 +34,15 @@ Fíjate en que las filas se complementan. Una página que responde bien a una du
 
 No. El propio Google trata los dos como el mismo trabajo. En su [guía sobre funciones de IA generativa](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es), la empresa explica que optimizar para la búsqueda con IA generativa es optimizar "para la experiencia de búsqueda".
 
-El comportamiento de las personas apunta en la misma dirección. En el [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (en portugués), encuesta de la agencia Hedgehog Digital con Opinion Box, el 77,8% de los usuarios de IA en Brasil dijo que siguió usando Google. Y el 94,6% dijo que hace al menos una verificación después de que la IA le recomienda un producto. Participaron 4.327 personas entre julio y agosto de 2026, y los porcentajes están en el [resumen de Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (en portugués).
+El comportamiento de las personas apunta en la misma dirección. En el [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (en portugués), encuesta de la agencia Hedgehog Digital con Opinion Box, el 77,8% de los usuarios de IA en Brasil dijo que siguió usando Google. Y el 94,6% dijo que hace al menos una verificación después de que la IA le recomienda un producto.
+
+Participaron 4.327 personas entre julio y agosto de 2026, y los porcentajes están en el [resumen de Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (en portugués).
 
 En nuestra lectura, el camino del cliente quedó así: le pregunta a la IA, recibe un nombre y va a verificarlo. Si tu empresa es citada, pero el sitio está mal o ni aparece en Google, pierdes el contacto en la segunda etapa.
 
 ## ¿Qué no hace falta hacer para aparecer en la IA?
 
-No necesitas archivos especiales ni un texto escrito solo para la IA. El tema es nuevo y hay muchas promesas en el mercado, pero la misma guía de Google dice que, para su Búsqueda, **no** necesitas:
+Para la Búsqueda de Google, no necesitas archivos especiales ni un texto escrito solo para la IA. El tema es nuevo y hay muchas promesas en el mercado, pero la misma guía de Google enumera lo que **no** necesitas hacer:
 
 - **Crear archivos especiales para IA**, como llms.txt. Google no usa ese archivo.
 - **Partir el texto en pedacitos** para que la IA lo entienda mejor.

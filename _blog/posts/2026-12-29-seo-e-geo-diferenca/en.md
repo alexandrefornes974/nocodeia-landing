@@ -1,6 +1,6 @@
 # SEO vs GEO: What's the Difference and Where to Start
 
-SEO is the work of getting your website to show up on Google. GEO is the work of getting your business cited in answers from AI tools like ChatGPT, Gemini and Perplexity. Both rest on the same base: a website that crawlers can read, with clear answers. For a small business, start with SEO, then add GEO.
+SEO is the work of getting your website to show up on Google. GEO is the work of getting your business cited in answers from AI tools like ChatGPT, Gemini and Perplexity. Both rest on the same base: a website that crawlers can read, with clear answers. If you run a small business, start with SEO, then add GEO.
 
 If you only heard about GEO recently, you're not alone. In Brazil, where we're based, searches for "seo e geo" went from 260 to 720 a month in one year, according to Google Ads Keyword Planner data we checked on December 24, 2026. This guide explains the difference in plain language and shows what to do with little time and a small budget.
 
@@ -14,7 +14,7 @@ A made-up example: a dental clinic wants to show up when someone types "dental i
 
 GEO stands for Generative Engine Optimization. Generative engines are the AI tools that write answers. GEO is the set of adjustments that help AI understand your business and give it a reason to cite you.
 
-Take the same clinic. The person opens ChatGPT and asks: "what should I check before getting an implant, and which clinics are in my area?". There's no list of ten links. There's a finished answer, with a few names and a few sources. GEO works so that the clinic can be one of those names.
+Take the same clinic. The person opens ChatGPT and asks: "what should I check before getting an implant, and which clinics are in my area?". Instead of ten links, there's a finished answer, with a few names and a few sources. GEO works so that the clinic can be one of those names.
 
 ## What is the difference between SEO and GEO in practice?
 
@@ -40,7 +40,7 @@ In our view, the customer's path now looks like this: they ask AI, get a name an
 
 ## What don't you need to do to appear in AI answers?
 
-You don't need special files or text written just for AI. The topic is new and the market is full of promises, but the same Google guide says that, for Google Search, you **don't** need to:
+For Google Search, you don't need special files or text written just for AI. The topic is new and the market is full of promises, but the same Google guide lists what you **don't** need to do:
 
 - **Create special files for AI**, such as llms.txt. Google Search doesn't use that file.
 - **Chop your text into tiny pieces** so AI understands it better.

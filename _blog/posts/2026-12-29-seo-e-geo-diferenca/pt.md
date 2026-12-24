@@ -40,7 +40,7 @@ Na nossa leitura, o caminho do cliente ficou assim: ele pergunta para a IA, rece
 
 ## O que não é preciso fazer para aparecer na IA?
 
-Você não precisa de arquivos especiais nem de um texto escrito só para a IA. Como o assunto é novo, há muita promessa no mercado, mas o mesmo guia do Google diz que, para a Pesquisa dele, você **não** precisa:
+Para a Pesquisa Google, você não precisa de arquivos especiais nem de um texto escrito só para a IA. Como o assunto é novo, há muita promessa no mercado, mas o mesmo guia do Google lista o que você **não** precisa fazer:
 
 - **Criar arquivos especiais para IA**, como o llms.txt. O Google não usa esse arquivo.
 - **Picar o texto em pedacinhos** para a IA entender melhor.
