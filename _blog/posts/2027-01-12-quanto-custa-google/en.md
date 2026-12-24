@@ -67,7 +67,7 @@ Cut the clicks that don't become leads before you cut the budget. In this order:
 4. **Limit the area and the hours.** Show the ad only where you work and when someone can answer.
 5. **Send the click to the right page.** Someone searching for "replace light fixture" should land on the page for that service, with a price or time frame and a contact button.
 6. **Improve the ad and the page.** Google says [higher quality ads often lead to lower costs per click](https://support.google.com/google-ads/answer/1722122?hl=en).
-7. **Earn for free the searches that already work.** If "replace light fixture" brings customers through the ad, create a good page so you also appear in the regular results.
+7. **Win the searches that already work without paying per click.** If "replace light fixture" brings customers through the ad, create a good page so you also appear in the regular results.
 
 ## Can SEO replace ads?
 
@@ -90,7 +90,7 @@ Because both depend on the same answer: which searches bring you customers. With
 
 To cross-check all of that, the data has to be in the same place. That's the job of a data lake: a single repository that stores, with history, the data from your website, ads, leads, sales and market. The history matters, because it lets you compare one month with another and know whether a change worked.
 
-What reads that data is BI, or business intelligence. It compares paid searches with free ones and shows where it's worth paying for the click and where it's worth creating a page.
+BI, or business intelligence, reads that data. It compares paid searches with free ones and shows where it's worth paying for the click and where it's worth creating a page.
 
 A made-up example: two campaigns cost $500 a month each. The first brings 20 leads and the second brings 8. Looking only at the ads dashboard, you'd cut the second. Once sales come in, the picture flips: the first closed 1 customer and the second closed 4. The same information guides both jobs: the budget goes to the second campaign, and SEO creates a page for its searches.
 
@@ -120,4 +120,4 @@ No. Google states that it [doesn't accept payment to rank a site higher](https:/
 
 ## Find out where to start on Google
 
-In the free 45-minute diagnosis, we look at your business on Google and in AI tools and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/), which also manages Google Ads, works, or [book your diagnosis](/en/#diagnostico).
+In the free 45-minute diagnosis, we look at your business on Google and in AI tools and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) also manages Google Ads. [Book your diagnosis](/en/#diagnostico).

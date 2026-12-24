@@ -1,6 +1,6 @@
 # Cuánto cuesta anunciarse en Google y cómo gastar menos
 
-Anunciarse en Google no tiene precio fijo ni mensualidad: tú defines el presupuesto y, en la búsqueda, sueles pagar por clic. En una muestra de servicios comunes en Brasil, la puja para aparecer arriba fue de unos US$0,30 a US$14. Lo que decide si sale caro es cuántos clics se convierten en clientes.
+Anunciarse en Google no tiene precio fijo ni mensualidad: tú defines el presupuesto y, en la búsqueda, sueles pagar por clic. En una muestra de servicios comunes en Brasil, la oferta (o puja) para aparecer arriba fue de unos US$0,30 a US$14. Lo que decide si sale caro es cuántos clics se convierten en clientes.
 
 Esta guía muestra esos valores, hace la cuenta con un ejemplo y explica cómo usar los datos para gastar menos sin desaparecer de la búsqueda.
 
@@ -8,7 +8,7 @@ Esta guía muestra esos valores, hace la cuenta con un ejemplo y explica cómo u
 
 Varía mucho de un servicio a otro, porque cada clic se disputa en una subasta. Consultamos ocho búsquedas comunes en el Planificador de palabras clave, la herramienta del propio Google Ads. Las búsquedas se hicieron en portugués, en Brasil, donde tenemos nuestra base:
 
-| Búsqueda | Puja para la parte superior de la página |
+| Búsqueda | Oferta para la parte superior de la página |
 |---|---|
 | Instalación de aire acondicionado | US$0,34 a US$1,42 |
 | Clínica veterinaria | US$0,37 a US$1,54 |
@@ -19,9 +19,9 @@ Varía mucho de un servicio a otro, porque cada clic se disputa en una subasta. 
 | Abogado laboral | US$1,55 a US$3,65 |
 | Destape de cañerías | US$1,70 a US$13,79 |
 
-*Rango bajo y alto de la puja para la parte superior de la página, todo Brasil. Consulta nuestra del 24/12/2026. En tu país los precios pueden ser muy distintos: usa la tabla para ver cuánto varían entre servicios y consulta tus propias búsquedas en el Planificador.*
+*Rango bajo y alto de la oferta para la parte superior de la página, todo Brasil. Consulta nuestra del 24/12/2026. En tu país los precios pueden ser muy distintos: usa la tabla para ver cuánto varían entre servicios y consulta tus propias búsquedas en el Planificador.*
 
-La puja tampoco es el precio final. Según la [Ayuda de Google Ads](https://support.google.com/google-ads/answer/2375454?hl=es-419), sueles pagar menos que tu puja máxima.
+La oferta tampoco es el precio final. Según la [Ayuda de Google Ads](https://support.google.com/google-ads/answer/2375454?hl=es-419), sueles pagar menos que tu oferta máxima.
 
 ## ¿Cuál es el presupuesto mínimo para Google Ads?
 
@@ -33,7 +33,7 @@ En nuestra opinión, hay una pregunta mejor: ¿cuántos clics compra tu presupue
 
 ## ¿Qué cargos se pueden sumar al precio?
 
-En algunos países, Google suma un cargo al costo de los anuncios. En la [página de recargos](https://support.google.com/google-ads/answer/9750227?hl=es-419), lo que cuenta es dónde se muestra el anuncio, y no dónde está tu empresa. Algunos ejemplos:
+En algunos países, Google suma un cargo al costo de los anuncios. En la [página de recargos](https://support.google.com/google-ads/answer/9750227?hl=es), lo que cuenta es dónde se muestra el anuncio, y no dónde está tu empresa. Algunos ejemplos:
 
 - **España:** 3%.
 - **Reino Unido:** 2%.
@@ -55,7 +55,7 @@ Divide lo que gastaste entre el número de clientes que llegaron por el anuncio.
 
 Si el servicio te deja US$150 de ganancia, el anuncio da pérdida. Si te deja US$600, vale la pena. El precio del clic es el mismo en los dos casos.
 
-Ahora cambia una línea: si escriben 10 de cada 100, en vez de 5, el costo por cliente baja a cerca de US$120. El presupuesto no cambió. Cambió la página que recibe el clic.
+Ahora cambia una línea: si escriben 10 de cada 100, en vez de 5, el costo por cliente baja a unos US$120. El presupuesto no cambió. Cambió la página que recibe el clic.
 
 ## ¿Cómo gastar menos en Google Ads?
 
@@ -116,7 +116,7 @@ Aparecer en Maps con el Perfil de Negocio es gratis. Para tener un lugar destaca
 
 ### ¿Pagar anuncios mejora la posición de mi sitio?
 
-No. Google afirma que [no acepta pagos para mejorar el posicionamiento de un sitio](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=es). Los anuncios y los resultados comunes funcionan por separado.
+No. Google afirma que [no acepta pagos para mejorar el posicionamiento de un sitio](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=es-419). Los anuncios y los resultados comunes funcionan por separado.
 
 ## Descubre por dónde empezar en Google
 
