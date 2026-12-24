@@ -87,7 +87,7 @@ Para o mapa, não: o perfil basta. Para aparecer em buscas de serviços e dúvid
 
 ### Quanto custa para minha empresa aparecer no Google?
 
-O perfil é gratuito, e o Google não cobra para mostrar o seu site. O investimento está em criar, cuidar e medir. Já os anúncios são pagos à parte.
+O perfil é gratuito, e o Google não cobra para mostrar o seu site. O investimento está em criar, cuidar e medir. Já os anúncios são pagos à parte: veja [quanto custa anunciar no Google](/blog/quanto-custa-anunciar-no-google/).
 
 ### O Google Meu Negócio ainda existe?
 
