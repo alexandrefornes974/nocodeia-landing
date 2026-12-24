@@ -1,0 +1,16 @@
+{
+  "date": "2027-01-05",
+  "updated": "2027-01-05",
+  "draft": false,
+  "image": "capa.jpg",
+  "image_credit": "Nocodeia",
+  "service": "site-seo-geo",
+  "keyword": "como fazer minha empresa aparecer no google",
+  "audience": "pme",
+  "pt": {
+    "slug": "como-fazer-minha-empresa-aparecer-no-google",
+    "title": "Como fazer minha empresa aparecer no Google em 7 passos",
+    "description": "Sua empresa não aparece no Google? Veja os 7 passos para entrar no mapa e na busca, o que é gratuito, quanto tempo leva e por que o concorrente aparece.",
+    "image_alt": "Ilustração de um mapa com o marcador de uma empresa em destaque ao lado de uma lista de resultados de busca"
+  }
+}

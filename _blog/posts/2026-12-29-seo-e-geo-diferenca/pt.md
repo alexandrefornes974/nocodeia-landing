@@ -62,7 +62,7 @@ Comece pelo que serve para os dois ao mesmo tempo. Nesta ordem:
 7. **Seja encontrado fora do seu site.** Peça avaliações a clientes reais e mantenha os mesmos dados em guias, redes e cadastros do setor.
 8. **Teste as IAs uma vez por mês.** O próximo tópico mostra como.
 
-Os passos 1 a 4 são a base de SEO. Os passos 5 a 8 fortalecem o GEO. Para detalhes do lado da IA, leia [como fazer minha empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
+Os passos 1 a 4 são a base de SEO. Os passos 5 a 8 fortalecem o GEO. Para a parte do Google, veja [como fazer minha empresa aparecer no Google](/blog/como-fazer-minha-empresa-aparecer-no-google/). Para detalhes do lado da IA, leia [como fazer minha empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
 
 ## Como saber se o GEO está funcionando?
 
