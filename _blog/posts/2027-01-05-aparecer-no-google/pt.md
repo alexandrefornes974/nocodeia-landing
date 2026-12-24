@@ -68,11 +68,11 @@ Ela mostra o que fazer primeiro. Os sete passos valem para qualquer empresa, mas
 | De dentro: seu site e seu perfil | Páginas visitadas, buscas que trouxeram gente, ligações, mensagens no WhatsApp | O que já funciona e onde a pessoa desiste |
 | De fora: o mercado | O que as pessoas procuram, onde os concorrentes aparecem, quem as IAs citam | Onde existe procura e você ainda não está |
 
-Separados, eles contam só metade da história. Por isso, reunimos tudo em um data lake, que é um repositório único onde os dados ficam guardados com histórico. Sobre ele trabalha o BI, sigla de business intelligence, ou inteligência de negócio: ele cruza as informações e mostra o que pode trazer mais contato.
+Sozinho, cada lado conta só metade da história. Por isso, reunimos tudo em um data lake, que é um repositório único onde os dados ficam guardados com histórico. Sobre ele trabalha o BI, sigla de business intelligence, ou inteligência de negócio: ele cruza as informações e mostra o que pode trazer mais contato.
 
 Um exemplo fictício: uma assistência técnica quer refazer o site inteiro. Os dados de dentro mostram que a página de geladeira recebe muitas visitas, mas quase ninguém chama. Os de fora mostram muita procura por conserto de máquina de lavar, e a empresa nem aparece. Cruzando os dois, a prioridade fica clara: arrumar o contato na primeira página e criar a segunda. O site novo pode esperar.
 
-Na Nocodeia, o trabalho segue esse ciclo. O diagnóstico mostra onde a empresa está, o BI analisa milhares de informações toda noite e aponta a prioridade, e o cliente acompanha o resultado em um painel próprio. Esse resultado volta para o BI e orienta a próxima decisão.
+Na Nocodeia, o trabalho segue um ciclo: o diagnóstico mostra onde a empresa está, o BI analisa milhares de informações toda noite e aponta a prioridade, e o cliente acompanha o resultado em um painel próprio. Esse resultado volta para o BI e orienta a próxima decisão.
 
 ## E nas respostas da IA?
 
