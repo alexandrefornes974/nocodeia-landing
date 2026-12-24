@@ -62,7 +62,7 @@ Start with what works for both at once. In this order:
 7. **Be found outside your website.** Ask real customers for reviews and keep the same details across directories, social media and industry listings.
 8. **Test the AI tools once a month.** The next section shows how.
 
-Steps 1 to 4 are the SEO base. Steps 5 to 8 strengthen GEO. For more on the AI side, read [how to get my business on ChatGPT](/en/blog/how-to-get-my-business-on-chatgpt/).
+Steps 1 to 4 are the SEO base. Steps 5 to 8 strengthen GEO. For the Google side, see [how to get my business on Google](/en/blog/how-to-get-my-business-on-google/). For more on the AI side, read [how to get my business on ChatGPT](/en/blog/how-to-get-my-business-on-chatgpt/).
 
 ## How do you know if GEO is working?
 
