@@ -70,7 +70,7 @@ It shows you what to do first. The seven steps apply to any business, but the pr
 | Inside: your website and profile | Pages visited, searches that brought people in, calls, messages | What already works and where people give up |
 | Outside: the market | What people search for, where competitors appear, who AI tools cite | Where there's demand and you're not there yet |
 
-On its own, each side tells only half the story. So we bring everything together in a data lake, a single repository where data is stored with its history. On top of it runs BI, short for business intelligence: it cross-checks the information and shows what could bring in more leads.
+On its own, each side tells only half the story. So we bring everything together in a data lake, a single repository where data is stored with its history. BI, short for business intelligence, runs on top of it: it cross-checks the information and shows what could bring in more leads.
 
 A made-up example: an appliance repair shop wants to rebuild its whole website. The inside data shows that the fridge page gets many visits, but almost no one gets in touch. The outside data shows strong demand for washing machine repair, and the business doesn't show up at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
 

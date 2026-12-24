@@ -1,6 +1,6 @@
 # Cómo hacer que mi empresa aparezca en Google en 7 pasos
 
-Para que tu empresa aparezca en Google, crea y verifica el Perfil de Empresa, que es gratuito y te pone en el mapa. Después, ten un sitio con una página para cada servicio. El perfil ayuda a quien busca cerca; el sitio ayuda a quien busca un servicio o tiene una duda.
+Para que tu empresa aparezca en Google, crea y verifica el Perfil de Negocio, que es gratuito y te pone en el mapa. Después, ten un sitio con una página para cada servicio. El perfil ayuda a quien busca cerca; el sitio ayuda a quien busca un servicio o tiene una duda.
 
 Alguien recomienda tu empresa. El cliente escribe el nombre y no encuentra nada. O peor: encuentra a tu competidor.
 
@@ -10,20 +10,20 @@ La duda es común. En Brasil, donde tenemos nuestra base, la versión en portugu
 
 Son tres lugares, y cada uno pide un trabajo distinto:
 
-| Dónde | Qué te lleva ahí | ¿Cuesta? |
+| Dónde | Qué te lleva ahí | ¿Tiene costo? |
 |---|---|---|
-| Mapa y bloque de empresas | Perfil de Empresa en Google, antes Google My Business | El perfil es gratuito |
+| Mapa y bloque de empresas | Perfil de Negocio de Google (en España, Perfil de Empresa), antes Google My Business | El perfil es gratuito |
 | Resultados de búsqueda | Un sitio con páginas que responden a lo que la persona busca | No se le paga a Google; el costo es crear y cuidar el sitio |
 | Anuncios, con la etiqueta "Patrocinado" | Una campaña en Google Ads | Pagas, en general, por clic |
 
-Los dos primeros no se compran. Sobre el mapa, Google afirma que ["no se puede solicitar ni pagar por obtener un mejor posicionamiento local"](https://support.google.com/business/answer/7091?hl=es). En los resultados de búsqueda pasa lo mismo: Google dice que [no acepta pagos para mejorar el posicionamiento de un sitio](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=es). Los anuncios aparecen en un espacio separado y no mejoran la posición del sitio.
+Los dos primeros no se compran. Sobre el mapa, Google afirma que ["no puedes solicitar un mejor ranking local en Google ni pagar por él"](https://support.google.com/business/answer/7091?hl=es-419). En los resultados de búsqueda pasa lo mismo: Google dice que [no acepta pagos para mejorar el posicionamiento de un sitio](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=es). Los anuncios aparecen en un espacio separado y no mejoran la posición del sitio.
 
 ## ¿Cómo hacer que mi empresa aparezca en Google, paso a paso?
 
 Sigue este orden, porque empieza por lo que es gratuito y más rápido:
 
 1. **Busca como un cliente.** Abre una ventana de incógnito y busca el nombre de tu empresa. Después, busca el servicio con la ciudad, como "reparación de refrigeradores en Guadalajara". Anota quién aparece.
-2. **Crea o reclama tu perfil.** Entra en business.google.com/add, completa los datos y haz la verificación. Si ya existe un perfil de tu empresa que nadie verificó, puedes [reclamarlo](https://support.google.com/business/answer/2911778?hl=es).
+2. **Crea o reclama tu perfil.** Entra en business.google.com/add, completa los datos y haz la verificación. Si ya existe un perfil de tu empresa que nadie verificó, puedes [reclamarlo](https://support.google.com/business/answer/2911778?hl=es-419).
 3. **Completa todo.** Categoría correcta, horario, teléfono, servicios y fotos reales. Google dice que las empresas con información completa y precisa tienen más probabilidades de aparecer en la búsqueda local.
 4. **Pide reseñas a clientes reales y responde todas.** Envía el enlace apenas termines el servicio. Nunca compres reseñas.
 5. **Ten un sitio con una página para cada servicio.** Quien repara refrigeradores y lavadoras necesita dos páginas. Cada una dice qué haces, en qué ciudades atiendes y cómo contactarte.
@@ -57,7 +57,7 @@ Para una prueba rápida del sitio, escribe `site:` y tu dirección web en el bus
 
 ## ¿Cuánto tiempo tarda en aparecer?
 
-Depende del lugar. Para el Perfil de Empresa, Google avisa que un perfil nuevo o recién verificado [puede tardar hasta 30 días](https://support.google.com/business/answer/2911778?hl=en) (página en inglés) en aparecer de forma constante en los resultados de búsqueda. Para el sitio, la guía de Google para principiantes dice que algunos cambios hacen efecto en horas y otros tardan meses, y sugiere esperar algunas semanas antes de evaluar.
+Depende del lugar. Para el Perfil de Negocio, Google avisa que un perfil nuevo o recién verificado [puede tardar hasta 30 días](https://support.google.com/business/answer/2911778?hl=en) (página en inglés) en aparecer de forma constante en los resultados de búsqueda. Para el sitio, la guía de Google para principiantes dice que algunos cambios surten efecto en horas y otros tardan meses, y sugiere esperar algunas semanas antes de evaluar.
 
 Desconfía de quien promete el primer lugar. La misma guía afirma que no hay ningún secreto que ponga un sitio automáticamente arriba de todo.
 
@@ -84,7 +84,7 @@ Buena parte del trabajo es la misma. Un perfil completo, un sitio claro y reseñ
 
 ### ¿Cómo hacer que mi empresa aparezca en Google gratis?
 
-Crea y verifica el Perfil de Empresa, completa los datos y pide reseñas a clientes reales. El perfil no tiene costo y aparece en la Búsqueda y en Maps.
+Crea y verifica el Perfil de Negocio, completa los datos y pide reseñas a clientes reales. El perfil no tiene costo y aparece en la Búsqueda y en Maps.
 
 ### ¿Cómo hacer que mi empresa aparezca primero en Google?
 
@@ -100,7 +100,7 @@ El perfil es gratuito, y Google no cobra por mostrar tu sitio. La inversión est
 
 ### ¿Google My Business todavía existe?
 
-Sí, con otro nombre: hoy se llama Perfil de Empresa en Google. La función es la misma, mostrar tu empresa en la Búsqueda y en Maps.
+Sí, con otro nombre: hoy se llama Perfil de Negocio de Google (en España, Perfil de Empresa). La función es la misma, mostrar tu empresa en la Búsqueda y en Maps.
 
 ## Mira cómo aparece tu empresa hoy
 
