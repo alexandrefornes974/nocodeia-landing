@@ -81,7 +81,7 @@ Para começar pela parte gratuita, veja [como fazer minha empresa aparecer no Go
 
 Porque os dois dependem da mesma resposta: quais buscas trazem cliente para você. Sem medir, a palavra do anúncio e o tema da página são escolhidos no palpite. O erro custa verba em um caso e meses de trabalho no outro.
 
-| O que você mede | O que decide no anúncio | O que decide no SEO |
+| O que você mede | O que você decide no anúncio | O que você decide no SEO |
 |---|---|---|
 | Buscas que geram contato | Onde colocar mais verba | Qual página criar ou melhorar primeiro |
 | Buscas que só geram clique | O que bloquear | O que deixar para depois |
@@ -90,11 +90,11 @@ Porque os dois dependem da mesma resposta: quais buscas trazem cliente para voc�
 
 Para cruzar tudo isso, os dados precisam estar no mesmo lugar. Esse é o papel do data lake, um repositório único que guarda, com histórico, os dados do seu site, dos anúncios, dos contatos, das vendas e do mercado. O histórico faz diferença: é ele que permite comparar um mês com o outro e saber se a mudança funcionou.
 
-Sobre o data lake trabalha o BI, sigla de business intelligence, ou inteligência de negócio. Ele cruza as informações e mostra o que fazer primeiro, no anúncio e no SEO.
+Quem lê esses dados é o BI (business intelligence, ou inteligência de negócio). Ele compara as buscas pagas com as gratuitas e indica onde vale pagar pelo clique e onde vale criar uma página.
 
 Um exemplo fictício: duas campanhas custam R$ 500 por mês cada. A primeira gera 20 contatos, e a segunda, 8. Só pelo painel de anúncios, você cortaria a segunda. Quando entram as vendas, aparece o contrário: a primeira fechou 1 cliente, e a segunda, 4. A mesma informação orienta os dois trabalhos: a verba vai para a segunda campanha, e o SEO cria uma página para as buscas dela.
 
-Na Nocodeia, partimos do diagnóstico e medimos antes de mexer. O BI aponta a prioridade, o cliente acompanha o resultado em um painel próprio, e esse resultado orienta a próxima decisão.
+Na Nocodeia, partimos do diagnóstico e medimos antes de mexer. O BI aponta a prioridade, uma pessoa decide com você, e o resultado aparece no seu painel e orienta o passo seguinte.
 
 ## Perguntas frequentes
 
