@@ -42,7 +42,7 @@ Na nossa avaliação, a lição para a PME é animadora: se até os sites grande
 Um site pronto para a IA é, antes de tudo, um site que o robô consegue abrir e entender. Confira:
 
 1. **Robots.txt sem bloquear o OAI-SearchBot nem o robô do Google.** A OpenAI recomenda liberar o robô dela, e o Google pede para conferir o robots.txt e a hospedagem.
-2. **Site cadastrado no Google Search Console e no Bing Webmaster Tools.** São painéis gratuitos para avisar o buscador que o site existe e ver se as páginas foram indexadas. O Bing é recomendação nossa, pela ligação com a Microsoft.
+2. **Site cadastrado no Google Search Console e no Bing Webmaster Tools.** São painéis gratuitos para avisar o buscador que o site existe e ver se as páginas foram indexadas. O Bing é recomendação nossa, pela ligação com a Microsoft. Para a parte do Google, siga os 7 passos para [fazer sua empresa aparecer no Google](/blog/como-fazer-minha-empresa-aparecer-no-google/).
 3. **Texto importante escrito na página, não só em imagem.** O Google recomenda "Disponibilizar conteúdo importante em forma de texto", e o estudo chama de "legível sem JavaScript" o site que entrega ao menos 80% das palavras já no código enviado pelo servidor. Para conferir isso no seu site, veja o [teste de 5 minutos para saber se o Google e a IA conseguem ler o seu site](/blog/criar-site-com-ia/).
 4. **Cada página com título e descrição.** São dois dos critérios técnicos do estudo.
 5. **Sitemap publicado.** É o mapa com a lista de páginas do site, outro critério do estudo.

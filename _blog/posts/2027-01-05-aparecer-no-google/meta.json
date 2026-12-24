@@ -12,5 +12,17 @@
     "title": "Como fazer minha empresa aparecer no Google em 7 passos",
     "description": "Sua empresa não aparece no Google? Veja os 7 passos para entrar no mapa e na busca, o que é gratuito, quanto tempo leva e por que o concorrente aparece.",
     "image_alt": "Ilustração de um mapa com o marcador de uma empresa em destaque ao lado de uma lista de resultados de busca"
+  },
+  "en": {
+    "slug": "how-to-get-my-business-on-google",
+    "title": "How to Get My Business on Google in 7 Steps",
+    "description": "Your business isn't showing up on Google? See 7 steps to get on the map and in search, what's free, how long it takes and why competitors show up.",
+    "image_alt": "Illustration of a map with a business pin highlighted next to a list of search results"
+  },
+  "es": {
+    "slug": "como-hacer-que-mi-empresa-aparezca-en-google",
+    "title": "Cómo hacer que mi empresa aparezca en Google en 7 pasos",
+    "description": "¿Tu empresa no aparece en Google? Mira los 7 pasos para entrar en el mapa y en la búsqueda, qué es gratis, cuánto tarda y por qué aparece tu competidor.",
+    "image_alt": "Ilustración de un mapa con el marcador de una empresa destacado junto a una lista de resultados de búsqueda"
   }
 }

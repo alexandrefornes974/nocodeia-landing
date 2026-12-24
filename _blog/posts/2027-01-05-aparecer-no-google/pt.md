@@ -2,7 +2,9 @@
 
 Para fazer sua empresa aparecer no Google, crie e verifique o Perfil da Empresa, que é gratuito e coloca você no mapa. Depois, tenha um site com uma página para cada serviço. O perfil ajuda quem procura por perto; o site ajuda quem pesquisa um serviço ou uma dúvida.
 
-Alguém indica a sua empresa. O cliente digita o nome e não acha nada. Ou pior: acha o concorrente. Este guia mostra onde você pode aparecer, o que fazer primeiro e por que tanta empresa boa fica de fora.
+Alguém indica a sua empresa. O cliente digita o nome e não acha nada. Ou pior: acha o concorrente.
+
+A dúvida é comum. No Brasil, a frase "como fazer minha empresa aparecer no google" é pesquisada, em média, 320 vezes por mês, segundo o Planejador de palavras-chave do Google Ads, em consulta nossa de 24/12/2026. Este guia mostra onde você pode aparecer, o que fazer primeiro e por que tanta empresa boa fica de fora.
 
 ## Em quais lugares do Google minha empresa pode aparecer?
 
