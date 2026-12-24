@@ -10,7 +10,7 @@ Varia muito de um serviço para outro, porque cada clique é disputado em um lei
 
 | Busca | Lance para o topo da página |
 |---|---|
-| Instalação de ar condicionado | R$ 2 a R$ 8 |
+| Instalação de ar-condicionado | R$ 2 a R$ 8 |
 | Clínica veterinária | R$ 2 a R$ 9 |
 | Móveis planejados | R$ 2 a R$ 12 |
 | Eletricista | R$ 3 a R$ 9 |
@@ -25,7 +25,7 @@ O lance também não é o preço final. Segundo a [Ajuda do Google Ads](https://
 
 ## Qual é o valor mínimo para anunciar no Google?
 
-A página de custos do Google não fala em gasto mínimo. Você escolhe um orçamento médio por dia, e ela garante um teto: no mês, você não paga mais do que 30,4 vezes esse valor.
+A página de custos do Google não fala em gasto mínimo. Você escolhe um orçamento médio por dia, e o Google garante um teto: no mês, você não paga mais do que 30,4 vezes esse valor.
 
 Com R$ 30 por dia, o teto é de R$ 912 por mês em anúncios, ou cerca de R$ 938 com o ajuste de 2,9%, que explicamos a seguir. Em um dia movimentado, o gasto pode chegar ao dobro, ou seja, R$ 60, mas o teto do mês continua valendo.
 
@@ -107,6 +107,6 @@ Aparecer no Maps com o Perfil da Empresa é gratuito. Para ter destaque pago, o 
 
 Não. O Google afirma que [não aceita pagamento para dar uma classificação mais alta a um site](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=pt-BR). O anúncio e os resultados comuns funcionam de forma separada.
 
-## Descubra para onde vai a sua verba
+## Descubra por onde começar no Google
 
 No diagnóstico grátis de 45 minutos, olhamos a sua empresa no Google e nas IAs e mostramos o primeiro passo. Conheça a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/), que também cuida de Google Ads, ou [marque seu diagnóstico](/#diagnostico).
