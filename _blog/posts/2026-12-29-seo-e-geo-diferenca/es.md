@@ -57,7 +57,7 @@ Empieza por lo que sirve para los dos al mismo tiempo. En este orden:
 
 1. **Mide.** Instala las herramientas que muestran cuántas personas llegan y cuántas te escriben por WhatsApp. Sin eso, no sabes si mejoraste.
 2. **Revisa si Google encuentra tu sitio.** Search Console, gratuito, muestra qué páginas están en Google y cuáles quedaron fuera.
-3. **Completa tu Perfil de Empresa en Google.** Si atiendes en una zona, es lo que aparece en el mapa. Google también lo recomienda a los negocios locales para aparecer en sus respuestas de IA.
+3. **Completa tu Perfil de Negocio de Google (en España, Perfil de Empresa).** Si atiendes en una zona, es lo que aparece en el mapa. Google también lo recomienda a los negocios locales para aparecer en sus respuestas de IA.
 4. **Crea una página para cada servicio.** La clínica del ejemplo tendría una para implantes y otra para blanqueamiento, cada una con las respuestas a las dudas de ese servicio.
 5. **Permite la entrada de los robots de las IA.** ChatGPT usa el robot OAI-SearchBot para su búsqueda. Según [OpenAI](https://developers.openai.com/api/docs/bots) (en inglés), el sitio que bloquea ese robot queda fuera de las respuestas de búsqueda de ChatGPT, aunque todavía puede aparecer como enlace simple. Pídele a quien cuida tu sitio que revise el archivo robots.txt, que dice qué robots pueden entrar, y la protección del hosting.
 6. **Escribe la respuesta al principio.** Qué haces, para quién, dónde atiendes y cómo contratarte. Ayuda a quien tiene prisa y facilita que te citen.
@@ -79,7 +79,7 @@ La respuesta de la IA cambia de una vez a otra. Por eso, mira la tendencia de al
 
 ## ¿Dónde entra la inteligencia de negocios (BI)?
 
-El BI, sigla de business intelligence, entra cuando la hoja de cálculo ya no alcanza. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. El BI reúne todo eso en un solo lugar para decidir qué hacer primero.
+El BI, sigla de business intelligence, entra cuando la hoja de cálculo ya no alcanza. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. El BI reúne todo eso en un solo lugar para decidir qué hacer primero. Esos datos se guardan en un data lake, un repositorio único que conserva el historial de tu sitio y del mercado.
 
 Un ejemplo: una página recibe muchas visitas y casi ningún contacto. Otra recibe pocas visitas, pero casi todas se convierten en conversación. Si miras solo las visitas, invertirías en la primera. Al cruzar los datos, ves que la segunda merece más atención.
 
@@ -107,7 +107,7 @@ Son términos cercanos. AEO viene de Answer Engine Optimization, u optimización
 
 ### ¿GEO tiene que ver con la ubicación geográfica?
 
-No. A pesar del nombre, GEO no es geografía. El trabajo para aparecer en búsquedas de tu zona se llama SEO local, y el Perfil de Empresa en Google es su herramienta principal.
+No. A pesar del nombre, GEO no es geografía. El trabajo para aparecer en búsquedas de tu zona se llama SEO local, y el Perfil de Negocio de Google es su herramienta principal.
 
 ### ¿Necesito un sitio para hacer GEO?
 

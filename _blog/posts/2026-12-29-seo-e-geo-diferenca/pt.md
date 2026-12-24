@@ -77,7 +77,7 @@ A resposta da IA muda de uma vez para outra. Por isso, olhe a tendência de algu
 
 ## Onde entra a inteligência de negócio (BI)?
 
-O BI, sigla de business intelligence, entra quando a planilha já não dá conta. Com o tempo, os dados se espalham: buscas no Google, visitas do site, contatos no WhatsApp, concorrentes e respostas das IAs. O BI junta tudo isso em um só lugar, para você decidir o que fazer primeiro.
+O BI, sigla de business intelligence, entra quando a planilha já não dá conta. Com o tempo, os dados se espalham: buscas no Google, visitas do site, contatos no WhatsApp, concorrentes e respostas das IAs. O BI junta tudo isso em um só lugar, para você decidir o que fazer primeiro. Esses dados ficam em um data lake, um repositório único que guarda o histórico do seu site e do mercado.
 
 Um exemplo: uma página recebe muitas visitas e quase nenhum contato. Outra recebe poucas visitas, mas quase todas viram conversa. Olhando só as visitas, você investiria na primeira. Cruzando os dados, vê que a segunda merece mais atenção.
 
