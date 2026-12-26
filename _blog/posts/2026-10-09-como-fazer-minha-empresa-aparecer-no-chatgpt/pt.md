@@ -63,7 +63,7 @@ Aplicamos no nosso site o mesmo checklist. O que está no ar:
 6. **Google Search Console e Bing Webmaster Tools** configurados em 03/10/2026, com o sitemap enviado.
 7. **Blog semanal em português, inglês e espanhol**, escrito com agentes de IA e aprovado por uma pessoa antes de ir ao ar.
 
-Ainda é cedo para medir quantas citações isso traz; o que fizemos foi tirar os obstáculos do caminho do robô. É o trabalho do serviço [Site que o Google e a IA recomendam](/#servicos): reformulação do site, SEO, GEO (ajustes para o site ser lido e citado por IAs como ChatGPT e Gemini) e blog automatizado, em 2 a 4 semanas, mais o blog mensal. Veja também os [projetos que já saíram do papel](/#casos).
+Ainda é cedo para medir quantas citações isso traz; o que fizemos foi tirar os obstáculos do caminho do robô. É o trabalho do serviço de [criação de site com IA](/#site): reformulação do site, SEO, GEO (ajustes para o site ser lido e citado por IAs como ChatGPT e Gemini) e blog automatizado, em 2 a 4 semanas, mais o blog mensal. Veja também os [projetos que já saíram do papel](/#casos). Tem loja virtual? Veja o que é [comércio agêntico](/blog/comercio-agentico/) e o que a IA lê no catálogo.
 
 ## Dá para pagar para aparecer no ChatGPT?
 

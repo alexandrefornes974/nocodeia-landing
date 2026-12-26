@@ -9,7 +9,7 @@ O Proacta CRM é um CRM de vendas B2B que, em vez de esperar o vendedor preenche
 
 ## Qual era o problema?
 
-O Luiz Almeida, Diretor de Vendas do Proacta, conhecia bem a rotina de quem vende para empresas: o CRM vira uma caixa vazia que o vendedor precisa encher à mão. Ele digita razão social, endereço, setor e porte de cada empresa, e ainda precisa descobrir sozinho para quem vender depois.
+O Luiz Almeida, Diretor de Vendas do Proacta CRM, conhecia bem a rotina de quem vende para empresas: o CRM vira uma caixa vazia que o vendedor precisa encher à mão. Ele digita razão social, endereço, setor e porte de cada empresa, e ainda precisa descobrir sozinho para quem vender depois.
 
 A ideia era inverter isso. Um CRM que já nasce com o mercado inteiro dentro, preenche os dados sozinho e aponta as próximas empresas para prospectar. Para funcionar, o produto precisava aguentar uma base com dezenas de milhões de empresas e continuar rápido.
 
@@ -18,14 +18,14 @@ A ideia era inverter isso. Um CRM que já nasce com o mercado inteiro dentro, pr
 O produto completo, em três partes:
 
 1. **O sistema**, um CRM em SaaS com conta para cada empresa cliente, usuários, permissões e plano de assinatura.
-2. **A base de empresas**, com a carga mensal da base aberta do CNPJ da Receita Federal, que hoje soma 28.654.371 empresas ativas na contagem do Proacta, incluindo MEIs e filiais.
+2. **A base de empresas**, com a carga mensal da base aberta do CNPJ da Receita Federal, que hoje soma 28.654.371 empresas ativas na contagem do Proacta CRM, incluindo MEIs e filiais.
 3. **O site** [proactacrm.com](https://proactacrm.com/), com o texto pronto no código para o Google e as IAs lerem na primeira visita, e cadastro para o teste de 14 dias.
 
-<figure class="tela"><img src="/assets/proacta-site-novo.webp" alt="Página inicial do site do Proacta CRM com o título O CRM que sai procurando cliente por você" width="1280" height="800" loading="lazy"><figcaption>O site do Proacta: a promessa logo no topo e o teste de 14 dias a um clique.</figcaption></figure>
+<figure class="tela"><img src="/assets/proacta-site-novo.webp" alt="Página inicial do site do Proacta CRM com o título O CRM que sai procurando cliente por você" width="1280" height="800" loading="lazy"><figcaption>O site do Proacta CRM: a promessa logo no topo e o teste de 14 dias a um clique.</figcaption></figure>
 
-## Como o Proacta procura clientes?
+## Como o Proacta CRM procura clientes?
 
-O cadastro é por CNPJ. O vendedor digita o número e o Proacta busca razão social, atividade, porte, endereço e site da empresa, sem ninguém digitar mais nada. A equipe chama isso de "Zero Input".
+O cadastro é por CNPJ. O vendedor digita o número e o Proacta CRM busca razão social, atividade, porte, endereço e site da empresa, sem ninguém digitar mais nada. A equipe chama isso de "Zero Input".
 
 Depois, o motor de indicações compara a carteira do cliente com a base e sugere empresas parecidas que ainda não estão nela. Cada sugestão traz o motivo, como "você tem 6 clientes parecidos", e dois botões: "Quero prospectar" ou "Não serve". O motor aprende com as duas respostas, inclusive com as recusas.
 
@@ -66,7 +66,7 @@ Agentes de IA escrevem e revisam o código com a supervisão da Nocodeia, o que 
 - **Base de 28,6 milhões de empresas ativas**, atualizada todo mês com a carga da Receita Federal.
 - **Teste de 14 dias aberto no site**, sem cartão de crédito.
 
-O Proacta está em fase de lançamento, por isso este case fala da construção do produto e não de vendas dos clientes dele. Quando esses números fecharem, esta página vai ser atualizada.
+O Proacta CRM está em fase de lançamento, por isso este case fala da construção do produto e não de vendas dos clientes dele. Quando esses números fecharem, esta página vai ser atualizada.
 
 Para ver o produto em ação numa prospecção de verdade, leia o nosso guia de [prospecção B2B com IA](/blog/prospeccao-b2b-com-ia/).
 
@@ -74,11 +74,11 @@ Para ver o produto em ação numa prospecção de verdade, leia o nosso guia de 
 
 ### Quanto tempo leva para criar um CRM sob medida?
 
-O MVP do Proacta ficou pronto em 2 semanas. Na Nocodeia, um MVP leva de 2 a 6 semanas, e sistemas maiores, de 1 a 3 meses, sempre entregues em fatias que já vão para o ar. O prazo fechado sai no diagnóstico gratuito.
+O MVP do Proacta CRM ficou pronto em 2 semanas. Na Nocodeia, um MVP leva de 2 a 6 semanas, e sistemas maiores, de 1 a 3 meses, sempre entregues em fatias que já vão para o ar. O prazo sai fechado do diagnóstico grátis.
 
 ### Vale mais a pena criar um CRM próprio ou assinar um pronto?
 
-Se o CRM pronto resolve, assine. Faz sentido criar o seu quando o CRM é o próprio produto, como no Proacta, ou quando o seu processo de vendas não cabe nas ferramentas do mercado sem gambiarra.
+Se o CRM pronto resolve, assine. Faz sentido criar o seu quando o CRM é o próprio produto, como no Proacta CRM, ou quando o seu processo de vendas não cabe nas ferramentas do mercado sem gambiarra.
 
 ### Os dados e o código ficam no nome da empresa?
 

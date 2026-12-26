@@ -66,7 +66,7 @@ O [Proacta CRM](https://proactacrm.com) é o CRM de vendas que a Nocodeia constr
 - **LinkedIn com freio (um adicional):** a IA escreve o convite de conexão, mas ele só sai com a sua aprovação e com limite diário.
 - **CRM completo:** funil em colunas, vários funis, tarefas, painéis e permissões por papel (administrador, vendedor e SDR).
 
-O teste dura 14 dias e não pede cartão. Construir o Proacta ensinou uma lição que vale para qualquer ferramenta: a IA sugere, a pessoa aprova. É o mesmo princípio que defendemos ao falar de [quanta autonomia dar a um agente de IA](/blog/governanca-de-agentes-de-ia/).
+O teste dura 14 dias e não pede cartão. Construir o Proacta CRM ensinou uma lição que vale para qualquer ferramenta: a IA sugere, a pessoa aprova. É o mesmo princípio que defendemos ao falar de [quanta autonomia dar a um agente de IA](/blog/governanca-de-agentes-de-ia/).
 
 ## Como prospectar empresas seguindo a LGPD?
 
@@ -80,7 +80,7 @@ Isso pede transparência e direito de oposição. A [LGPD](https://www.planalto.
 4. **Ofereça um canal fácil** para a pessoa se opor, se descadastrar e pedir a exclusão dos dados, como pede o checklist do guia da ANPD. O direito de oposição está no art. 18, § 2º.
 5. **Mantenha uma lista de bloqueio** para quem pediu para sair nunca mais receber contato.
 
-Cuidado com o MEI: o nome da empresa costuma levar o nome do dono, então esse dado é pessoal. No Proacta, a parte que cabe à ferramenta já vem pronta: base legal declarada, direito de oposição (inclusive de sócios), lista de bloqueio, exclusão, política de privacidade, termos e contrato de tratamento de dados publicados.
+Cuidado com o MEI: o nome da empresa costuma levar o nome do dono, então esse dado é pessoal. No Proacta CRM, a parte que cabe à ferramenta já vem pronta: base legal declarada, direito de oposição (inclusive de sócios), lista de bloqueio, exclusão, política de privacidade, termos e contrato de tratamento de dados publicados.
 
 ## Quando vale um agente de prospecção sob medida?
 
@@ -116,4 +116,4 @@ A base aberta do CNPJ é gratuita, mas exige trabalho técnico para usar. O Proa
 
 ## Por onde começar?
 
-Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Se quiser montar a prospecção junto com a gente, ou avaliar se o seu processo pede um agente sob medida, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho, o preço e o prazo fechados.
+Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Se quiser montar a prospecção junto com a gente, ou avaliar se o seu processo pede um agente sob medida, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho definido e com preço e prazo fechados.
