@@ -15,6 +15,7 @@
   },
   "en": {
     "slug": "okr-platform",
+    "cliente": "Multinational technology consultancy",
     "title": "OKR Platform Case Study: from Spreadsheets to Clear Goals",
     "description": "How a multinational consultancy replaced an OKR spreadsheet rebuilt every month with a platform for monthly check-ins, goal sign-off and role dashboards.",
     "destaque": {
@@ -24,11 +25,12 @@
   },
   "es": {
     "slug": "plataforma-okr",
-    "title": "Caso Plataforma de OKR: de la planilla a metas claras",
-    "description": "Cómo una consultora multinacional cambió la planilla de OKR rehecha cada mes por una plataforma con check-in mensual, aceptación de metas y panel por rol.",
+    "cliente": "Consultora multinacional de tecnología",
+    "title": "Caso Plataforma de OKR: de la hoja de cálculo a metas claras",
+    "description": "Cómo una consultora multinacional cambió la hoja de cálculo de OKR rehecha cada mes por una plataforma con check-in mensual, aceptación de metas y panel.",
     "destaque": {
       "numero": "Cero",
-      "texto": "planillas rehechas cada mes"
+      "texto": "hojas de cálculo rehechas cada mes"
     }
   }
 }

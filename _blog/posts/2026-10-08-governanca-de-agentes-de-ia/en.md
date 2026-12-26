@@ -1,6 +1,6 @@
 # AI Agent Governance: Why One Rule for Every Agent Fails
 
-AI agent governance is the set of rules that defines what each agent can see, suggest or do on its own, who approves its actions and how everything gets logged. Gartner recommends proportional governance: classify agents by autonomy level and apply to each level its matching controls, instead of a single rule.
+AI agent governance is the set of rules that defines what each agent can see, suggest or do on its own, who approves its actions and how everything gets logged. Gartner recommends proportional governance: classify agents by autonomy level and apply the matching controls to each level, instead of a single rule.
 
 If you lead a department at a large company, you probably already have AI agents running: one that summarizes contracts, another that suggests replies to customers, maybe one that already sends emails. An AI agent is an assistant that, besides answering, carries out tasks. The question that lands on your desk is always the same: how much control does each one need?
 
@@ -74,13 +74,13 @@ We build [custom internal systems and agents](/en/#servicos), written in code, w
 5. **Role-based access.**
 6. **LGPD considered from the design stage.**
 
-The path starts with a [free 45-minute consultation](/en/#como-funciona), moves to a scope with a fixed price and timeline, and gets to the internal system in 1 to 3 months.
+The path starts with a [free 45-minute assessment](/en/#como-funciona), moves to a scope with a fixed price and timeline, and gets to the internal system in 1 to 3 months.
 
-We've built Proacta CRM, a sales CRM (customer management system) with a LinkedIn prospecting agent, and a goal management (OKR) platform for corporate structures. See the [projects we've delivered](/en/#casos). The founder has more than 25 years in tech, at companies like IBM, Xerox, DHL and Bosch, and you talk directly with him from start to finish.
+We've built Proacta CRM, a sales CRM (customer relationship management system) with a LinkedIn prospecting agent, and a goal management (OKR) platform for corporate structures. See the [projects we've delivered](/en/#casos). The founder has more than 25 years in tech, at companies like IBM, Xerox, DHL and Bosch, and you talk directly with him from start to finish.
 
 ## When should you not give an AI agent full autonomy?
 
-In our assessment, don't give full autonomy when the action can't be undone, when it involves money, personal data or customer communication without review, when there's no record of what the agent did or when nobody in the department owns it. In those cases, start at a lower level and move the agent up as it builds a track record of getting things right. That progression is our position; the Gartner press release does not cover moving agents up a level.
+In our view, don't give full autonomy when the action can't be undone, when it involves money, personal data or customer communication without review, when there's no record of what the agent did or when nobody in the department owns it. In those cases, start at a lower level and move the agent up as it builds a track record of getting things right. That progression is our position; the Gartner press release does not cover moving agents up a level.
 
 ## FAQ
 
@@ -102,4 +102,4 @@ It means having a human who reviews or approves the agent's action before it hap
 
 ## Does your company already have AI agents without clear rules?
 
-In the free 45-minute consultation, we look at the agents your department uses or is planning, help you classify each one and show you how to build with controls from the start. You walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).
+In the free 45-minute assessment, we look at the agents your department uses or is planning, help you classify each one and show you how to build with controls from the start. You walk away with a fixed price and timeline. [Book your free assessment](/en/#vaga).

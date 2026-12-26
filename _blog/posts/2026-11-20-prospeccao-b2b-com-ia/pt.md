@@ -80,7 +80,7 @@ Isso pede transparência e direito de oposição. A [LGPD](https://www.planalto.
 4. **Ofereça um canal fácil** para a pessoa se opor, se descadastrar e pedir a exclusão dos dados, como pede o checklist do guia da ANPD. O direito de oposição está no art. 18, § 2º.
 5. **Mantenha uma lista de bloqueio** para quem pediu para sair nunca mais receber contato.
 
-Cuidado com o MEI: o nome da empresa costuma levar o nome do dono, então esse dado é pessoal. No Proacta CRM, a parte que cabe à ferramenta já vem pronta: base legal declarada, direito de oposição (inclusive de sócios), lista de bloqueio, exclusão, política de privacidade, termos e contrato de tratamento de dados publicados.
+E o MEI? É empresa: o CNPJ, a razão social e o endereço da base aberta são dados públicos da empresa, mesmo quando ela leva o nome do dono. No Proacta CRM, a parte que cabe à ferramenta já vem pronta: base legal declarada, direito de oposição (inclusive de sócios), lista de bloqueio, exclusão, política de privacidade, termos e contrato de tratamento de dados publicados.
 
 ## Quando vale um agente de prospecção sob medida?
 
@@ -104,7 +104,7 @@ Sim, a base da Receita Federal é gratuita e aberta. O trabalho está em baixar,
 
 ### A LGPD vale para dados de CNPJ?
 
-A LGPD protege dados de pessoas, não de empresas (art. 5º, I). Razão social e CNPJ ficam fora; nome de sócio, e-mail e telefone de uma pessoa ficam dentro. No MEI, o nome da empresa costuma ser o do dono, então trate como dado pessoal.
+A LGPD protege dados de pessoas, não de empresas (art. 5º, I). Razão social e CNPJ ficam fora; nome de sócio, e-mail e telefone de uma pessoa ficam dentro. O MEI é empresa: os dados do CNPJ dele são públicos e entram como dados de empresa, mesmo quando a razão social leva o nome do dono.
 
 ### Quantas empresas ativas existem no Brasil?
 

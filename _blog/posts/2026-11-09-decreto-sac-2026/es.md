@@ -2,7 +2,7 @@
 
 El decreto del SAC de Brasil 2026 (Decreto n.º 13.135, de Serviço de Atendimento ao Consumidor) permite atender con inteligencia artificial, siempre que el cliente pueda optar por hablar con una persona en tiempo real. Alcanza a proveedores regulados por el Ejecutivo federal y a servicios financieros digitales. En el comercio común, confirma con tu equipo jurídico.
 
-Si tu atención está llena de preguntas repetidas y ya pensaste en poner un agente de IA para responderlas, esta es la buena noticia de la semana: la norma prevé ese camino. Este texto muestra qué dice el [decreto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) (en portugués), a quién alcanza y cómo un [agente de IA a la medida](/es/#servicos) resuelve lo simple y llama a una persona en el momento justo. Las citas del decreto que aparecen abajo son traducción nuestra del texto en portugués.
+Si tu atención está llena de preguntas repetidas y ya pensaste en poner un agente de IA para responderlas, esta es la buena noticia de la semana: la norma prevé ese camino. Este texto muestra qué dice el [decreto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) (en portugués), a quién alcanza y cómo un [agente de IA a medida](/es/#servicos) resuelve lo simple y llama a una persona en el momento justo. Las citas del decreto que aparecen abajo son traducción nuestra del texto en portugués.
 
 ## ¿Qué dice el decreto del SAC de Brasil 2026 sobre atender con inteligencia artificial?
 
@@ -42,11 +42,11 @@ Sobre la fecha: el art. 25 dice que el decreto entra en vigor veinte días despu
 
 ## ¿Cómo es un agente de IA que atiende bien y deja a una persona a un toque?
 
-Un buen agente resuelve lo simple, avisa cuando no sabe y pasa al cliente a una persona sin hacerlo repetir todo. Son cuatro cuidados que hacen diferencia en el día a día:
+Un buen agente resuelve lo simple, avisa cuando no sabe y pasa al cliente a una persona sin hacerlo repetir todo. Son cuatro detalles que marcan la diferencia en el día a día:
 
-1. **Opción visible de hablar con una persona.** El cliente no tiene que adivinar la palabra mágica. Un botón o una frase clara resuelve.
+1. **Opción visible de hablar con una persona.** El cliente no tiene que adivinar la palabra mágica. Basta con un botón o una frase clara.
 2. **Agente enfocado en lo simple.** Estado del pedido, catálogo, envío, copia de una factura, horario de atención. Son las preguntas que más se repiten.
-3. **Resumen en el traspaso.** Cuando la persona asume, recibe un resumen de la conversación. El cliente no cuenta la historia dos veces.
+3. **Resumen en el traspaso.** Cuando la persona toma la conversación, recibe un resumen de la conversación. El cliente no cuenta la historia dos veces.
 4. **Horario claro.** El agente informa cuándo hay una persona disponible y qué pasa fuera de ese horario.
 
 Agente de IA, aquí, es un asistente que ejecuta tareas además de responder mensajes. Consulta el catálogo, confirma el envío y registra el pedido. Cuando la conversación se sale del guion, llama al equipo.
@@ -55,7 +55,7 @@ Para entender los caminos y los costos de este tipo de agente, mira la guía de 
 
 ## ¿Cómo hace Nocodeia el traspaso a una persona en Amora?
 
-En Amora, el agente responde y una persona asume cuando hace falta. Amora es el agente de atención de Amore Totale, una tienda en línea, y es un caso de Nocodeia. Atiende en el sitio las 24 horas y en Instagram y Facebook, en una central de conversaciones (Chatwoot), y consulta catálogo, envío y blog para responder bien.
+En Amora, el agente responde y una persona toma la conversación cuando hace falta. Amora es la agente de atención de Amore Totale, una tienda en línea, y es un caso de Nocodeia. Atiende en el sitio las 24 horas y en Instagram y Facebook, en una central de conversaciones (Chatwoot), y consulta catálogo, envío y blog para responder bien.
 
 Cuando la conversación necesita a una persona, el equipo recibe una alerta en Telegram con un resumen de la conversación. Es el traspaso a una persona: el agente resuelve lo que puede y pasa el resto, ya con contexto.
 

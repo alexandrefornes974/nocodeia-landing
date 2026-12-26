@@ -38,7 +38,7 @@ OpenAI no divulgó un precio propio para ChatGPT Work en las fuentes que pudimos
 - **El uso se mide, como en Codex.** Según TNW, cada tarea no cuenta como una pregunta común de chat: las tareas más complejas gastan más de la cuota incluida en el plan.
 - **Hay tope de gasto.** Los administradores de los planes Enterprise y Edu (este, para instituciones educativas) pueden definir límites de gasto por grupo.
 
-En la práctica, el costo depende de cuántas tareas largas va a ejecutar el equipo, y eso solo aparece en un piloto. Antes de liberarlo para todos, pide a TI una estimación de consumo basada en el uso real de un grupo pequeño. La misma lógica vale para agentes hechos a la medida, como mostramos en el artículo sobre [cuánto cuesta un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/).
+En la práctica, el costo depende de cuántas tareas largas va a ejecutar el equipo, y eso solo aparece en un piloto. Antes de liberarlo para todos, pide a TI una estimación de consumo basada en el uso real de un grupo pequeño. La misma lógica vale para agentes hechos a medida, como mostramos en el artículo sobre [cuánto cuesta un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/).
 
 ## ¿Qué controles configurar antes de liberar un agente para toda la empresa?
 
@@ -93,4 +93,4 @@ Empieza por un mapa de las tareas repetitivas y de las horas que consumen. Haz u
 
 ## ¿Por dónde empezar en tu área?
 
-Antes de pedir licencias para todos, descubre qué tareas de tu área valen un piloto. Mira [cómo funciona el diagnóstico de 45 minutos](/es/#como-funciona) y [agenda tu diagnóstico gratis](/es/#vaga): sales con precio y plazo cerrados para la Radiografía de automatización.
+Antes de pedir licencias para todos, descubre qué tareas de tu área merecen un piloto. Mira [cómo funciona el diagnóstico de 45 minutos](/es/#como-funciona) y [agenda tu diagnóstico gratis](/es/#vaga): sales con precio y plazo cerrados para la Radiografía de automatización.

@@ -90,7 +90,7 @@ export const SOLUCOES = {
       ['Process automation', '/en/#automation'], ['Custom systems', '/en/#systems-and-products'], ['Results dashboard (BI)', '/en/#bi']]],
   ],
   es: [
-    ['Ser encontrado', 'SEO, anuncios, sitio, blog, posts y videos', [
+    ['Que te encuentren', 'SEO, anuncios, sitio, blog, posts y videos', [
       ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Google Ads y Meta Ads', '/es/#anuncios'], ['Creación de sitios web', '/es/#sitio-web'],
       ['Blog con IA', '/es/#blog'], ['Carruseles con IA', '/es/#carrossel'], ['Videos y clones con IA', '/es/#video']]],
     ['Vender y atender', 'Agente de IA, CRM, prospección y agenda', [

@@ -181,7 +181,7 @@ function paginaPost(p, l) {
 <h1>${esc(v.title)}</h1>
 <p class="resumo">${esc(v.description)}</p>
 <div class="meta"><span>${L.por} Alexandre</span><span aria-hidden="true">·</span><time datetime="${m.date}">${dataLonga(m.date, l)}</time>${atualizado ? `<span aria-hidden="true">·</span><span>${L.atualizado} <time datetime="${m.updated}">${dataLonga(m.updated, l)}</time></span>` : ''}<span aria-hidden="true">·</span><span>${minutos} ${L.leitura}</span></div>
-${m.image ? `<figure class="capa"><img src="${imagem}" alt="${esc(v.image_alt || '')}" width="1200" height="630" fetchpriority="high">${m.image_credit ? `<figcaption>${esc(m.image_credit)}</figcaption>` : ''}</figure>` : ''}
+${m.image ? `<figure class="capa"><img src="${imagem}" alt="${esc(v.image_alt || '')}" width="1200" height="630" fetchpriority="high">${m.image_credit ? `<figcaption>${esc(l === 'en' ? m.image_credit.replace('Foto:', 'Photo:') : m.image_credit)}</figcaption>` : ''}</figure>` : ''}
 <div class="conteudo">
 ${html}
 </div>
