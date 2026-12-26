@@ -208,7 +208,7 @@ for (const l of LS) {
 {
   const url = '/sobre/', l = 'pt';
   const titulo = 'Alexandre Fornes, fundador da Nocodeia | Sobre';
-  const descricao = 'Alexandre Fornes fundou a Nocodeia, empresa de IA de Campinas (SP). Tem mais de 25 anos em tecnologia, com passagens por IBM, Xerox, DHL e Bosch.';
+  const descricao = 'Fundador da Nocodeia. Foi de estagiário a gerente para a América Latina na IBM e Head de Vendas da Rocket.Chat. Mestrado nos EUA e 25+ anos em tecnologia.';
   const msg = 'Olá! Vim pela página Sobre e quero agendar o diagnóstico grátis.';
   const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
@@ -216,7 +216,7 @@ for (const l of LS) {
     { '@type': 'Person', '@id': `${BASE_URL}/#fundador`, name: 'Alexandre Fornes', url: `${BASE_URL}${url}`, jobTitle: 'Fundador da Nocodeia', description: descricao,
       worksFor: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` },
       alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Hult International Business School' }, { '@type': 'CollegeOrUniversity', name: 'Fundação Getulio Vargas (FGV)' }],
-      knowsAbout: ['Inteligência artificial para empresas', 'SEO', 'GEO (Generative Engine Optimization)', 'CRM', 'Automação de processos', 'Business Analytics'], knowsLanguage: ['pt-BR', 'en', 'es'] },
+      knowsAbout: ['Inteligência artificial para empresas', 'SEO', 'GEO (Generative Engine Optimization)', 'CRM', 'Automação de processos', 'Business Analytics', 'Estruturação da área comercial'], knowsLanguage: ['pt-BR', 'en', 'es'] },
     breadcrumb(l, 'Sobre', url),
   ] };
   gravar('sobre/index.html', pagina({
