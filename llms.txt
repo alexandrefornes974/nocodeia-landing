@@ -15,7 +15,7 @@ Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e 
 - **[CRM para pequenas e médias empresas](https://nocodeiaww.com/#crm)**: Proacta CRM para quem vende a empresas; para quem vende ao consumidor, um CRM adequado a esse tipo de venda.
 - **[Prospecção B2B com o Proacta CRM](https://nocodeiaww.com/#clientes-novos)**: indica empresas parecidas com os clientes atuais em uma base com mais de 28 milhões de empresas.
 - **[Automação de agenda e lembretes](https://nocodeiaww.com/#agenda)**: o cliente confirma ou remarca na conversa.
-- **[Automação de processos e integração de sistemas](https://nocodeiaww.com/#automacao)**: pedido, cobrança, aviso e relatório sem copiar e colar.
+- **[Automação de processos e integração de sistemas](https://nocodeiaww.com/automacao-de-processos/)**: pedido, cobrança, aviso e relatório sem copiar e colar.
 - **[Sistema sob medida](https://nocodeiaww.com/sistema-sob-medida/)**: sistema interno, portal do cliente ou produto próprio, no lugar da planilha.
 - **[Business Intelligence (BI) e data lake](https://nocodeiaww.com/#bi)**: dados do site, do Google, dos anúncios, do atendimento e das vendas em um só lugar.
 - **[Blog automatizado para SEO](https://nocodeiaww.com/#blog)**, **[carrossel automatizado](https://nocodeiaww.com/#carrossel)** e **[vídeos e clones com IA](https://nocodeiaww.com/#video)**: a IA prepara e o cliente aprova antes de publicar.

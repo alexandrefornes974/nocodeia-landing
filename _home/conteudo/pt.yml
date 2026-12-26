@@ -76,6 +76,7 @@ servicos:
     - id: automacao
       nome: Automação
       titulo: Processos que rodam sozinhos, sem planilha e sem retrabalho
+      pagina: /automacao-de-processos/
       entregas:
         - Integra CRM, e-mail, planilhas, ERP e os sistemas que você já usa.
         - Relatórios e alertas automáticos no seu e-mail ou WhatsApp.
