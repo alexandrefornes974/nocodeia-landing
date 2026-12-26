@@ -16,7 +16,7 @@ There are three places, and each one takes a different kind of work:
 | Search results | A website with pages that answer what people are looking for | You don't pay Google; the cost is building and maintaining the website |
 | Ads, labeled "Sponsored" | A Google Ads campaign | You pay, usually per click |
 
-The first two can't be bought. About the map, Google states that ["there's no way to request or pay for a better local ranking"](https://support.google.com/business/answer/7091?hl=en). The same goes for search results: Google says it [doesn't accept payment to rank a site higher](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=en). Ads appear in a separate space and don't improve your website's position.
+The first two can't be bought. On local results, Google states that ["there's no way to request or pay for a better local ranking"](https://support.google.com/business/answer/7091?hl=en). The same goes for search results: Google says it [doesn't accept payment to rank a site higher](https://developers.google.com/search/docs/fundamentals/how-search-works?hl=en). Ads appear in a separate space and don't improve your website's position.
 
 ## How do I get my business on Google, step by step?
 
@@ -34,11 +34,11 @@ If you only have one hour this week, do steps 1 to 3.
 
 ## Why does one business show up before another on the map?
 
-According to Google, three factors matter most: relevance, distance and popularity.
+According to Google, three factors matter most: relevance, distance and prominence.
 
 - **Relevance:** how well your profile matches the search. A well-chosen category and a complete list of services help.
 - **Distance:** how close you are to the person searching. You can't control this one.
-- **Popularity:** how well known your business is. Reviews and replies count here.
+- **Prominence:** how well known your business is. Reviews and replies count here.
 
 That's why your neighbor may see your business first, while someone across town doesn't. Both results are correct.
 
@@ -59,7 +59,7 @@ For a quick test of your website, type `site:` and your address in the search bo
 
 It depends on the place. For Business Profiles, Google warns that a new or recently verified profile [can take up to 30 days](https://support.google.com/business/answer/2911778?hl=en) to show up consistently in search results. For websites, the SEO starter guide says some changes take effect in hours and others take months, and it suggests waiting a few weeks before judging the results.
 
-Be wary of anyone who promises first place. The same guide says there's no secret that automatically puts a website at the top.
+Be wary of anyone who promises the top spot. The same guide says there's no secret that automatically puts a website at the top.
 
 ## How does data intelligence help your business show up more?
 
@@ -67,12 +67,12 @@ It shows you what to do first. The seven steps apply to any business, but the pr
 
 | Data | Examples | What it answers |
 |---|---|---|
-| Inside: your website and profile | Pages visited, searches that brought people in, calls, messages | What already works and where people give up |
-| Outside: the market | What people search for, where competitors appear, who AI tools cite | Where there's demand and you're not there yet |
+| Your own: website and profile | Pages visited, searches that brought people in, calls, messages | What already works and where people give up |
+| The market | What people search for, where competitors appear, who AI tools cite | Where there's demand and you're not there yet |
 
 On its own, each side tells only half the story. So we bring everything together in a data lake, a single repository where data is stored with its history. BI, short for business intelligence, runs on top of it: it cross-checks the information and shows what could bring in more leads.
 
-A made-up example: an appliance repair shop wants to rebuild its whole website. The inside data shows that the fridge page gets many visits, but almost no one gets in touch. The outside data shows strong demand for washing machine repair, and the business doesn't show up at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
+A made-up example: an appliance repair shop wants to rebuild its whole website. The shop's own data shows that the fridge page gets many visits, but almost no one gets in touch. Market data shows strong demand for washing machine repair, and the business doesn't show up at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
 
 At Nocodeia, the work follows a cycle: the assessment shows where the business stands, BI analyzes thousands of data points every night and points to the priority, and the client follows the results on their own dashboard. Those results go back into BI and guide the next decision.
 
