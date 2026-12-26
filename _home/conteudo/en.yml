@@ -4,18 +4,18 @@
 
 meta:
   titulo: Websites, AI agents, automation and custom software for small and mid-sized businesses | Nocodeia
-  descricao: Nocodeia builds websites, AI agents, automation and custom software for small and mid-sized businesses, live in a few weeks. Free 45-minute diagnosis.
+  descricao: Nocodeia builds websites, AI agents, automation and custom software for small and mid-sized businesses, live in a few weeks. Free 45-minute assessment.
 
 menu:
-  o_que_fazemos: What we do
-  agencia: Google + AI
+  o_que_fazemos: Solutions
+  agencia: Agency
   agencia_nome: SEO and GEO agency
   casos: Cases
   para_quem: Who it's for
   como_funciona: How it works
   duvidas: FAQ
   blog: Blog
-  botao: Book a diagnosis
+  botao: Book an assessment
   abrir_menu: Menu
   idioma: Language
   navegacao: Main
@@ -23,7 +23,7 @@ menu:
 hero:
   titulo: Websites, AI agents, automation and custom software for small and mid-sized businesses, live in a few weeks.
   subtitulo: Start with what your business needs today, like a website that shows up on Google and ChatGPT, and grow with the same team into AI customer service, automated processes and your own software.
-  botao_principal: Book a free 45-min diagnosis
+  botao_principal: Book a free 45-min assessment
   botao_whatsapp: Chat on WhatsApp
   mensagem_whatsapp: Hi, I found Nocodeia through the website.
   rotulo_provas: Real results
@@ -43,7 +43,7 @@ servicos:
     # o "id" é o endereço da aba: nocodeiaww.com/en/#automation abre a aba Automation. Não mude depois de publicar.
     - id: website
       nome: Website
-      titulo: A website that Google and ChatGPT recommend
+      titulo: A website made for your business, ready for Google and AI
       entregas:
         - New or redesigned website, fast on mobile, with your WhatsApp one tap away.
         - SEO for Google and GEO to be cited by ChatGPT, Gemini and Perplexity.
@@ -82,7 +82,7 @@ servicos:
         link_texto: See the blog
     - id: systems-and-products
       nome: Software and products
-      titulo: "Custom software and products: CRM, ERP, portals and apps"
+      titulo: A custom system instead of the spreadsheet
       entregas:
         - Internal system that replaces spreadsheets, with role-based access.
         - Your own product to sell, with login and payments.
@@ -160,15 +160,15 @@ para_quem:
     - nome: Agencies and consultancies
       problema: Client reports put together by hand every month and proposals that take too long.
       solucao: Automatic reports and a CRM with standardized proposals.
-  nota: Don't see your industry? The diagnosis works for any business.
-  nota_link: Book a free diagnosis
+  nota: Don't see your industry? The assessment works for any business.
+  nota_link: Book a free assessment
   ver_mais: Show {n} more industries
   ver_menos: Show fewer industries
 
 como_funciona:
   titulo: How it works
   passos:
-    - titulo: Free diagnosis
+    - titulo: Free assessment
       texto: In 45 minutes, we map the bottleneck and the first step with a return.
     - titulo: Prototype in 48 hours
       texto: You click through the flow before signing any contract.
@@ -192,7 +192,7 @@ duvidas:
   titulo: Frequently asked questions
   itens:
     - pergunta: Do I need to start with a website?
-      resposta: No. You start with whatever is holding your business back the most today. The 45-minute diagnosis points to the first step.
+      resposta: No. You start with whatever is holding your business back the most today. The 45-minute assessment points to the first step.
     - pergunta: How long does it take?
       resposta: 1 to 6 weeks for websites, AI agents, automation and MVPs. Larger internal systems take 1 to 3 months.
     - pergunta: Does the AI work on WhatsApp?
@@ -203,7 +203,7 @@ duvidas:
       resposta: Yes. We use mature platforms and industry-standard APIs. If the product needs custom code, that path is designed from the start.
 
 diagnostico:
-  titulo: Book your free diagnosis
+  titulo: Book your free assessment
   subtitulo: Select what you need and send it on WhatsApp. We reply the same business day.
   pergunta: What does your business need?
   opcoes:
@@ -220,7 +220,7 @@ diagnostico:
   botao: Send on WhatsApp
   mensagem_inicio: Hi! I found Nocodeia through the website
   mensagem_precisa: and I need
-  mensagem_fim: I'd like to book the free diagnosis.
+  mensagem_fim: I'd like to book the free assessment.
   sem_itens: "Nothing selected: you can also just say hello."
   previa: "Message:"
   email:
@@ -239,8 +239,8 @@ diagnostico:
 # Bloco no fim de cada post e case do blog (o nome e o prazo do serviço vêm da aba correspondente acima)
 chamada:
   titulo: Want this in your business?
-  nota: Free 45-minute diagnosis. We reply the same business day.
-  botao: Book a free diagnosis
+  nota: The assessment is free and takes 45 minutes. You leave with a fixed price and timeline.
+  botao: Book a free assessment
   ver_servico: See the service
 
 rodape:

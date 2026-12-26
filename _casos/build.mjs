@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { pagina, servico, chamada, esc, BASE_URL as BASE, IDIOMAS as CASCA } from '../_home/casca.mjs';
+import { comMarca, pagina, servico, chamada, esc, BASE_URL as BASE, IDIOMAS as CASCA } from '../_home/casca.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const SITE = join(AQUI, '..');
@@ -18,9 +18,9 @@ const { marked } = require('marked');
 const CHECK = process.argv.includes('--check');
 
 const IDIOMAS = {
-  pt: { lang: 'pt-BR', pasta: 'casos', inicio: '/', volta: '← Todos os casos', titulo: 'Projetos entregues', subtitulo: 'Projetos da Nocodeia funcionando em empresas de verdade: o problema, o que foi feito e os números.', descricao: 'Projetos entregues pela Nocodeia: agentes de IA, automação e sites no ar em empresas de verdade, com o problema, a solução e os resultados medidos.', ver: 'Ver case', casos: 'Casos', home: 'Início', meta: 'Projeto', atualizado: 'Atualizado em', faq: 'Perguntas frequentes', autor: 'Alexandre, fundador da Nocodeia', autorBio: 'Mais de 25 anos em tecnologia, em empresas como IBM, Xerox, DHL e Bosch. Hoje coloca produtos no ar com no-code e IA em semanas.', mes: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
-  en: { lang: 'en', pasta: 'en/cases', inicio: '/en/', volta: '← All cases', titulo: 'Delivered projects', subtitulo: 'Nocodeia projects running in real businesses: the problem, what we built and the numbers.', descricao: 'Projects delivered by Nocodeia: AI agents, automation and websites live in real businesses, with the problem, the solution and the measured results.', ver: 'Read case', casos: 'Cases', home: 'Home', meta: 'Project', atualizado: 'Updated', faq: 'FAQ', autor: 'Alexandre, founder of Nocodeia', autorBio: '25+ years in tech at companies like IBM, Xerox, DHL and Bosch. Today he ships products with no-code and AI in weeks.', mes: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], data: (d, m, a, M) => `${M[m]} ${d}, ${a}` },
-  es: { lang: 'es', pasta: 'es/casos', inicio: '/es/', volta: '← Todos los casos', titulo: 'Proyectos entregados', subtitulo: 'Proyectos de Nocodeia funcionando en empresas reales: el problema, lo que se hizo y los números.', descricao: 'Proyectos entregados por Nocodeia: agentes de IA, automatización y sitios funcionando en empresas reales, con el problema, la solución y los resultados.', ver: 'Ver caso', casos: 'Casos', home: 'Inicio', meta: 'Proyecto', atualizado: 'Actualizado el', faq: 'Preguntas frecuentes', autor: 'Alexandre, fundador de Nocodeia', autorBio: 'Más de 25 años en tecnología, en empresas como IBM, Xerox, DHL y Bosch. Hoy lanza productos con no-code e IA en semanas.', mes: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
+  pt: { lang: 'pt-BR', pasta: 'casos', inicio: '/', volta: '← Todos os casos', titulo: 'Projetos entregues', aba: 'Projetos entregues: IA, CRM e sistemas | Nocodeia', subtitulo: 'Projetos da Nocodeia funcionando em empresas de verdade: o problema, o que foi feito e os números.', descricao: 'Projetos entregues pela Nocodeia: agentes de IA, automação e sites no ar em empresas de verdade, com o problema, a solução e os resultados medidos.', ver: 'Ver case', casos: 'Casos', home: 'Início', meta: 'Projeto', atualizado: 'Atualizado em', faq: 'Perguntas frequentes', autor: 'Alexandre, fundador da Nocodeia', autorBio: 'Mais de 25 anos em tecnologia, em empresas como IBM, Xerox, DHL e Bosch. Hoje coloca produtos no ar com no-code e IA em semanas.', mes: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
+  en: { lang: 'en', pasta: 'en/cases', inicio: '/en/', volta: '← All cases', titulo: 'Delivered projects', aba: 'Delivered projects: AI, CRM and software | Nocodeia', subtitulo: 'Nocodeia projects running in real businesses: the problem, what we built and the numbers.', descricao: 'Projects delivered by Nocodeia: AI agents, automation and websites live in real businesses, with the problem, the solution and the measured results.', ver: 'Read case', casos: 'Cases', home: 'Home', meta: 'Project', atualizado: 'Updated', faq: 'FAQ', autor: 'Alexandre, founder of Nocodeia', autorBio: '25+ years in tech at companies like IBM, Xerox, DHL and Bosch. Today he ships products with no-code and AI in weeks.', mes: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], data: (d, m, a, M) => `${M[m]} ${d}, ${a}` },
+  es: { lang: 'es', pasta: 'es/casos', inicio: '/es/', volta: '← Todos los casos', titulo: 'Proyectos entregados', aba: 'Proyectos entregados: IA, CRM y sistemas | Nocodeia', subtitulo: 'Proyectos de Nocodeia funcionando en empresas reales: el problema, lo que se hizo y los números.', descricao: 'Proyectos entregados por Nocodeia: agentes de IA, automatización y sitios funcionando en empresas reales, con el problema, la solución y los resultados.', ver: 'Ver caso', casos: 'Casos', home: 'Inicio', meta: 'Proyecto', atualizado: 'Actualizado el', faq: 'Preguntas frecuentes', autor: 'Alexandre, fundador de Nocodeia', autorBio: 'Más de 25 años en tecnología, en empresas como IBM, Xerox, DHL y Bosch. Hoy lanza productos con no-code e IA en semanas.', mes: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
 };
 
 const semTags = s => s.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'").trim();
@@ -67,7 +67,7 @@ for (const nomeCaso of readdirSync(AQUI, { withFileTypes: true }).filter(d => d.
           datePublished: meta.date, dateModified: meta.updated, url: url(l), mainEntityOfPage: url(l), image: `${BASE}/assets/og-image.png`,
           articleSection: s.nome,
           author: { '@type': 'Person', '@id': `${BASE}/#fundador`, name: 'Alexandre Fornes', url: `${BASE}/#sobre` },
-          publisher: { '@id': `${BASE}/#empresa` },
+          publisher: { '@type': 'Organization', '@id': `${BASE}/#empresa`, name: 'Nocodeia', url: `${BASE}/` },
           about: { '@type': 'Organization', name: meta.cliente, ...(meta.cliente_url ? { url: meta.cliente_url } : {}) },
         },
         {
@@ -85,7 +85,7 @@ for (const nomeCaso of readdirSync(AQUI, { withFileTypes: true }).filter(d => d.
     const idiomas = Object.fromEntries(Object.keys(IDIOMAS).map(x => [x, alternativos[x] || urlIndice(x)]));
 
     const html = pagina({
-      l, titulo: `${m.title} | Nocodeia`, descricao: m.description, canonico: rel(l), alternativos, idiomas,
+      l, titulo: comMarca(m.title), descricao: m.description, canonico: rel(l), alternativos, idiomas,
       imagem: '/assets/og-image.png', tipoOg: 'article', ld, atual: 'casos',
       corpo: `<div class="wrap"><article>
 <div class="trilha"><a class="volta" href="${urlIndice(l)}">${cfg.volta}</a><a class="tag" href="${CASCA[l].base}/#${s.id}">${esc(s.nome)}</a></div>
@@ -123,12 +123,12 @@ for (const l of idiomasComCaso) {
   }).join('\n');
   const ld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${BASE}${urlIndice(l)}#casos`, name: cfg.titulo, description: cfg.descricao,
-    inLanguage: cfg.lang, url: `${BASE}${urlIndice(l)}`, publisher: { '@id': `${BASE}/#empresa` },
+    inLanguage: cfg.lang, url: `${BASE}${urlIndice(l)}`, publisher: { '@type': 'Organization', '@id': `${BASE}/#empresa`, name: 'Nocodeia', url: `${BASE}/` },
     hasPart: itens.map(({ m, url }) => ({ '@type': 'Article', headline: m.title, url: `${BASE}${url}` })),
   };
   const alternativos = Object.fromEntries(idiomasComCaso.map(x => [x, urlIndice(x)]));
   const html = pagina({
-    l, titulo: `${cfg.titulo} | Nocodeia`, descricao: cfg.descricao, canonico: urlIndice(l), alternativos,
+    l, titulo: cfg.aba, descricao: cfg.descricao, canonico: urlIndice(l), alternativos,
     idiomas: Object.fromEntries(Object.keys(IDIOMAS).map(x => [x, urlIndice(x)])),
     imagem: '/assets/og-image.png', tipoOg: 'website', ld, atual: 'casos',
     corpo: `<div class="wrap">
