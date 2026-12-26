@@ -23,7 +23,7 @@ O CRM também mostra se o marketing deu resultado. O site e os anúncios mostram
 
 Na nossa avaliação, porque ele nasce vazio e pede que o vendedor preencha tudo. Razão social, endereço, setor, telefone, próximo passo. Quem vende quer vender, não digitar. Em poucas semanas, muitos campos ficam em branco, o relatório sai errado e a equipe volta para a planilha.
 
-Há um segundo motivo: muitos CRMs organizam os clientes que você já tem, mas não ajudam a achar o próximo. Quando os clientes atuais param de comprar, não há com quem falar.
+Há um segundo motivo: muitos CRMs organizam os clientes que você já tem, mas não ajudam a achar o próximo. Quando os clientes atuais compram menos, falta com quem falar.
 
 ## Quais são os tipos de sistema CRM?
 
@@ -42,27 +42,52 @@ Teste com casos reais, não só com a demonstração de quem vende o sistema. Le
 2. **Ele diz o que fazer hoje?** Abra a primeira tela. Se ela só mostra gráfico, falta o principal.
 3. **A equipe usa no celular?** Peça para o vendedor registrar uma visita na rua.
 4. **Dá para sair com os dados?** Pergunte como exportar tudo antes de assinar.
-5. **Ele ajuda a achar cliente novo?** Ou só guarda os que você já tem?
+5. **Ele ajuda a achar cliente novo e a pessoa que decide?** Ou só guarda os contatos que você já tem?
 6. **Quem ajuda a começar?** Importar a planilha e ensinar a equipe decide se o CRM pega.
 
 Se a equipe não usar durante o teste, descubra o motivo antes de assinar.
 
+## Quantos clientes preciso prospectar para bater a meta?
+
+Faça a conta de trás para frente, da meta até o número de empresas a procurar. Veja um exemplo com números inventados: meta de R$ 60 mil por mês em vendas novas e venda média de R$ 6 mil.
+
+| Etapa | Conta | Resultado |
+|---|---|---|
+| Vendas no mês | R$ 60 mil ÷ R$ 6 mil | 10 |
+| Propostas | 3 para cada venda | 30 |
+| Reuniões | 2 para cada proposta | 60 |
+| Conversas com quem decide | 3 para cada reunião | 180 |
+| Empresas a procurar | 3 para cada conversa | 540 |
+
+Com três vendedores e 22 dias úteis no mês, são de 8 a 9 empresas por dia para cada um. Por isso, um CRM que só guarda contatos não basta para quem precisa crescer: de onde sairão as 540?
+
+As proporções da tabela são um exemplo e mudam de empresa para empresa. Para refazer a conta com a sua meta, a sua venda média e o seu número de vendedores, faça o [diagnóstico comercial do Proacta CRM](https://proactacrm.com/diagnostico). É grátis, leva cerca de 3 minutos e não pede cadastro: você responde a 10 perguntas, e o resultado aparece na tela.
+
 ## O que o Proacta CRM faz de diferente?
 
-Ele preenche os dados da empresa a partir do CNPJ e indica empresas parecidas com as que você já atende. O [Proacta CRM](https://proactacrm.com) é o CRM que a Nocodeia construiu para quem vende a empresas. Como o produto é nosso, confira cada linha no teste:
+Ele já vem com as empresas dentro e ajuda a escolher com quem falar. O [Proacta CRM](https://proactacrm.com) é o CRM que a Nocodeia construiu para quem vende a empresas, e quatro pontos o diferenciam de um CRM que só organiza os clientes que você já tem.
 
-| | CRM que só organiza a carteira | Proacta CRM |
-|---|---|---|
-| Cadastro da empresa | Em geral, o vendedor digita | Você informa o CNPJ, e ele traz setor, porte, endereço e sócios |
-| Clientes novos | Em geral, você procura fora e importa | Ele indica empresas parecidas com as que você já atende |
-| Base de empresas | Só os clientes que você cadastra | Mais de 28 milhões de empresas ativas do Brasil |
-| Motivo da indicação | Não indica empresas | Uma nota de 0 a 100, com a explicação |
-| Quando a indicação é ruim | Não indica empresas | Você recusa e diz o motivo, e as próximas listas mudam |
-| Registro do dia | Em geral, o vendedor preenche campos | Você escreve o que aconteceu, e a IA registra e cria a tarefa |
+### 1. Já vem com mais de 28 milhões de empresas
 
-Um exemplo: uma fábrica de embalagens atende bem cinco torrefações de café. Ela informa essas empresas, e o Proacta CRM procura outras parecidas em setor, porte e região. O vendedor recebe a lista com o motivo de cada uma e responde "Quero prospectar" ou "Não serve".
+Muitos sistemas começam vazios. O Proacta CRM já traz uma base com mais de 28 milhões de empresas ativas no Brasil. Você informa o CNPJ, e ele preenche razão social, setor, porte e endereço.
 
-A IA faz o registro, mas pergunta quando tem dúvida e não marca um negócio como ganho ou perdido sem a sua confirmação. Para entender a busca por empresas parecidas, veja [como funciona a prospecção B2B com IA](/blog/prospeccao-b2b-com-ia/).
+### 2. O motor de prospecção escolhe por onde começar
+
+Você mostra quem já é cliente ou indica até cinco empresas que gostaria de atender. O motor procura outras parecidas e dá uma nota de 0 a 100 a cada uma e explica o porquê. A nota considera atividade, setor, porte, região e tempo de empresa.
+
+O vendedor responde "Quero prospectar" ou "Não serve". Quando recusa, diz o motivo, e isso ajuda a ajustar as próximas listas.
+
+### 3. Ajuda a encontrar quem decide
+
+Achar a empresa é metade do caminho; a outra é saber com quem falar. O Proacta CRM busca os sócios, a diretoria e a gerência da empresa, com e-mail, telefone e LinkedIn quando estão disponíveis. Cada busca usa um crédito da cota do seu plano.
+
+### 4. Você conta o que aconteceu, e a IA registra
+
+Em vez de preencher um formulário, você escreve o que aconteceu. A IA registra e cria a próxima tarefa. Ela pergunta quando tem dúvida e não marca um negócio como ganho ou perdido sem a sua confirmação.
+
+Juntando tudo: uma fábrica de embalagens atende bem cinco torrefações de café. Ela informa essas empresas, recebe uma lista de outras parecidas na região, escolhe dez, busca quem decide em cada uma e começa a semana com uma lista de pessoas para procurar.
+
+Como o produto é nosso, confira cada ponto no teste de 14 dias. Para entender a busca por empresas parecidas, veja [como funciona a prospecção B2B com IA](/blog/prospeccao-b2b-com-ia/).
 
 ## Quando o Proacta CRM não é a melhor escolha?
 
@@ -101,4 +126,4 @@ Depende do tamanho da equipe e da base de clientes. Para começar pequeno, cadas
 
 ## Por onde começar?
 
-Liste os orçamentos que você enviou nos últimos 30 dias e marque os que ficaram sem retorno. Esse número mostra se está na hora de ter um CRM. No diagnóstico grátis de 45 minutos, vemos com você qual tipo combina com a sua venda, seja o Proacta CRM ou outro. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+Liste os orçamentos que você enviou nos últimos 30 dias e marque os que ficaram sem retorno. Esse número mostra se está na hora de ter um CRM. Depois, converse com a Nocodeia: em um diagnóstico grátis de 45 minutos, vemos com você qual tipo combina com a sua venda, seja o Proacta CRM ou outro. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
