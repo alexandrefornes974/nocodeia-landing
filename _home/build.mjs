@@ -328,6 +328,44 @@ else{ret.dataset.tipo='erro';ret.textContent=T.falhou+' ';var a=document.createE
 `;
 }
 
+// ---------- home nova (26/12/2026) ----------
+// Quando existe _home/nova/<idioma>.html, a página inicial daquele idioma sai desse arquivo, e não do molde acima.
+// Os textos dela ficam no próprio HTML; título e descrição ficam aqui. Topo, rodapé e fim dos posts continuam nos .yml.
+const NOVA = {
+  pt: {
+    titulo: 'IA para empresas: sites, agentes e automação | Nocodeia',
+    descricao: 'A Nocodeia, de Campinas (SP), cria sites, agentes de IA para WhatsApp, CRM e automação para PMEs venderem mais e reduzirem custos. Diagnóstico grátis.',
+  },
+};
+function paginaNova(l, emp) {
+  const L = IDIOMAS[l], m = NOVA[l], url = `${BASE_URL}${L.base}/`;
+  const hreflang = Object.values(IDIOMAS).map(I => `<link rel="alternate" hreflang="${I.html}" href="${BASE_URL}${I.base}/">`).join('\n')
+    + `\n<link rel="alternate" hreflang="x-default" href="${BASE_URL}/">`;
+  const cabeca = `${avisoCookies(l)}
+${gtmAdiado()}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(m.titulo)}</title>
+<meta name="description" content="${esc(m.descricao)}">
+<link rel="canonical" href="${url}">
+${hreflang}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#06060C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${esc(emp.nome)}">
+<meta property="og:locale" content="${L.og}">
+<meta property="og:title" content="${esc(m.titulo)}">
+<meta property="og:description" content="${esc(m.descricao)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${BASE_URL}/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>`;
+  return readFileSync(join(AQUI, 'nova', `${l}.html`), 'utf8')
+    .replace('<!--CABECA-->', () => cabeca).replaceAll('<!--ZAP-->', () => emp.whatsapp);
+}
+
 // ---------- execução ----------
 const emp = ler('empresa.yml');
 const disponiveis = Object.keys(IDIOMAS).filter(l => existsSync(join(AQUI, 'conteudo', `${l}.yml`)));
@@ -339,7 +377,7 @@ for (const l of disponiveis) {
   for (const id of ids) if (!/^[a-z0-9-]+$/.test(id || '')) erros.push(`${l}.yml: id de serviço inválido "${id}" (use só letras minúsculas, números e hífen)`);
   if (new Set(ids).size !== ids.length) erros.push(`${l}.yml: ids de serviço repetidos`);
   if (erros.length) continue;
-  const html = pagina(l, c, emp, disponiveis);
+  const html = existsSync(join(AQUI, 'nova', `${l}.html`)) ? paginaNova(l, emp) : pagina(l, c, emp, disponiveis);
   const semScripts = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
   const h1 = (semScripts.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) erros.push(`${l}: ${h1} <h1> na página (precisa ser 1)`);

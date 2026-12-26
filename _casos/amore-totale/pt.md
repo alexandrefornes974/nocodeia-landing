@@ -81,7 +81,7 @@ Substitui a parte repetitiva. No caso da Amore Totale, a Amora resolveu 80% das 
 
 ### Quanto custa um agente de IA como a Amora?
 
-Depende dos canais, das integrações e do volume de conversas. O preço sai fechado depois do diagnóstico gratuito, e o nosso guia mostra [como estimar o custo por conversa](/blog/quanto-custa-um-agente-de-ia/).
+Depende dos canais, das integrações e do volume de conversas. O preço sai fechado do diagnóstico grátis, e o nosso guia mostra [como estimar o custo por conversa](/blog/quanto-custa-um-agente-de-ia/).
 
 ## Seu canal principal também tem restrição?
 

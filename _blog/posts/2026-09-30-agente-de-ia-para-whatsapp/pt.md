@@ -120,4 +120,4 @@ Dá, e é um bom caminho para começar. O n8n é uma ferramenta de automação v
 
 ## Quer um agente completo atendendo o seu WhatsApp?
 
-Em 45 minutos de diagnóstico gratuito, a gente olha o seu atendimento, mostra qual dos três caminhos faz sentido para a sua empresa e você sai com preço e prazo fechados. [Marque seu diagnóstico grátis de 45 minutos](/#vaga).
+Em 45 minutos de diagnóstico gratuito, a gente olha o seu atendimento e mostra qual dos três caminhos faz sentido para a sua empresa. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis de 45 minutos](/#vaga).

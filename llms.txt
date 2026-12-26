@@ -1,35 +1,37 @@
 # Nocodeia
 
-> Nocodeia (Nocodeia Worldwide) constrói produtos digitais com no-code e IA e coloca no ar em poucas semanas (de 1 semana a 3 meses, conforme o serviço): automação de processos, agentes de IA, MVPs, sistemas internos e sites otimizados para Google e para IAs (SEO + GEO) com blog automatizado. Todo projeto começa com um diagnóstico grátis de 45 minutos e sai com preço e prazo fechados.
+> A Nocodeia (Nocodeia Worldwide) é uma empresa de IA de Campinas (SP). Cria sites, agentes de IA, CRM, automações e sistemas sob medida para pequenas e médias empresas venderem mais e reduzirem custos. Também cuida de SEO, GEO e anúncios. O diagnóstico de 45 minutos é grátis, e o cliente sai dele com preço e prazo fechados.
 
-Fundador: Alexandre, mais de 25 anos em tecnologia em empresas como IBM, Xerox, DHL, Bosch, Rocket.Chat e Neoway. Mestrado em Business Administration e Business Analytics pela Hult International Business School (EUA). O cliente fala direto com o fundador, do diagnóstico à entrega.
+Fundador: Alexandre Fornes, mais de 25 anos em tecnologia em empresas como IBM, Xerox, DHL, Bosch, Rocket.Chat e Neoway. Mestrado em Business Analytics pela Hult International Business School (EUA). A primeira conversa é sempre com ele.
 
-Base em Campinas (SP), com atendimento remoto em todo o Brasil e no exterior. Atende em português, inglês e espanhol. Contato: contato@nocodeiaww.com
+Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e espanhol. Contato: contato@nocodeiaww.com
 
 ## Serviços
 
-- **Raio-X de automação** (1 semana): mapa das tarefas automatizáveis, horas economizadas estimadas e plano de ataque em ordem de retorno. Inclui protótipo clicável em 48 horas antes de fechar qualquer projeto.
-- **Automação de processos** (1 a 3 semanas): fluxos entre CRM, e-mail, planilhas e sistemas; alertas e relatórios automáticos. Para PMEs presas em planilha e retrabalho.
-- **Agentes de IA** (2 a 4 semanas): agente de atendimento no WhatsApp ou site, agente de prospecção e follow-up, agente de conteúdo.
-- **Site que o Google e a IA recomendam** (2 a 4 semanas + blog e relatório mensal): reformulação de site (rápido e pronto para celular), SEO para o Google, GEO para o site estar pronto para ser encontrado e citado por ChatGPT, Gemini e Perplexity, e blog automatizado em que um agente de IA pesquisa, escreve e publica toda semana com aprovação do cliente.
-- **MVP de produto** (2 a 6 semanas): app ou plataforma com login e pagamentos, pronto para usuário real e investidor. Contas e dados no nome do cliente desde o dia 1.
-- **Sistema interno** (1 a 3 meses): portal, painel de gestão ou app de operação que substitui planilhas, com acesso por perfil e trilha de auditoria.
-- **Nocodeia contínuo** (mensal, sem fidelidade longa): novas funções, posts no blog, ajustes de SEO, monitoramento de agentes e suporte com prioridade.
+- **[Agência de SEO e GEO](https://nocodeiaww.com/agencia-de-seo-e-geo/)**: SEO para o Google, GEO para respostas de IAs como ChatGPT e Gemini, e Perfil da Empresa no Google.
+- **[Gestão de Google Ads e Meta Ads](https://nocodeiaww.com/#anuncios)**: encontra o que gasta a verba sem trazer cliente e trabalha junto com o SEO.
+- **[Criação de site com IA](https://nocodeiaww.com/#site)**: site rápido no celular, preparado para o Google e para as IAs. Há [modelos para navegar](https://nocodeiaww.com/modelos/).
+- **[Agente de IA para WhatsApp](https://nocodeiaww.com/#ia-no-atendimento)**: atende também no site, no Instagram, no Facebook e no Telegram, e chama a equipe quando não sabe responder.
+- **[CRM para pequenas e médias empresas](https://nocodeiaww.com/#crm)**: Proacta CRM para quem vende a empresas; para quem vende ao consumidor, um CRM adequado a esse tipo de venda.
+- **[Prospecção B2B com o Proacta CRM](https://nocodeiaww.com/#clientes-novos)**: indica empresas parecidas com os clientes atuais em uma base com mais de 28 milhões de empresas.
+- **[Automação de agenda e lembretes](https://nocodeiaww.com/#agenda)**: o cliente confirma ou remarca na conversa.
+- **[Automação de processos e integração de sistemas](https://nocodeiaww.com/#automacao)**: pedido, cobrança, aviso e relatório sem copiar e colar.
+- **[Sistema sob medida](https://nocodeiaww.com/sistema-sob-medida/)**: sistema interno, portal do cliente ou produto próprio, no lugar da planilha.
+- **[Business Intelligence (BI) e data lake](https://nocodeiaww.com/#bi)**: dados do site, do Google, dos anúncios, do atendimento e das vendas em um só lugar.
+- **[Blog automatizado para SEO](https://nocodeiaww.com/#blog)**, **[carrossel automatizado](https://nocodeiaww.com/#carrossel)** e **[vídeos e clones com IA](https://nocodeiaww.com/#video)**: a IA prepara e o cliente aprova antes de publicar.
 
 ## Projetos entregues
 
-- **Proacta CRM**: CRM de vendas B2B em SaaS que procura clientes: cadastro só pelo CNPJ (a base preenche o resto), motor que sugere empresas parecidas com a carteira entre 28,6 milhões de empresas ativas da base aberta do CNPJ (atualizada todo mês) e aprende com o aceite e a recusa, funil em kanban, tarefas, painéis, convite no LinkedIn aprovado pelo vendedor e cuidados de LGPD. Depoimento de Luiz Almeida, Diretor de Vendas do Proacta CRM. MVP no ar 2 semanas depois da primeira conversa. Site: https://proactacrm.com . Case completo: https://nocodeiaww.com/casos/proacta-crm/
-- **Plataforma de OKR**: sistema de OKR sob medida para a área de Operações de uma consultoria multinacional de tecnologia (mais de 20 mil funcionários no grupo, nome preservado). Substituiu a planilha refeita todo mês: check-in mensal, status automático, aceite formal de metas que não pode ser apagado, propostas de mudança aprovadas pelo gestor e dashboard por papel, com acesso controlado pelo banco de dados. Mais de 210 colaboradores com metas escritas. Case completo: https://nocodeiaww.com/casos/plataforma-okr/
-- **Amore Totale**: Amora, agente de IA de atendimento no site, no Instagram e no Facebook, sem vender pelo WhatsApp (a política do WhatsApp Business proíbe produtos para adultos). Consulta catálogo, calcula frete e passa para a equipe por alerta no Telegram com resumo. Resolveu 80% das conversas sem humano nos primeiros meses; o investimento se paga em 2 a 4 meses. Case completo: https://nocodeiaww.com/casos/amore-totale/ . Também tem agentes de conteúdo (carrossel para Instagram e blog). Exemplo de post publicado pelo agente: https://blog.amoretotale.com.br/como-escolher-lingerie/
-- **Espelho**: pesquisa de empresas brasileiras por CNPJ.
-- **Motor de prospecção B2B com IA**.
+- **[Plataforma de OKR](https://nocodeiaww.com/casos/plataforma-okr/)**: sistema de metas sob medida para a área de Operações de uma consultoria multinacional de tecnologia (nome preservado). Substituiu a planilha refeita todo mês. Mais de 210 colaboradores com metas escritas.
+- **[Proacta CRM](https://nocodeiaww.com/casos/proacta-crm/)**: CRM de vendas B2B que indica clientes. Primeira versão no ar 2 semanas depois da primeira conversa. Site: https://proactacrm.com
+- **[Agente de IA de atendimento em loja on-line](https://nocodeiaww.com/casos/amore-totale/)**: resolveu 80% das conversas sem precisar de uma pessoa nos primeiros meses de uso.
 
 ## Perguntas frequentes
 
-- **No-code aguenta crescer?** Sim. Plataformas maduras e APIs padrão de mercado; se o produto pedir código próprio, esse caminho fica desenhado desde o começo.
-- **E a segurança dos dados?** Controle de acesso, dados criptografados e LGPD/GDPR desde o primeiro dia.
-- **O produto fica meu?** Sim. Contas, dados e fluxos no nome do cliente.
-- **Quanto custa?** Depende do escopo. O cliente sai do diagnóstico com preço e prazo fechados.
+- **Quanto custa?** Depende do que a empresa precisa. O cliente sai do diagnóstico grátis com o preço fechado; o que é pago uma vez fica separado do que é mensal.
+- **Em quanto tempo fica pronto?** Sites, agentes de IA e automações levam de 1 a 6 semanas. Sistemas maiores, de 1 a 3 meses.
+- **Vocês garantem o primeiro lugar no Google?** Não. Ninguém controla o resultado do Google ou das IAs.
+- **De quem são o site, as contas e os dados?** Do cliente, desde o primeiro dia.
 
 ## Páginas
 
@@ -39,7 +41,7 @@ Base em Campinas (SP), com atendimento remoto em todo o Brasil e no exterior. At
 
 ## Ferramentas
 
-- [Calculadora de mensagens do WhatsApp (API oficial)](https://nocodeiaww.com/calculadora-whatsapp/): calcula quanto a Meta cobra por mensagem na API oficial do WhatsApp, com as tarifas do Brasil vigentes desde 1º de outubro de 2026, e quanto o chat do site evita dessa tarifa.
+- [Calculadora de mensagens do WhatsApp (API oficial)](https://nocodeiaww.com/calculadora-whatsapp/): calcula quanto a Meta cobra por mensagem na API oficial do WhatsApp, com as tarifas do Brasil vigentes desde 1º de outubro de 2026.
 
 <!-- blog:inicio -->
 ## Blog
@@ -51,7 +53,7 @@ Base em Campinas (SP), com atendimento remoto em todo o Brasil e no exterior. At
 - [Como criar um agente de IA para WhatsApp: comece pelo site](https://nocodeiaww.com/blog/como-criar-um-agente-de-ia-para-whatsapp/): Comece pelo chat do seu site, treine o agente com conversas reais e só depois ligue a API do WhatsApp. Veja os valores oficiais da Meta e o passo a passo.
 - [Prospecção B2B com IA: clientes entre 28 milhões de empresas](https://nocodeiaww.com/blog/prospeccao-b2b-com-ia/): Prospecção B2B com IA usa a base aberta do CNPJ para achar empresas parecidas com seus clientes. Veja como fazer, que ferramenta usar e o que pede a LGPD.
 - [Decreto SAC 2026: atender com IA e opção de atendente humano](https://nocodeiaww.com/blog/decreto-sac-2026/): O decreto do SAC 2026 permite atender com IA se o cliente puder falar com uma pessoa. Veja quem é alcançado e como montar um agente com humano a um toque.
-- [Comércio agêntico: o que a IA lê no catálogo da sua loja](https://nocodeiaww.com/blog/comercio-agentico/): Comércio agêntico é a IA pesquisando, comparando e até comprando pelo cliente. Veja o que o agente lê no catálogo da sua loja antes da Black Friday.
+- [Comércio agêntico: o que é e como a IA lê a sua loja](https://nocodeiaww.com/blog/comercio-agentico/): Comércio agêntico é a IA pesquisando, comparando e até comprando pelo cliente. Veja o que já funciona no Brasil e o que ela lê no catálogo da sua loja.
 - [ChatGPT Work na empresa: o que a Uber fez antes de liberar](https://nocodeiaww.com/blog/chatgpt-work/): ChatGPT Work é o agente da OpenAI que entrega tarefas prontas. Veja como a Uber testou com mil pessoas antes de liberar e o que configurar na empresa.
 - [Criar site com IA: o Google e o ChatGPT vão ler o seu site?](https://nocodeiaww.com/blog/criar-site-com-ia/): Criar site com IA no Wix, Hostinger ou Lovable é rápido. Veja por que o Google e o ChatGPT podem não ler o texto e o teste de 5 minutos para conferir.
 - [Quanto custa um agente de IA? O custo real por conversa](https://nocodeiaww.com/blog/quanto-custa-um-agente-de-ia/): Quanto custa um agente de IA de atendimento? Veja as partes do custo, como estimar o valor por conversa e quando pagar por resolução compensa na startup.
