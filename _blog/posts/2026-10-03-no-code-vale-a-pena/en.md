@@ -36,7 +36,7 @@ The same reasoning applies to AI agents: we show this limit in practice in our p
 
 ## How do you know it's time to move off no-code?
 
-Answer the six questions below about your product. In our assessment, these are the signs that weigh the most when we analyze a startup during the consultation:
+Answer the six questions below about your product. In our view, these are the signs that weigh the most when we analyze a startup during the assessment:
 
 1. **Do you turn down features because the tool won't allow them?**
 2. **Does every new rule become a workaround that only one person on the team understands?**
@@ -65,7 +65,7 @@ Compare the result with the cost of maintaining your own code: servers, maintena
 
 We start fast with no-code to validate, and move to custom code when the business calls for it. This is how we work with startups:
 
-1. **Free 45-minute consultation.** We get to know the product, the startup's stage and where it hurts. See [how the consultation works](/en/#como-funciona).
+1. **Free 45-minute assessment.** We get to know the product, the startup's stage and where it hurts. See [how the assessment works](/en/#como-funciona).
 2. **Scope with a fixed price and timeline.** You know how much you'll pay and when you'll get it, before we start.
 3. **MVP live in 2 to 6 weeks.** No-code, code or a mix of both, depending on what the product needs. That's our [product MVP live in weeks](/en/#servicos).
 4. **Migration in stages.** When the signs from the previous section show up, we rewrite in code the part that hurts the most first, while keeping what already works up and running.
@@ -110,4 +110,4 @@ On its cloud plans, n8n charges by workflow executions per month, so the cost fo
 
 ## Has your startup hit the limits of no-code?
 
-In the free 45-minute consultation, we look at your product, point out which signs have already shown up and tell you whether it's time to migrate or keep going with no-code. You walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).
+In the free 45-minute assessment, we look at your product, point out which signs have already shown up and tell you whether it's time to migrate or keep going with no-code. You walk away with a fixed price and timeline. [Book your free assessment](/en/#vaga).

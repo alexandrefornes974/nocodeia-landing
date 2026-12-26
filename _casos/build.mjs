@@ -19,7 +19,7 @@ const CHECK = process.argv.includes('--check');
 
 const IDIOMAS = {
   pt: { lang: 'pt-BR', pasta: 'casos', inicio: '/', volta: '← Todos os casos', titulo: 'Projetos entregues', aba: 'Projetos entregues: IA, CRM e sistemas | Nocodeia', subtitulo: 'Projetos da Nocodeia funcionando em empresas de verdade: o problema, o que foi feito e os números.', descricao: 'Projetos entregues pela Nocodeia: agentes de IA, automação e sites no ar em empresas de verdade, com o problema, a solução e os resultados medidos.', ver: 'Ver case', casos: 'Casos', home: 'Início', meta: 'Projeto', atualizado: 'Atualizado em', faq: 'Perguntas frequentes', autor: 'Alexandre, fundador da Nocodeia', autorBio: 'Mais de 25 anos em tecnologia, em empresas como IBM, Xerox, DHL e Bosch. Hoje coloca produtos no ar com no-code e IA em semanas.', mes: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
-  en: { lang: 'en', pasta: 'en/cases', inicio: '/en/', volta: '← All cases', titulo: 'Delivered projects', aba: 'Delivered projects: AI, CRM and software | Nocodeia', subtitulo: 'Nocodeia projects running in real businesses: the problem, what we built and the numbers.', descricao: 'Projects delivered by Nocodeia: AI agents, automation and websites live in real businesses, with the problem, the solution and the measured results.', ver: 'Read case', casos: 'Cases', home: 'Home', meta: 'Project', atualizado: 'Updated', faq: 'FAQ', autor: 'Alexandre, founder of Nocodeia', autorBio: '25+ years in tech at companies like IBM, Xerox, DHL and Bosch. Today he ships products with no-code and AI in weeks.', mes: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], data: (d, m, a, M) => `${M[m]} ${d}, ${a}` },
+  en: { lang: 'en', pasta: 'en/cases', inicio: '/en/', volta: '← All cases', titulo: 'Projects we\'ve delivered', aba: 'Projects we\'ve delivered: AI, CRM and software | Nocodeia', subtitulo: 'Nocodeia projects running in real businesses: the problem, what we built and the numbers.', descricao: 'Projects delivered by Nocodeia: AI agents, automation and websites live in real businesses, with the problem, the solution and the measured results.', ver: 'Read case', casos: 'Cases', home: 'Home', meta: 'Project', atualizado: 'Updated', faq: 'FAQ', autor: 'Alexandre, founder of Nocodeia', autorBio: '25+ years in tech at companies like IBM, Xerox, DHL and Bosch. Today he ships products with no-code and AI in weeks.', mes: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], data: (d, m, a, M) => `${M[m]} ${d}, ${a}` },
   es: { lang: 'es', pasta: 'es/casos', inicio: '/es/', volta: '← Todos los casos', titulo: 'Proyectos entregados', aba: 'Proyectos entregados: IA, CRM y sistemas | Nocodeia', subtitulo: 'Proyectos de Nocodeia funcionando en empresas reales: el problema, lo que se hizo y los números.', descricao: 'Proyectos entregados por Nocodeia: agentes de IA, automatización y sitios funcionando en empresas reales, con el problema, la solución y los resultados.', ver: 'Ver caso', casos: 'Casos', home: 'Inicio', meta: 'Proyecto', atualizado: 'Actualizado el', faq: 'Preguntas frecuentes', autor: 'Alexandre, fundador de Nocodeia', autorBio: 'Más de 25 años en tecnología, en empresas como IBM, Xerox, DHL y Bosch. Hoy lanza productos con no-code e IA en semanas.', mes: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], data: (d, m, a, M) => `${d} de ${M[m]} de ${a}` },
 };
 
@@ -68,7 +68,7 @@ for (const nomeCaso of readdirSync(AQUI, { withFileTypes: true }).filter(d => d.
           articleSection: s.nome,
           author: { '@type': 'Person', '@id': `${BASE}/#fundador`, name: 'Alexandre Fornes', url: `${BASE}/#sobre` },
           publisher: { '@type': 'Organization', '@id': `${BASE}/#empresa`, name: 'Nocodeia', url: `${BASE}/` },
-          about: { '@type': 'Organization', name: meta.cliente, ...(meta.cliente_url ? { url: meta.cliente_url } : {}) },
+          about: { '@type': 'Organization', name: m.cliente ?? meta.cliente, ...(meta.cliente_url ? { url: meta.cliente_url } : {}) },
         },
         {
           '@type': 'BreadcrumbList', itemListElement: [
@@ -91,7 +91,7 @@ for (const nomeCaso of readdirSync(AQUI, { withFileTypes: true }).filter(d => d.
 <div class="trilha"><a class="volta" href="${urlIndice(l)}">${cfg.volta}</a><a class="tag" href="${CASCA[l].base}/#${s.id}">${esc(s.nome)}</a></div>
 <h1>${esc(m.title)}</h1>
 <p class="resumo">${esc(m.description)}</p>
-<div class="meta"><span>${cfg.meta}: ${esc(meta.cliente)}</span><span aria-hidden="true">·</span><span>${cfg.atualizado} <time datetime="${meta.updated}">${dataTexto}</time></span></div>
+<div class="meta"><span>${cfg.meta}: ${esc(m.cliente ?? meta.cliente)}</span><span aria-hidden="true">·</span><span>${cfg.atualizado} <time datetime="${meta.updated}">${dataTexto}</time></span></div>
 <div class="conteudo">
 ${corpo}
 </div>
@@ -118,8 +118,8 @@ for (const l of idiomasComCaso) {
   const itens = indice[l].sort((a, b) => b.meta.date.localeCompare(a.meta.date));
   const cartoes = itens.map(({ meta, m, url, s }) => {
     const d = m.destaque;
-    const faixa = d ? `<div class="faixa"><strong>${esc(d.numero)}</strong><span>${esc(d.texto)}</span></div>` : `<div class="faixa"><strong>${esc(meta.cliente)}</strong></div>`;
-    return `<div class="cartao" data-cat="${s.id}">${faixa}<div class="corpo"><div class="linha"><span class="tag">${esc(s.nome)}</span><span class="cliente">${esc(meta.cliente)}</span></div><h2><a href="${url}">${esc(m.title)}</a></h2><p>${esc(m.description)}</p><span class="mais" aria-hidden="true">${cfg.ver} →</span></div></div>`;
+    const faixa = d ? `<div class="faixa"><strong>${esc(d.numero)}</strong><span>${esc(d.texto)}</span></div>` : `<div class="faixa"><strong>${esc(m.cliente ?? meta.cliente)}</strong></div>`;
+    return `<div class="cartao" data-cat="${s.id}">${faixa}<div class="corpo"><div class="linha"><span class="tag">${esc(s.nome)}</span><span class="cliente">${esc(m.cliente ?? meta.cliente)}</span></div><h2><a href="${url}">${esc(m.title)}</a></h2><p>${esc(m.description)}</p><span class="mais" aria-hidden="true">${cfg.ver} →</span></div></div>`;
   }).join('\n');
   const ld = {
     '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${BASE}${urlIndice(l)}#casos`, name: cfg.titulo, description: cfg.descricao,

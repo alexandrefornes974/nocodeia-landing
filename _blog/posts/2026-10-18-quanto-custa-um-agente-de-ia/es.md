@@ -1,12 +1,12 @@
 # ¿Cuánto cuesta un agente de IA? Costo real por conversación
 
-El costo de un agente de IA suma cuatro partes: el modelo, cobrado por token (fragmento de texto); el canal, como WhatsApp; el servidor o la plataforma; y el desarrollo. En Zendesk, plataforma lista, la resolución adicional cuesta desde R$ 9.50 en Brasil, más la licencia. Con un agente propio, puedes estimar el costo por conversación.
+El costo de un agente de IA suma cinco partes: el modelo, cobrado por token (fragmento de texto); el canal, como WhatsApp; el servidor o la plataforma; el desarrollo; y el tiempo de tu equipo en los casos que el agente le pasa. En Zendesk, una plataforma lista para usar, la resolución adicional cuesta desde R$ 9.50 en Brasil, más la licencia. Con un agente propio, puedes estimar el costo por conversación.
 
-Quieres poner un agente de IA en la atención al cliente de tu producto, y tu socio o tu inversionista te hace siempre la misma pregunta: ¿cuánto va a costar cuando crezca el volumen? La respuesta ya no cabe en una línea de licencia. Esta guía muestra cómo hacer esa cuenta antes de que el agente salga al aire, sin adivinar.
+Quieres poner un agente de IA en la atención al cliente de tu producto, y tu socio o tu inversionista te hace siempre la misma pregunta: ¿cuánto va a costar cuando crezca el volumen? La respuesta ya no cabe en una línea de licencia. Esta guía muestra cómo hacer esa cuenta antes de que el agente entre en funcionamiento, sin adivinar.
 
 ## ¿Por qué el costo de la atención con IA dejó de ser solo una licencia fija?
 
-Porque el cobro pasó a seguir el uso o el resultado, y no el número de agentes humanos. Antes pagabas una licencia por agente de soporte (el "asiento") o una mensualidad casi fija por un chatbot de menú. Con los agentes de IA, cada conversación consume procesamiento del modelo, y los proveedores trasladan ese consumo.
+Porque el cobro pasó a seguir el uso o el resultado, y no el número de agentes humanos. Antes pagabas una licencia por agente de soporte (el "asiento") o una mensualidad casi fija por un chatbot de menú. Con los agentes de IA, cada conversación consume procesamiento del modelo, y los proveedores te trasladan ese costo.
 
 El fondo de inversión Bessemer Venture Partners registró el cambio en febrero de 2026: en general, las empresas nativas de IA están "abandonando el cobro por asiento a favor de modelos por uso, por entrega y por resultado", en traducción libre de la [guía de precios y monetización de IA de Bessemer](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) (en inglés).
 
@@ -14,7 +14,7 @@ En la práctica, esto cambia dos cosas para tu startup. El costo sube junto con 
 
 ## ¿Cuáles son las partes del costo de un agente de IA de atención?
 
-Son cinco: el modelo de IA, el canal, el servidor o la plataforma, el desarrollo y el tiempo del humano de respaldo en los casos que el agente le pasa. Las cuatro primeras son las de la respuesta de arriba.
+Son cinco: el modelo de IA, el canal, el servidor o la plataforma, el desarrollo y el tiempo del humano de respaldo en los casos que el agente le pasa.
 
 | Parte | Cómo se cobra | Referencia |
 |---|---|---|
@@ -26,7 +26,7 @@ Son cinco: el modelo de IA, el canal, el servidor o la plataforma, el desarrollo
 
 El mensaje de plantilla es el texto aprobado de antemano que la empresa usa para iniciar una conversación o avisarle al cliente fuera de la ventana. El detalle de [cuánto cuestan los mensajes de WhatsApp para un agente](/es/blog/agente-de-ia-para-whatsapp/) está en nuestra guía sobre el tema.
 
-Fíjate en que solo la primera fila crece con cada mensaje. En nuestra evaluación, ahí está la mayor parte de las sorpresas en la factura.
+Fíjate en que las dos primeras filas crecen con los mensajes intercambiados. En nuestra evaluación, ahí está la mayor parte de las sorpresas en la factura.
 
 ## ¿Cómo estimar el costo por conversación antes de lanzar el agente?
 
@@ -71,7 +71,7 @@ Un aviso contra la cuenta optimista: Claude da un 50% de descuento en el procesa
 
 ## ¿Cómo mantiene Nocodeia bajo control el costo de los agentes?
 
-Poniendo los controles en el proyecto desde el inicio, y no después de la primera factura. Construimos agentes programados a la medida, como el agente de prospección de Proacta CRM y [Amora, la agente de atención de Amore Totale](/es/casos/amore-totale/). El camino es siempre el mismo:
+Poniendo los controles en el proyecto desde el inicio, y no después de la primera factura. Construimos agentes programados a medida, como el agente de prospección de Proacta CRM y [Amora, la agente de atención de Amore Totale](/es/casos/amore-totale/). El camino es siempre el mismo:
 
 1. **Diagnóstico gratis de 45 minutos** para entender tu atención y el volumen de conversaciones.
 2. **Alcance con precio y plazo cerrados**, que ya considera el volumen de conversaciones del diagnóstico.
@@ -93,7 +93,7 @@ La creación, o desarrollo, es un costo separado de la operación y depende del 
 
 ### ¿Cuánto cuesta un chatbot con IA?
 
-Depende del modelo de cobro. Las plataformas listas, como Intercom y Zendesk, cobran por resolución; un chatbot propio paga por token del modelo que usa. El chatbot de menú, sin IA, no consume tokens.
+Depende del modelo de cobro. Las plataformas listas para usar, como Intercom y Zendesk, cobran por resolución; un chatbot propio paga por token del modelo que usa. El chatbot de menú, sin IA, no consume tokens.
 
 ### ¿Cuánto cuesta un token de IA?
 
@@ -101,7 +101,7 @@ Cada modelo tiene su precio, cobrado por millón de tokens. En Claude Sonnet 5.5
 
 ### ¿Cuánto cuesta la API de WhatsApp?
 
-Meta cobra por mensaje entregado, con un precio que varía por país y categoría. En Brasil, desde el 1 de octubre de 2026, el mensaje de atención (respuesta dentro de la ventana de 24 horas abierta por el cliente) cuesta R$ 0.035 (US$ 0.0068) a partir del 1,001.º del mes, por número; los primeros 1,000 no se cobran.
+Meta cobra por mensaje entregado, con un precio que varía por país y categoría. En Brasil, desde el 1 de octubre de 2026, el mensaje de atención (respuesta dentro de la ventana de 24 horas abierta por el cliente) cuesta R$ 0.035 (US$ 0.0068) a partir del mensaje 1,001 del mes, por número; los primeros 1,000 no se cobran.
 
 ### ¿Existe un agente de IA gratis?
 
@@ -109,4 +109,4 @@ Hay herramientas con planes gratuitos limitados, buenos para probar. Un agente e
 
 ## ¿Quieres saber cuánto va a costar el agente de tu startup?
 
-En el diagnóstico gratis de 45 minutos, revisamos tu atención y el volumen de conversaciones y te decimos con franqueza si vale la pena tener un agente. Sales con precio y plazo cerrados para [agentes de IA a la medida](/es/#servicos). [Agenda tu diagnóstico gratis de 45 minutos](/es/#vaga).
+En el diagnóstico gratis de 45 minutos, revisamos tu atención y el volumen de conversaciones y te decimos con franqueza si vale la pena tener un agente. Sales con precio y plazo cerrados para [agentes de IA a medida](/es/#servicos). [Agenda tu diagnóstico gratis de 45 minutos](/es/#vaga).
