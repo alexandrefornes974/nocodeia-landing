@@ -63,7 +63,7 @@ Going by visits alone, it would have invested in the service with the lower prof
 
 ## Where should you keep the data so you don't have to guess?
 
-In one place. The technical name is a data lake: a large digital store that receives data from inside and outside the business and keeps the history. Without it, each tool shows only a piece, and the detail is lost over time: the free version of Google Analytics keeps detailed data for [14 months at most](https://support.google.com/analytics/answer/7667196?hl=en).
+In one place. Think of a large digital store that receives data from inside and outside the business and keeps the history. Without it, each tool shows only a piece, and the detail is lost over time: the free version of Google Analytics keeps detailed data for [14 months at most](https://support.google.com/analytics/answer/7667196?hl=en).
 
 Storing it is half the job. The other half is BI (business intelligence): the dashboard that reads that data and answers what the owner wants to know:
 
@@ -129,15 +129,15 @@ We start with the data, not the color. These are the steps:
 
 The domain, the accounts and the data belong to your company. In most cases, the website is ready in 2 to 4 weeks.
 
-If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business goes into the data lake, which only you and our team can access. BI points to the priority, and a person decides with you what to do and what not to do.
+If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business goes into that store, which only you and our team can access. BI points to the priority, and a person decides with you what to do and what not to do.
 
 See our [website service](/en/#website).
 
 ## FAQ
 
-### What is a data lake, and does a small business need one?
+### Does a small business need to keep all its data in one place?
 
-It's a store that brings together data from several sources: website, ads, customer service, sales and market. It's worth it when your website, ads and customer service already run on separate tools and you want to know which one brings customers. If you're just starting out, a well-kept spreadsheet will do.
+Not always. It's worth it when your website, ads and customer service already run on separate tools and you want to know which one brings customers. If you're just starting out, a well-kept spreadsheet will do.
 
 ### How much does it cost to build a website?
 

@@ -17,7 +17,7 @@ Para que sepas cuatro cosas sin tener que preguntarle a nadie: con quién estamo
 
 El diseño más común es el embudo de ventas: una pantalla con columnas, como "primer contacto", "cotización enviada" y "negociación". Cada venta en curso es una tarjeta que pasa de una columna a otra.
 
-El CRM también muestra si el marketing dio resultado. El sitio y los anuncios muestran cuántas personas escribieron y de dónde vinieron; el CRM muestra quién compró. Con esos datos juntos en un solo lugar, el llamado data lake, puedes saber qué canal trae ventas, y no solo contactos. El BI (inteligencia de negocios), que es el análisis de esos datos, cruza tus ventas con información del mercado y ayuda a ver quién es tu cliente ideal. Así el vendedor sabe qué empresas buscar primero. Lo explicamos en la guía sobre [qué definir antes de crear una página web](/es/blog/creacion-de-paginas-web-que-definir-antes/).
+El CRM también muestra si el marketing dio resultado. El sitio y los anuncios muestran cuántas personas escribieron y de dónde vinieron; el CRM muestra quién compró. Con esos datos juntos en un solo lugar, puedes saber qué canal trae ventas, y no solo contactos. El BI (inteligencia de negocios), que es el análisis de esos datos, cruza tus ventas con información del mercado y ayuda a ver quién es tu cliente ideal. Así el vendedor sabe qué empresas buscar primero. Lo explicamos en la guía sobre [qué definir antes de crear una página web](/es/blog/creacion-de-paginas-web-que-definir-antes/).
 
 ## ¿Por qué tantos sistemas CRM terminan abandonados?
 

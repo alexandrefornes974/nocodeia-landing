@@ -70,7 +70,7 @@ Te muestra qué hacer primero. Los siete pasos sirven para cualquier empresa, pe
 | De adentro: tu sitio y tu perfil | Páginas visitadas, búsquedas que trajeron gente, llamadas, mensajes por WhatsApp | Qué ya funciona y dónde la persona abandona |
 | De afuera: el mercado | Qué busca la gente, dónde aparecen los competidores, a quién citan las IA | Dónde hay demanda y tú todavía no estás |
 
-Por separado, cada lado cuenta solo la mitad de la historia. Por eso reunimos todo en un data lake, que es un repositorio único donde los datos se guardan con su historial. Sobre él trabaja el BI, sigla de business intelligence, o inteligencia de negocios: cruza la información y muestra qué puede traer más contactos.
+Por separado, cada lado cuenta solo la mitad de la historia. Por eso reunimos todo en un repositorio único donde los datos se guardan con su historial. Sobre él trabaja el BI, sigla de business intelligence, o inteligencia de negocios: cruza la información y muestra qué puede traer más contactos.
 
 Un ejemplo ficticio: un taller de electrodomésticos quiere rehacer todo su sitio. Los datos de adentro muestran que la página de refrigeradores recibe muchas visitas, pero casi nadie escribe. Los de afuera muestran mucha demanda de reparación de lavadoras, y la empresa ni aparece. Al cruzar los dos, la prioridad queda clara: arreglar el contacto en la primera página y crear la segunda. El sitio nuevo puede esperar.
 

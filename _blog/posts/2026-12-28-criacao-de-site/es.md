@@ -63,7 +63,7 @@ Solo por las visitas, habría invertido en el servicio que deja menos ganancia.
 
 ## ¿Dónde guardar los datos para decidir sin adivinar?
 
-En un solo lugar. El nombre técnico es data lake: un gran repositorio digital que recibe los datos de adentro y de afuera y guarda el historial. Sin eso, cada herramienta muestra una parte, y el detalle se pierde con el tiempo: la versión gratuita de Google Analytics guarda los datos detallados durante [14 meses como máximo](https://support.google.com/analytics/answer/7667196?hl=es-419).
+En un solo lugar. Piensa en un gran repositorio digital que recibe los datos de adentro y de afuera y guarda el historial. Sin eso, cada herramienta muestra una parte, y el detalle se pierde con el tiempo: la versión gratuita de Google Analytics guarda los datos detallados durante [14 meses como máximo](https://support.google.com/analytics/answer/7667196?hl=es-419).
 
 Guardar es la mitad del trabajo. La otra mitad es el BI (business intelligence, o inteligencia de negocio): el panel que lee ese repositorio y responde lo que le interesa al dueño:
 
@@ -129,15 +129,15 @@ Empezamos por los datos, no por el color. Estos son los pasos:
 
 El dominio, las cuentas y los datos son de tu empresa. En la mayoría de los casos, el sitio está listo en 2 a 4 semanas.
 
-Para quien quiere decidir con datos todos los meses, existe el plan mensual Oro. En él, los datos de adentro y de afuera van al data lake, con acceso solo tuyo y de nuestro equipo. El BI señala la prioridad, y una persona decide contigo qué hacer y qué no hacer.
+Para quien quiere decidir con datos todos los meses, existe el plan mensual Oro. En él, los datos de adentro y de afuera van a ese repositorio, con acceso solo tuyo y de nuestro equipo. El BI señala la prioridad, y una persona decide contigo qué hacer y qué no hacer.
 
 Conoce el servicio de [creación de sitios web](/es/#sitio-web).
 
 ## Preguntas frecuentes
 
-### ¿Qué es un data lake, y una pyme necesita uno?
+### ¿Una pyme necesita reunir sus datos en un solo lugar?
 
-Es un repositorio que reúne y guarda los datos de varias fuentes: sitio, anuncios, atención, ventas y mercado. Vale la pena cuando ya tienes sitio, anuncios y atención en herramientas separadas y quieres saber cuál trae clientes. Si estás empezando, basta con una hoja de cálculo bien llevada.
+No siempre. Vale la pena cuando ya tienes sitio, anuncios y atención en herramientas separadas y quieres saber cuál trae clientes. Si estás empezando, basta con una hoja de cálculo bien llevada.
 
 ### ¿Cuánto cuesta crear una página web?
 

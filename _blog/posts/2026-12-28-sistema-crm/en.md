@@ -17,7 +17,7 @@ It lets you know four things without asking anyone: who you're talking to, how m
 
 The most common layout is the sales pipeline: a screen with columns such as "first contact", "quote sent" and "negotiation". Each deal is a card that moves from one column to the next.
 
-A CRM also shows whether your marketing worked. Your website and ads show how many people got in touch and where they came from; the CRM shows who bought. With that data together in one place, known as a data lake, you can see which channel brings sales, not just leads. BI (business intelligence), the analysis of that data, combines your sales with market information and helps you see who your ideal customer is. Your salespeople then know which companies to look for first. We explain this in our guide on [what to decide before building a website](/en/blog/what-to-decide-before-building-a-website/).
+A CRM also shows whether your marketing worked. Your website and ads show how many people got in touch and where they came from; the CRM shows who bought. With that data together in one place, you can see which channel brings sales, not just leads. BI (business intelligence), the analysis of that data, combines your sales with market information and helps you see who your ideal customer is. Your salespeople then know which companies to look for first. We explain this in our guide on [what to decide before building a website](/en/blog/what-to-decide-before-building-a-website/).
 
 ## Why do so many CRM systems end up abandoned?
 

@@ -88,7 +88,7 @@ Because both depend on the same answer: which searches bring you customers. With
 | Pages where people give up | Where not to send the click | Which page to fix |
 | Searches where you already appear for free | Where to test a lower budget | Which positions to protect |
 
-To cross-check all of that, the data has to be in the same place. That's the job of a data lake: a single repository that stores, with history, the data from your website, ads, leads, sales and market. The history matters, because it lets you compare one month with another and know whether a change worked.
+To cross-check all of that, the data has to be in the same place. That's why we bring it all into a single repository that stores, with history, the data from your website, ads, leads, sales and market. The history matters, because it lets you compare one month with another and know whether a change worked.
 
 BI, or business intelligence, reads that data. It compares paid searches with free ones and shows where it's worth paying for the click and where it's worth creating a page.
 
