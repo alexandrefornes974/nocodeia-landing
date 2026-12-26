@@ -57,7 +57,9 @@ const semTags = s => String(s).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').re
 const dataLonga = (iso, l) => new Date(iso + 'T12:00:00Z').toLocaleDateString(IDIOMAS[l].locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const urlBlog = l => `${IDIOMAS[l].base}/blog/`;
 const urlCasos = l => ({ pt: '/casos/', en: '/en/cases/', es: '/es/casos/' })[l];
-const capaDe = (p, v) => p.meta.image ? `/blog/img/${p.versoes.pt?.slug || v.slug}${extname(p.meta.image).toLowerCase()}` : '/assets/og-image.png';
+// Capa com texto pode ter versão por idioma: capa.en.jpg e capa.es.jpg ao lado de capa.jpg (vira /blog/img/<slug do idioma>.jpg)
+const capaIdioma = (p, l) => { const e = extname(p.meta.image || ''), f = p.meta.image && join(p.dir, `${p.meta.image.slice(0, -e.length)}.${l}${e}`); return f && existsSync(f) ? f : null; };
+const capaDe = (p, v) => { if (!p.meta.image) return '/assets/og-image.png'; const l = Object.keys(p.versoes).find(k => p.versoes[k] === v); return `/blog/img/${(l && capaIdioma(p, l) ? v.slug : p.versoes.pt?.slug || v.slug)}${extname(p.meta.image).toLowerCase()}`; };
 const urlPost = (l, slug) => `${IDIOMAS[l].base}/blog/${slug}/`;
 
 // ---------- leitura e validação ----------
@@ -283,6 +285,7 @@ for (const p of posts) {
   if (p.meta.image) {
     const destino = join(SITE, 'blog', 'img', `${p.versoes.pt?.slug || Object.values(p.versoes)[0].slug}${extname(p.meta.image).toLowerCase()}`);
     mkdirSync(dirname(destino), { recursive: true }); copyFileSync(join(p.dir, p.meta.image), destino);
+    for (const l of Object.keys(p.versoes)) { const c = capaIdioma(p, l); if (c) copyFileSync(c, join(SITE, 'blog', 'img', `${p.versoes[l].slug}${extname(c).toLowerCase()}`)); }
   }
   for (const l of Object.keys(p.versoes)) grava(join(urlPost(l, p.versoes[l].slug), 'index.html'), paginaPost(p, l).html);
 }
