@@ -37,9 +37,9 @@ In some countries, Google adds a charge on top of the cost of your ads. On the [
 
 - **United Kingdom:** 2%.
 - **Spain:** 3%.
-- **France and Italy:** 3% since January 1, 2027.
+- **France and Italy:** 3% starting January 1, 2027.
 
-Brazil works differently: since January 1, 2027, accounts billed there in Brazilian reais pay a [2.9% price adjustment](https://support.google.com/google-ads/answer/18857390?hl=en). Local taxes are separate. Check Google's page before you set your budget, because these rates change.
+Brazil works differently: starting January 1, 2027, accounts billed there in Brazilian reais will pay a [2.9% price adjustment](https://support.google.com/google-ads/answer/18857390?hl=en). Local taxes are separate. Check Google's page before you set your budget, because these rates change.
 
 ## How do you calculate whether an ad pays off?
 

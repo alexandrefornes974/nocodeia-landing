@@ -37,9 +37,9 @@ En algunos países, Google suma un cargo al costo de los anuncios. En la [págin
 
 - **España:** 3%.
 - **Reino Unido:** 2%.
-- **Francia e Italia:** 3% desde el 1 de enero de 2027.
+- **Francia e Italia:** 3% a partir del 1 de enero de 2027.
 
-En nuestra consulta del 24/12/2026, México, Argentina, Colombia y Chile no aparecían en esa lista. Brasil funciona de otra forma: desde el 1 de enero de 2027, las cuentas facturadas allí en reales pagan un [ajuste de precios del 2.9%](https://support.google.com/google-ads/answer/18857390?hl=es-419). Los impuestos locales van aparte. Revisa la página de Google antes de definir tu presupuesto, porque estos porcentajes cambian.
+En nuestra consulta del 24/12/2026, México, Argentina, Colombia y Chile no aparecían en esa lista. Brasil funciona de otra forma: a partir del 1 de enero de 2027, las cuentas facturadas allí en reales pagarán un [ajuste de precios del 2.9%](https://support.google.com/google-ads/answer/18857390?hl=es-419). Los impuestos locales van aparte. Revisa la página de Google antes de definir tu presupuesto, porque estos porcentajes cambian.
 
 ## ¿Cómo calcular si el anuncio vale la pena?
 
