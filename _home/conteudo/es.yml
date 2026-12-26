@@ -218,7 +218,7 @@ diagnostico:
     - rotulo: Aún no lo sé
       frase: ayuda para decidir por dónde empezar
   botao: Enviar por WhatsApp
-  mensagem_inicio: ¡Hola! Llegué por el sitio de Nocodeia
+  mensagem_inicio: ¡Hola! Los contacto desde el sitio de Nocodeia
   mensagem_precisa: y necesito
   mensagem_fim: Quiero agendar el diagnóstico gratis.
   sem_itens: "Nada marcado: también puedes solo saludar."
