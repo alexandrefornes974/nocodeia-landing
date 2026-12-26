@@ -27,7 +27,7 @@ The bid isn't the final price either. According to [Google Ads Help](https://sup
 
 Google's page on costs doesn't mention a minimum spend. You choose an average daily budget, and Google guarantees a ceiling: in a month, you're never charged more than 30.4 times that amount.
 
-At $30 a day, the ceiling is $912 a month. On a busy day, spending can reach twice the daily budget, or $60, but the monthly ceiling still applies.
+At $30 a day, the ceiling is $912 a month for the ads themselves, before the fees explained below. On a busy day, spending can reach twice the daily budget, or $60, but the monthly ceiling still applies.
 
 In our view, there's a better question: how many clicks does your budget buy? If it's three a day, it will take you a while to find out what works.
 
