@@ -40,7 +40,7 @@ const breadcrumb = (l, nome, url) => ({ '@type': 'BreadcrumbList', itemListEleme
 const CALC = {
   pt: {
     url: '/calculadora-whatsapp/', h1: 'Calculadora de mensagens do WhatsApp (API oficial)',
-    titulo: 'Calculadora de mensagens do WhatsApp | Nocodeia',
+    titulo: 'Preço das mensagens do WhatsApp: calculadora 2026 | Nocodeia',
     descricao: 'Calcule quanto a Meta cobra por mensagem na API oficial do WhatsApp, com as tarifas do Brasil, e veja quanto o chat do site evita dessa tarifa.',
     volta: ['/blog/como-criar-um-agente-de-ia-para-whatsapp/', '← Voltar ao post: como criar um agente de IA para WhatsApp'],
     so: 'Qualquer (navegador)', requer: 'Requer JavaScript para recalcular',
@@ -178,6 +178,29 @@ for (const l of LS) {
     l, titulo: A.titulo, descricao: A.descricao, canonico: url, alternativos: altAg, idiomas: altAg,
     imagem: '/assets/og-image.png', tipoOg: 'website', ld, atual: 'agencia', cssExtra: cssAg, corpo,
     scriptExtra: `\n<script>${readFileSync(join(AQUI, 'agencia', 'ciclo.js'), 'utf8')}</script>`,
+  }));
+}
+
+// ---------- sistema sob medida (só em português) ----------
+{
+  const url = '/sistema-sob-medida/', l = 'pt', nome = 'Sistema sob medida';
+  const titulo = 'Sistema e software sob medida para empresas | Nocodeia';
+  const descricao = 'Criamos o sistema sob medida que tira a sua empresa da planilha: pedidos, metas, ordens de serviço ou portal do cliente. Diagnóstico grátis.';
+  const faq = JSON.parse(readFileSync(join(AQUI, 'sistema', 'faq.json'), 'utf8'));
+  const msg = 'Olá! Vim pela página de sistema sob medida e quero agendar o diagnóstico grátis.';
+  const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: nome, alternateName: ['Software sob medida', 'Software personalizado'], serviceType: 'Desenvolvimento de software sob medida', description: descricao, url: `${BASE_URL}${url}`,
+      areaServed: AG.pt.area, audience: { '@type': 'BusinessAudience', name: AG.pt.publico },
+      provider: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
+    { '@type': 'FAQPage', '@id': `${BASE_URL}${url}#faq`, inLanguage: IDIOMAS[l].html, mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
+    breadcrumb(l, nome, url),
+  ] };
+  gravar(join(url.slice(1), 'index.html'), pagina({
+    l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, ''),
+    corpo: frag('sistema', l).replace('{{ZAP_TOPO}}', zap('sistema-topo')).replace('{{ZAP_FIM}}', zap('sistema-fim'))
+      .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
   }));
 }
 

@@ -90,7 +90,7 @@ export function topo(l, { idiomas, naHome = false, atual = null }) {
   ];
   const marca = k => (k && k === atual ? ' aria-current="page"' : '');
   const lista = itens.map(([h, t, k]) => `<li><a href="${h}"${marca(k)}>${esc(t)}</a></li>`).join('');
-  const painel = itens.map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(t)}</a>`).join('');
+  const painel = itens.map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(k === 'agencia' ? c.menu.agencia_nome || t : t)}</a>`).join('');
   const seletor = Object.entries(IDIOMAS).map(([k, I]) =>
     `<a href="${idiomas[k] || `${I.base}/`}" hreflang="${I.html}" lang="${I.html}"${k === l ? ' aria-current="page"' : ''} title="${I.rotulo}">${k.toUpperCase()}</a>`).join('');
   const inicio = `${base}/`;
@@ -115,7 +115,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/sistema-sob-medida/">Sistema sob medida</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }
@@ -139,7 +139,7 @@ export function servico(l, chave) {
   const i = ABA_DO_SERVICO[chave];
   if (i == null) return null;
   const s = textos(l).servicos.itens[i];
-  return { id: s.id, nome: s.nome, titulo: s.titulo, prazo: s.prazo, ordem: i };
+  return { id: s.id, nome: s.nome, titulo: s.titulo, prazo: s.prazo, ordem: i, url: s.pagina || `${IDIOMAS[l].base}/#${s.id}` };
 }
 /** As 4 abas, na ordem da home. */
 export const servicosDaHome = l => textos(l).servicos.itens.map((s, i) => ({ id: s.id, nome: s.nome, ordem: i }));
@@ -151,13 +151,13 @@ export function chamada(l, chave, origem) {
   const frase = s && c.diagnostico.opcoes[s.ordem]?.frase;
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;
   return `<aside class="chamada" aria-labelledby="chamada-titulo">
-${s ? `<a class="tag" href="${base}/#${s.id}">${esc(s.nome)}</a>` : ''}
+${s ? `<a class="tag" href="${s.url}">${esc(s.nome)}</a>` : ''}
 <h2 id="chamada-titulo">${esc(K.titulo)}</h2>
 <p>${s ? `${esc(s.titulo)}. ${esc(s.prazo)} ` : ''}${esc(K.nota)}</p>
 <div class="acoes">
 <a class="btn btn-claro" href="${base}/#diagnostico">${esc(K.botao)}</a>
 <a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${esc(origem)}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(c.hero.botao_whatsapp)}</a>
-${s ? `<a class="ver" href="${base}/#${s.id}">${esc(K.ver_servico)} →</a>` : ''}
+${s ? `<a class="ver" href="${s.url}">${esc(K.ver_servico)} →</a>` : ''}
 </div>
 </aside>`;
 }

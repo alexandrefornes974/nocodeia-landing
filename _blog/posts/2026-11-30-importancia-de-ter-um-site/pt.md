@@ -88,7 +88,7 @@ No nosso próprio site:
 
 Na loja virtual Amore Totale, a Amora é um agente de IA: um assistente que executa tarefas, não só responde. Ela atende no site 24 horas e responde as conversas do Instagram e do Facebook numa central só. Para responder, consulta o catálogo, o frete e o blog da loja, ou seja, o conteúdo do site trabalha também dentro das redes. Foi preciso conferir e completar os dados do catálogo, como tamanhos e cores, para ela responder certo.
 
-É o que entregamos no serviço [Um site que o Google e o ChatGPT recomendam](/#site):
+É o que entregamos no serviço de [criação de site com IA](/#site):
 
 - site novo ou reformulado, com o texto pronto no código;
 - SEO para o Google e GEO para ser citado pelas IAs;
@@ -101,7 +101,7 @@ Na loja virtual Amore Totale, a Amora é um agente de IA: um assistente que exec
 Na nossa avaliação, no começo. Se o cliente chega por indicação, conversa no direct e não pesquisa antes de comprar, um perfil bem cuidado pode bastar por um tempo. Sinais de que chegou a hora do site:
 
 - Você quer anunciar de novo para quem já visitou ou já comprou.
-- Você quer ser encontrado por quem ainda não segue a empresa.
+- Você quer ser encontrado por quem ainda não segue a empresa. Esse é o trabalho de uma [agência de SEO e GEO](/agencia-de-seo-e-geo/).
 - Você vende para empresas que pesquisam no Google ou na IA antes de chamar.
 - Você responde as mesmas perguntas toda semana no direct.
 
@@ -127,4 +127,4 @@ O antigo Pixel do Facebook hoje se chama Pixel da Meta. Crie no Gerenciador de E
 
 ## Por onde começar?
 
-Abra o seu Instagram e veja para onde vai o link da bio. Se ele não leva a uma página com seus serviços e contato, comece por aí. No diagnóstico grátis de 45 minutos, olhamos o seu site junto com você e você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+Abra o seu Instagram e veja para onde vai o link da bio. Se ele não leva a uma página com seus serviços e contato, comece por aí. No diagnóstico grátis de 45 minutos, olhamos o seu site junto com você. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
