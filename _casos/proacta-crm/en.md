@@ -74,7 +74,7 @@ To see the product in a real prospecting scenario, read our guide to the [Brazil
 
 ### How long does it take to build a custom CRM?
 
-Proacta's MVP was ready in 2 weeks. At Nocodeia, an MVP takes 2 to 6 weeks, and larger systems take 1 to 3 months, always delivered in slices that go live along the way. The fixed deadline comes out of the free diagnosis.
+Proacta's MVP was ready in 2 weeks. At Nocodeia, an MVP takes 2 to 6 weeks, and larger systems take 1 to 3 months, always delivered in slices that go live along the way. The fixed deadline comes out of the free assessment.
 
 ### Is it better to build your own CRM or subscribe to an existing one?
 
@@ -86,4 +86,4 @@ Yes. In Nocodeia projects, the domain, accounts, code and data are in the client
 
 ## Has your sales process outgrown your CRM?
 
-Whether it's a CRM, a portal or a product to sell, Nocodeia builds it in weeks and keeps improving it with you. In the free 45-minute diagnosis, we learn how your process works and tell you honestly whether custom software is worth it. See our [custom software and products](/en/#systems-and-products) and [book your free diagnosis](/en/#diagnostico).
+Whether it's a CRM, a portal or a product to sell, Nocodeia builds it in weeks and keeps improving it with you. In the free 45-minute assessment, we learn how your process works and tell you honestly whether custom software is worth it. See our [custom software and products](/en/#systems-and-products) and [book your free assessment](/en/#diagnostico).

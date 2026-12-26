@@ -329,14 +329,65 @@ else{ret.dataset.tipo='erro';ret.textContent=T.falhou+' ';var a=document.createE
 }
 
 // ---------- home nova (26/12/2026) ----------
-// Quando existe _home/nova/<idioma>.html, a página inicial daquele idioma sai desse arquivo, e não do molde acima.
+// A página inicial sai de _home/nova/pt.html (PT) e de _home/nova/traducoes.json (EN e ES), e não do molde acima.
 // Os textos dela ficam no próprio HTML; título e descrição ficam aqui. Topo, rodapé e fim dos posts continuam nos .yml.
 const NOVA = {
   pt: {
     titulo: 'IA para empresas: sites, agentes e automação | Nocodeia',
     descricao: 'A Nocodeia, de Campinas (SP), cria sites, agentes de IA para WhatsApp, CRM e automação para PMEs venderem mais e reduzirem custos. Diagnóstico grátis.',
   },
+  en: {
+    titulo: 'AI for Small Business: Websites, Agents, CRM | Nocodeia',
+    descricao: 'Nocodeia builds websites, AI agents for WhatsApp, CRM and automations that help small businesses sell more and cut costs. Free 45-minute assessment.',
+  },
+  es: {
+    titulo: 'IA para pymes: sitios web, agentes y CRM | Nocodeia',
+    descricao: 'Nocodeia crea sitios web, agentes de IA para WhatsApp, CRM y automatizaciones para que las pymes vendan más y reduzcan costos. Diagnóstico gratis.',
+  },
 };
+// EN e ES saem do mesmo pt.html: cada texto é trocado pelo de _home/nova/traducoes.json. Texto sem tradução derruba o build.
+function traduzirNova(html, l) {
+  const T = JSON.parse(readFileSync(join(AQUI, 'nova', 'traducoes.json'), 'utf8')), t = T[l], base = IDIOMAS[l].base;
+  const iguais = new Set(T.iguais), falta = new Set();
+  const tr = x => {
+    const k = x.trim();
+    if (!k || !/[A-Za-zÀ-ú]/.test(k) || iguais.has(k)) return x;
+    if (!(k in t.textos)) { falta.add(k); return x; }
+    return x.replace(k, () => esc(t.textos[k]).replace(/&quot;/g, '"'));
+  };
+  const id = i => t.ids[i] || i;
+  const url = u => u.startsWith('#') ? `#${id(u.slice(1))}` : t.links[u] || u;
+  // idiomas do menu: o próprio idioma dá lugar ao português
+  const eu = `<a href="${base}/" lang="${l}" hreflang="${l}">${IDIOMAS[l].rotulo}</a>`;
+  html = html.replaceAll(eu, '<a href="/" lang="pt-BR" hreflang="pt-BR">Português</a>');
+  const ld = n => Array.isArray(n) ? n.map(ld) : n && typeof n === 'object' ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, ld(v)]))
+    : typeof n !== 'string' ? n : t.textos[n] ?? n.replace(/^(https:\/\/nocodeiaww\.com)\/#(?!empresa|fundador|site$)(.+)$/, (m, h, i) => `${h}${base}/#${id(i)}`);
+  const partes = html.split(/(<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>|<!--[\s\S]*?-->)/);
+  html = partes.map((p, i) => {
+    if (i % 2) {
+      if (p.startsWith('<script type="application/ld+json">')) {
+        const d = JSON.parse(p.replace(/^<script[^>]*>|<\/script>$/g, '')), g = d['@graph'];
+        const desc = NOVA.pt.descricao;
+        const novo = g.map(n => {
+          const x = ld(n);
+          if (x.description === desc) x.description = NOVA[l].descricao;
+          if (n['@type'] === 'WebPage') Object.assign(x, { '@id': `${BASE_URL}${base}/#pagina`, url: `${BASE_URL}${base}/`, name: NOVA[l].titulo, inLanguage: l });
+          if (n['@type'] === 'FAQPage') x.inLanguage = l;
+          return x;
+        });
+        return `<script type="application/ld+json">${JSON.stringify({ ...d, '@graph': novo })}</script>`;
+      }
+      if (p.startsWith('<script')) for (const [a, b] of t.codigo) p = p.replaceAll(a, () => b);
+      return p;
+    }
+    return p.replace(/<[^>]+>|[^<]+/g, x => x[0] !== '<' ? tr(x)
+      : x.replace(/ href="([^"]+)"/, (m, u) => ` href="${url(u)}"`).replace(/ id="([^"]+)"/, (m, v) => ` id="${id(v)}"`)
+        .replace(/ (aria-label|alt|placeholder|title)="([^"]+)"/g, (m, a, v) => ` ${a}="${esc(tr(v))}"`));
+  }).join('');
+  for (const [a, b] of t.codigo) if (a.startsWith('text=')) html = html.replaceAll(a, () => b); else if (a !== b && !html.includes(b)) erros.push(`${l}: troca de código sem efeito: ${a.slice(0, 60)}`);
+  for (const f of falta) erros.push(`${l}: falta tradução em traducoes.json: "${f.slice(0, 90)}"`);
+  return html.replace('<html lang="pt-BR">', `<html lang="${IDIOMAS[l].html}">`);
+}
 function paginaNova(l, emp) {
   const L = IDIOMAS[l], m = NOVA[l], url = `${BASE_URL}${L.base}/`;
   const hreflang = Object.values(IDIOMAS).map(I => `<link rel="alternate" hreflang="${I.html}" href="${BASE_URL}${I.base}/">`).join('\n')
@@ -362,8 +413,9 @@ ${hreflang}
 <meta property="og:image" content="${BASE_URL}/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>`;
-  return readFileSync(join(AQUI, 'nova', `${l}.html`), 'utf8')
-    .replace('<!--CABECA-->', () => cabeca).replace('<!--SOLUCOES-->', () => gruposSolucoes(true)).replaceAll('<!--ZAP-->', () => emp.whatsapp)
+  const fonte = readFileSync(join(AQUI, 'nova', 'pt.html'), 'utf8').replaceAll('<!--ZAP-->', () => emp.whatsapp);
+  return (l === 'pt' ? fonte : traduzirNova(fonte, l))
+    .replace('<!--CABECA-->', () => cabeca).replace('<!--SOLUCOES-->', () => gruposSolucoes(true, l))
     // CSS sem comentários nem espaços à toa, para a página caber no limite
     .replace(/<style[\s\S]*?<\/style>/g, b => b.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/;}/g, '}').replace(/, (?=[.#a-z(\d])/g, ','));
 }
@@ -379,7 +431,7 @@ for (const l of disponiveis) {
   for (const id of ids) if (!/^[a-z0-9-]+$/.test(id || '')) erros.push(`${l}.yml: id de serviço inválido "${id}" (use só letras minúsculas, números e hífen)`);
   if (new Set(ids).size !== ids.length) erros.push(`${l}.yml: ids de serviço repetidos`);
   if (erros.length) continue;
-  const html = existsSync(join(AQUI, 'nova', `${l}.html`)) ? paginaNova(l, emp) : pagina(l, c, emp, disponiveis);
+  const html = NOVA[l] ? paginaNova(l, emp) : pagina(l, c, emp, disponiveis);
   const semScripts = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
   const h1 = (semScripts.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) erros.push(`${l}: ${h1} <h1> na página (precisa ser 1)`);
