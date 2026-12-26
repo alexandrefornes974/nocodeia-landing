@@ -59,7 +59,7 @@ En los primeros meses de operación:
 - **Atención las 24 horas** en el sitio web, Instagram y Facebook.
 - **WhatsApp fuera de la operación de ventas**, sin exponer el número de la tienda a la política de la app.
 
-Cómo hicimos el cálculo del retorno: dividimos el costo de la implementación entre el ahorro mensual, que es el costo del empleado de atención menos la mensualidad de la operación. Con las cargas laborales estimadas para el Simples Nacional (el régimen tributario simplificado para pequeñas empresas de Brasil), la inversión se paga en poco más de 2 meses. Considerando solo el salario, en unos 4. Los valores en reales brasileños no se divulgan. Si el ahorro se mantiene, la proyección es un retorno de entre un 60% y un 130% sobre la inversión en el primer año.
+Cómo hicimos el cálculo del retorno: dividimos el costo de la implementación entre el ahorro mensual, que es el costo del empleado de atención menos la mensualidad de la operación. Con las cargas laborales estimadas para el Simples Nacional (el régimen tributario simplificado para pequeñas empresas de Brasil), la inversión se paga en poco más de 2 meses. Considerando solo el salario, en unos 4. Los valores en reales brasileños no se divulgan. Si el ahorro se mantiene, la proyección para el primer año es un retorno de entre un 60% y un 130% sobre todo lo invertido: la implementación más las 12 mensualidades.
 
 ¿Quieres hacer el mismo cálculo para tu caso? Mira [cuánto cuesta un agente de IA por conversación](/es/blog/cuanto-cuesta-un-agente-de-ia/).
 

@@ -13,7 +13,7 @@ El CNPJ (Cadastro Nacional da Pessoa Jurídica) es el número de registro que ti
 Para vender a empresas, cada registro del CNPJ dice qué hace la empresa, qué tamaño tiene y quiénes son sus socios. Otros dos términos brasileños aparecen todo el tiempo:
 
 - **CNAE:** el código de actividad que dice qué hace la empresa, como panadería, transportista o clínica.
-- **MEI (microempreendedor individual):** un microemprendedor individual registrado como empresa. El nombre de la empresa suele llevar el nombre del dueño, y eso importa para la privacidad (lo vemos más abajo).
+- **MEI (microempreendedor individual):** un microemprendedor individual registrado como empresa. Tiene su propio CNPJ y cuenta como empresa, aunque lleve el nombre del dueño.
 
 ## ¿De dónde vienen los datos de las empresas brasileñas?
 
@@ -108,7 +108,7 @@ Eso pide transparencia y derecho de oposición. La [LGPD](https://www.planalto.g
 4. **Ofrece un canal fácil** para que la persona se oponga, se dé de baja y pida la eliminación de sus datos, como pide el checklist de la guía de la ANPD. El derecho de oposición está en el art. 18, párrafo 2.
 5. **Mantén una lista de bloqueo** para que quien pidió salir nunca vuelva a recibir contacto.
 
-Cuidado con el MEI: el nombre de la empresa suele llevar el nombre del dueño, así que ese dato es personal. En Proacta CRM, la parte que le toca a la herramienta ya viene lista: base legal declarada, derecho de oposición (incluso de socios), lista de bloqueo, eliminación, política de privacidad, términos y contrato de tratamiento de datos publicados.
+¿Y el MEI? Es una empresa: el CNPJ, la razón social y la dirección de la base abierta son datos públicos de la empresa, aunque lleve el nombre del dueño. En Proacta CRM, la parte que le toca a la herramienta ya viene lista: base legal declarada, derecho de oposición (incluso de socios), lista de bloqueo, eliminación, política de privacidad, términos y contrato de tratamiento de datos publicados.
 
 ## ¿Cuándo vale la pena un agente de prospección a medida?
 
@@ -138,7 +138,7 @@ Sí, la base de la Receita Federal es gratuita y abierta. El trabajo está en de
 
 ### ¿La LGPD vale para los datos del CNPJ?
 
-La LGPD protege datos de personas, no de empresas (art. 5, inciso I). La razón social y el CNPJ quedan fuera; el nombre de un socio, o el correo y el teléfono de una persona, quedan dentro. En el MEI, el nombre de la empresa suele ser el del dueño, así que trátalo como dato personal.
+La LGPD protege datos de personas, no de empresas (art. 5, inciso I). La razón social y el CNPJ quedan fuera; el nombre de un socio, o el correo y el teléfono de una persona, quedan dentro. El MEI es una empresa: los datos de su CNPJ son públicos y cuentan como datos de empresa, aunque la razón social lleve el nombre del dueño.
 
 ### ¿Cuántas empresas activas hay en Brasil?
 

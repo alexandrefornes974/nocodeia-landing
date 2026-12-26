@@ -59,7 +59,7 @@ In the first months of operation:
 - **24/7 support** on the website, Instagram, and Facebook.
 - **WhatsApp out of the sales operation**, so the store's number isn't exposed to the app's policy.
 
-How we did the payback math: we divided the setup cost by the monthly savings, which is the cost of the support employee minus the monthly operating fee. Including estimated payroll taxes under Simples Nacional (Brazil's simplified tax regime for small businesses), the investment pays for itself in just over 2 months. Counting salary only, in about 4. The amounts in Brazilian reais are not disclosed. If the savings hold, the projection is a return of about 60% to 130% on the investment in the first year.
+How we did the payback math: we divided the setup cost by the monthly savings, which is the cost of the support employee minus the monthly operating fee. Including estimated payroll taxes under Simples Nacional (Brazil's simplified tax regime for small businesses), the investment pays for itself in just over 2 months. Counting salary only, in about 4. The amounts in Brazilian reais are not disclosed. If the savings hold, the projection for the first year is a return of about 60% to 130% on everything invested: the setup plus 12 monthly fees.
 
 Want to run the same math for your business? See [how much an AI agent costs per conversation](/en/blog/how-much-does-an-ai-agent-cost/).
 

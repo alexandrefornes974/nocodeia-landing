@@ -13,7 +13,7 @@ The CNPJ (Cadastro Nacional da Pessoa Jurídica) is the registration number that
 For B2B sales, each CNPJ record says what the company does, how big it is and who its partners are. Two more Brazilian terms come up all the time:
 
 - **CNAE:** the activity code that says what the company does, such as bakery, trucking company or clinic.
-- **MEI (microempreendedor individual):** an individual micro-entrepreneur registered as a business. The company name often carries the owner's name, which matters for privacy (more on that below).
+- **MEI (microempreendedor individual):** an individual micro-entrepreneur registered as a business. It has its own CNPJ and counts as a company, even when the company name carries the owner's name.
 
 ## Where does Brazil's company data come from?
 
@@ -104,7 +104,7 @@ That calls for transparency and a right to object. The [LGPD](https://www.planal
 4. **Offer an easy channel** for the person to object, unsubscribe and ask for deletion, as the ANPD guide's checklist asks. The right to object is in art. 18, paragraph 2.
 5. **Keep a block list** so that anyone who asked to leave never hears from you again.
 
-Be careful with MEIs: the company name often carries the owner's name, so that data is personal. In Proacta CRM, the tool's side is already covered: declared legal basis, right to object (including for partners), block list, deletion, and a published privacy policy, terms and data processing agreement.
+What about MEIs? They are companies: the CNPJ, legal name and address in the open database are public company data, even when the company carries the owner's name. In Proacta CRM, the tool's side is already covered: declared legal basis, right to object (including for partners), block list, deletion, and a published privacy policy, terms and data processing agreement.
 
 ## When is a custom prospecting agent worth it?
 
@@ -134,7 +134,7 @@ Yes, the Federal Revenue database is free and open. The work lies in downloading
 
 ### Does Brazil's LGPD apply to CNPJ data?
 
-The LGPD protects data about people, not companies (art. 5, item I). Legal name and CNPJ fall outside it; a partner's name, or a person's email and phone, fall inside. For an MEI, the company name is often the owner's, so treat it as personal data.
+The LGPD protects data about people, not companies (art. 5, item I). Legal name and CNPJ fall outside it; a partner's name, or a person's email and phone, fall inside. An MEI is a company: its CNPJ record is public and counts as company data, even when the legal name is the owner's.
 
 ### How many active companies are there in Brazil?
 
