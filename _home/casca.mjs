@@ -74,7 +74,7 @@ export const SOLUCOES = [
   ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
     ['Agente de IA para WhatsApp', '/#ia-no-atendimento'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
   ['Reduzir custos', 'Automação, sistemas e dados', [
-    ['Automação de processos', '/#automacao'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
+    ['Automação de processos', '/automacao-de-processos/'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
 ];
 /** Grupos de soluções; naHome tira a barra das âncoras para não recarregar a página. */
 export const gruposSolucoes = (naHome = false) => SOLUCOES.map(([g, r, itens]) =>
@@ -134,7 +134,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }
