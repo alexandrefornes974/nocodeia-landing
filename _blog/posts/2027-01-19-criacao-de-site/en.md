@@ -11,10 +11,10 @@ Because good looks don't tell visitors what to do, and they don't tell you what 
 | | Website with no tracking | Website with a goal and tracking |
 |---|---|---|
 | Visits per month | 500 | 500 |
-| What the owner knows | "Some people came in" | 20 people sent a message |
+| What the owner knows | "We got some visitors" | 20 people sent a message |
 | Where they came from | No idea | 9 from Google, 6 from Instagram, 3 from ads, 2 from referrals |
-| What got stuck | No idea | The brakes page gets visits, but almost nobody gets in touch |
-| Next decision | Change the button color, on a hunch | Fix the brakes page |
+| Where people dropped off | No idea | The brake page gets visits, but almost nobody gets in touch |
+| Next decision | Change the button color, on a hunch | Fix the brake page |
 
 The second website isn't prettier. It was built to answer questions.
 
@@ -38,7 +38,7 @@ The ones that show leads, not just visits: a click to message you, a call, a for
 |---|---|
 | Clicks on your phone number or WhatsApp | How many people wanted to talk to me? |
 | Forms sent | How many quote requests came in? |
-| Source of each lead | Is Google, Instagram or the ad worth more? |
+| Source of each lead | Which is worth more: Google, Instagram or ads? |
 | Landing page | Which service attracts people? |
 | Searches where the site appears | What do people type before they find me? |
 
@@ -46,9 +46,9 @@ The last row comes from Google Search Console, another free tool. To set this up
 
 There's one thing the site can't show when the sale is closed elsewhere: which leads became customers. Write down where each sale came from, in a spreadsheet or in a [CRM](/en/#crm). That's what turns "I got 20 leads" into "Google brought me 4 customers".
 
-## Is measuring your own website enough to decide?
+## Is measuring your own website enough to make good decisions?
 
-No. The website only shows what happens on it. You still need the rest of the business, such as customer service and sales, and what's happening outside: what people search for, who shows up in your place and what competitors do better.
+No. The website only shows what happens on it. You still need the rest of the business, such as customer service and sales, and what's happening outside: what people search for, who shows up instead of you, and what competitors do better.
 
 | Data from inside | Data from outside |
 |---|---|
@@ -57,7 +57,7 @@ No. The website only shows what happens on it. You still need the rest of the bu
 | Ad spend and return | Which businesses ChatGPT and other AI tools mention |
 | Quotes and sales | What competitors' websites have and yours doesn't |
 
-The gain comes from combining both sides. Here's another made-up case: a repair shop that doesn't have a brakes page yet. Its inside data shows that "oil change" is the most visited page, so the temptation is to invest there. But sales show that brake work brings more profit. And the outside data shows that many people in the city search for "brakes squeaking", and no competitor has a page about it. The decision changes: instead of polishing the most visited page, the shop creates the brakes page.
+The gain comes from combining both sides. Here's another made-up case: a repair shop that doesn't have a brake page yet. Its inside data shows that "oil change" is the most visited page, so the temptation is to invest there. But sales show that brake work brings more profit. And the outside data shows that many people in the city search for "brakes squeaking", and no competitor has a page about it. The decision changes: instead of polishing the most visited page, the shop creates the brake page.
 
 Going by visits alone, it would have invested in the service with the lower profit.
 
@@ -69,7 +69,7 @@ Storing it is half the job. The other half is BI (business intelligence): the da
 
 - **What to do now:** which page to create or fix first.
 - **What to stop doing:** which ad or content costs money or time and brings no leads.
-- **What worked:** how things were before the change and how they are after it.
+- **What worked:** how the numbers looked before and after the change.
 
 That way, each month's decision builds on what you've already learned instead of starting from zero.
 
@@ -77,11 +77,11 @@ That way, each month's decision builds on what you've already learned instead of
 
 Before. SEO is the work that helps your site appear on Google. [Google itself says](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en) that if you're thinking about hiring an SEO, the launch of a new site or a redesign is a good time to do it.
 
-The reason is practical. It's cheaper to choose pages, names and addresses at the beginning than to redo everything once the site is live. The same goes for showing up in answers from AI tools like ChatGPT, which is called GEO. If this is new to you, read about [the difference between SEO and GEO](/en/blog/seo-vs-geo-difference/).
+The reason is practical. It's cheaper to choose the pages, their names and their URLs at the beginning than to redo everything once the site is live. The same goes for showing up in answers from AI tools like ChatGPT, which is called GEO. If this is new to you, read about [the difference between SEO and GEO](/en/blog/seo-vs-geo-difference/).
 
 Two warnings from Google help you choose who to work with:
 
-- **[Nobody can guarantee first place](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en).** Be wary of anyone who promises it.
+- **[Nobody can guarantee the #1 spot on Google](https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=en).** Be wary of anyone who promises it.
 - **Results take time.** It can take [a few weeks](https://developers.google.com/search/docs/basics/get-on-google?hl=en) just for Google to find a new site.
 
 ## What should you ask whoever will build your website?
@@ -103,7 +103,7 @@ On speed, ask for a number. Google recommends that the main content appear [with
 
 ## What should you look at in the first 90 days?
 
-Look at little, but every week. A simple plan:
+Check just a few things, but check them every week. A simple plan:
 
 - **Week 1:** test it yourself. Click to send a message, submit the form and see if the lead was recorded.
 - **Days 8 to 30:** check whether Google found the pages and which searches already show the site.
@@ -114,7 +114,7 @@ Changing one thing at a time is what shows you what worked.
 
 ## When isn't it worth building a website yet?
 
-When you haven't decided what you sell, who you sell to and who will answer the leads. A website brings conversations, and a conversation with no reply becomes a lost customer. Sort that out first.
+When you haven't decided what you sell, who you sell to and who will respond to leads. A website brings conversations, and a conversation with no reply becomes a lost customer. Sort that out first.
 
 If you're wondering whether your business really needs one, read [why Instagram isn't enough](/en/blog/why-your-business-needs-a-website/).
 
@@ -122,14 +122,14 @@ If you're wondering whether your business really needs one, read [why Instagram 
 
 We start with the data, not the color. These are the steps:
 
-1. **We look outside.** What your customers search for, who appears on Google and in AI tools and what those sites have.
+1. **We look outside.** What your customers search for, who appears on Google and in AI tools, and what those sites have.
 2. **We look inside.** What your current site, ads, customer service and sales already show.
 3. **We define the website.** The main action, the pages and what will be measured.
-4. **We launch it with tracking on.** Messages and forms are counted from day one, and the text is ready for Google and AI tools to read.
+4. **We launch it with tracking on.** Clicks to message you and form submissions are counted from day one, and the text is ready for Google and AI tools to read.
 
 The domain, the accounts and the data belong to your company. In most cases, the website is ready in 2 to 4 weeks.
 
-For those who want to decide with data every month, there's our Gold monthly plan. With it, data from inside and outside the business goes into the data lake, which only you and our team can access. BI points to the priority, and a person decides with you what to do and what not to do.
+If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business goes into the data lake, which only you and our team can access. BI points to the priority, and a person decides with you what to do and what not to do.
 
 See our [website service](/en/#website).
 
@@ -153,7 +153,7 @@ Usually not. You can add tracking to your current site and use the data to decid
 
 ### How many visits does a website need?
 
-There's no right number. Ten visits from people looking for your service in your city are usually worth more than a thousand from the curious. Watch the leads.
+There's no right number. Ten visits from people looking for your service in your city are usually worth more than a thousand from people who are just browsing. Watch the leads.
 
 ## Where do you start?
 
