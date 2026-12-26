@@ -17,7 +17,7 @@ Para você saber quatro coisas sem precisar perguntar a ninguém: com quem estam
 
 O desenho mais comum é o funil de vendas: uma tela com colunas, como "primeiro contato", "orçamento enviado" e "negociação". Cada negócio é um cartão que anda de uma coluna para a outra.
 
-O CRM também mostra se o marketing deu resultado. O site e os anúncios mostram quantas pessoas chamaram e de onde vieram; o CRM mostra quem comprou. Com esses dados juntos em um lugar só, o chamado data lake, dá para saber qual canal traz venda, e não só contato. Explicamos isso no guia de [criação de site com medição](/blog/criacao-de-site-o-que-definir-antes/).
+O CRM também mostra se o marketing deu resultado. O site e os anúncios mostram quantas pessoas chamaram e de onde vieram; o CRM mostra quem comprou. Com esses dados juntos em um lugar só, o chamado data lake, dá para saber qual canal traz venda, e não só contato. O BI, que é a análise desses dados, cruza as suas vendas com informações do mercado e ajuda a ver quem é o seu cliente ideal. Aí o vendedor sabe quais empresas procurar primeiro. Explicamos isso no guia de [criação de site com medição](/blog/criacao-de-site-o-que-definir-antes/).
 
 ## Por que tanto sistema CRM acaba abandonado?
 
