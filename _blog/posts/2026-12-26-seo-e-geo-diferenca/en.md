@@ -14,7 +14,7 @@ A made-up example: a dental clinic wants to show up when someone types "dental i
 
 GEO stands for Generative Engine Optimization. Generative engines are the AI tools that write answers. GEO is the set of adjustments that help AI understand your business and give it a reason to cite you.
 
-Take the same clinic. The person opens ChatGPT and asks: "what should I check before getting an implant, and which clinics are in my area?". Instead of ten links, there's a finished answer, with a few names and a few sources. GEO works so that the clinic can be one of those names.
+Take the same clinic. The person opens ChatGPT and asks: "what should I check before getting an implant, and which clinics are in my area?". Instead of ten links, there's a finished answer, with a few names and a few sources. The goal of GEO is for the clinic to be one of those names.
 
 ## What is the difference between SEO and GEO in practice?
 
@@ -28,13 +28,13 @@ The main difference is what the customer sees: with SEO, you compete for a spot 
 | What helps | Fast page, clear title, useful content | Direct information, accurate data and other sites talking about you |
 | How to measure | Position, clicks and leads | How many questions lead the AI to cite you |
 
-Notice how the rows complement each other. A page that answers a question well works for Google to show and for AI to cite.
+Notice how the rows complement each other. A page that answers a question well is one Google can show and AI can cite.
 
 ## Does GEO replace SEO?
 
 No. Google itself treats them as the same work. In its [guide to generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=en), the company says that optimizing for generative AI search is "optimizing for the search experience, and thus still SEO".
 
-People's behavior points the same way. In [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (in Portuguese), a survey by the agency Hedgehog Digital with Opinion Box, 77.8% of AI users in Brazil said they kept using Google. And 94.6% said they do at least one check after AI recommends a product. The survey heard 4,327 people in July and August 2026, and the percentages are in this [summary by Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (in Portuguese).
+People's behavior points the same way. In [State of Search Brasil 2026](https://br.hedgehogdigital.co.uk/ebook-ssb7/) (in Portuguese), a survey by the agency Hedgehog Digital with Opinion Box, 77.8% of AI users in Brazil said they kept using Google. And 94.6% said they do at least one check after AI recommends a product. The survey polled 4,327 people in July and August 2026, and the percentages are in this [summary by Prosperidade Conteúdos](https://www.prosperidadeconteudos.com/state-of-search-brasil-2026-ia-seo-geo/) (in Portuguese).
 
 In our view, the customer's path now looks like this: they ask AI, get a name and go check it. If your business is cited but your website is poor or doesn't show up on Google, you lose the lead at the second step.
 
@@ -77,7 +77,7 @@ AI answers change from one time to the next. So look at the trend over a few mon
 
 ## Where does business intelligence (BI) come in?
 
-Business intelligence, or BI, comes in when a spreadsheet is no longer enough. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. BI brings all of that into one place so you can decide what to do first. That data is stored in a single repository that keeps the history of your website and your market.
+Business intelligence, or BI, comes in when a spreadsheet is no longer enough. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. BI combines all of that so you can decide what to do first. To make that possible, the data is kept in one place, with the history of your website and your market.
 
 An example: one page gets many visits and almost no leads. Another gets few visits, but almost all of them turn into conversations. Looking only at visits, you'd invest in the first one. When you combine the data, you see that the second deserves more attention.
 
@@ -113,7 +113,7 @@ Your website is the place where you control the information about your business,
 
 ### How long does it take to see results?
 
-In general, we assess the effect of each action between 4 and 12 weeks. Technical fixes tend to show up sooner; content and reputation take longer. No one can guarantee a position on Google or a citation in AI answers.
+In general, we assess the effect of each action after 4 to 12 weeks. Technical fixes tend to show up sooner; content and reputation take longer. No one can guarantee a position on Google or a citation in AI answers.
 
 ## Find out who shows up instead of you
 
