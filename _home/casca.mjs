@@ -179,8 +179,9 @@ export function servico(l, chave) {
 export const servicosDaHome = l => textos(l).servicos.itens.map((s, i) => ({ id: s.id, nome: s.nome, ordem: i }));
 
 /** Bloco "Quer isso na sua empresa?" do fim de posts e cases. */
-export function chamada(l, chave, origem) {
-  const c = textos(l), s = servico(l, chave), base = IDIOMAS[l].base, K = c.chamada;
+// destaque (opcional, do meta.json do post): troca nome, título, prazo e link do serviço no quadro
+export function chamada(l, chave, origem, destaque) {
+  const c = textos(l), b = servico(l, chave), s = b && { ...b, ...destaque }, base = IDIOMAS[l].base, K = c.chamada;
   // mesma frase da opção marcada no diagnóstico da home (as opções seguem a ordem das abas)
   const frase = s && c.diagnostico.opcoes[s.ordem]?.frase;
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;

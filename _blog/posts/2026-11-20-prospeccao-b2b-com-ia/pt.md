@@ -46,7 +46,7 @@ A IA olha o que os seus melhores clientes têm em comum, como atividade, porte e
 
 ## Qual ferramenta de prospecção B2B combina com a sua empresa?
 
-Depende de onde estão os seus clientes e de quem vai trabalhar a lista. Para vender a empresas brasileiras, pesa a ferramenta conhecer o CNPJ e o CNAE e já colocar as empresas dentro do seu CRM (o sistema onde você acompanha cada negociação). As opções do mercado cabem em quatro categorias:
+Depende de onde estão os seus clientes e de quem vai trabalhar a lista. Para vender a empresas brasileiras, pesa a ferramenta conhecer o CNPJ e o CNAE e já colocar as empresas dentro do seu [sistema CRM](/blog/sistema-crm-o-que-e-como-escolher/), onde você acompanha cada negociação. As opções do mercado cabem em quatro categorias:
 
 | Categoria | Sabe CNPJ e CNAE? | Traz quem decide? | Fica dentro do CRM? | Quem faz o trabalho | Serve bem para |
 |---|---|---|---|---|---|

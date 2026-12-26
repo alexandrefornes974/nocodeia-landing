@@ -183,7 +183,7 @@ ${m.image ? `<figure class="capa"><img src="${imagem}" alt="${esc(v.image_alt ||
 <div class="conteudo">
 ${html}
 </div>
-${chamada(l, m.service, 'blog')}
+${chamada(l, m.service, 'blog', m.chamada?.[l])}
 <div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${l === 'pt' ? `<a href="/sobre/">${L.autor}</a>` : L.autor}</strong><br>${L.autorBio}</p></div>
 </article></div>`;
   return {
