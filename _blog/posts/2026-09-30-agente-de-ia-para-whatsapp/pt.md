@@ -41,7 +41,7 @@ São a IA nativa do WhatsApp Business, as ferramentas no-code e o agente program
 
 **Ferramentas no-code**, como o n8n (ferramenta de automação visual), são um bom começo: dá para montar um agente que responde e registra pedidos numa planilha sem escrever código. O limite aparece quando as regras ficam complexas, quando é preciso ligar muitos sistemas ou quando o volume de conversas cresce e, nos planos cobrados por execução, o custo sobe junto.
 
-**O agente programado sob medida** é escrito em código para o seu negócio. Ele conversa com qualquer sistema que tenha uma forma de integração, segue as suas regras, inclusive as exceções, guarda o histórico de cada cliente e deixa os dados sob o controle da sua empresa. Faz tudo o que os outros dois fazem e vai além, e é o que a Nocodeia faz: [agentes de IA sob medida](/#servicos), entregues em semanas.
+**O agente programado sob medida** é escrito em código para o seu negócio. Ele conversa com qualquer sistema que tenha uma forma de integração, segue as suas regras, inclusive as exceções, guarda o histórico de cada cliente e deixa os dados sob o controle da sua empresa. Faz tudo o que os outros dois fazem e vai além, e é o que a Nocodeia faz: [agentes de IA para empresas](/agente-de-ia/), entregues em semanas.
 
 ## Quais tarefas do atendimento dá para entregar a um agente de IA?
 
