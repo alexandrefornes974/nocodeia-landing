@@ -12,5 +12,17 @@
     "title": "Criação de site: o que definir antes para trazer clientes",
     "description": "Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.",
     "image_alt": "Ilustração de dois sites iguais: um com o resultado em branco e outro mostrando 20 contatos por canal"
+  },
+  "en": {
+    "slug": "what-to-decide-before-building-a-website",
+    "title": "What to Decide Before You Build a Business Website",
+    "description": "A business website with no tracking is just a business card. See what to decide first, how to combine inside and market data, and what to ask the agency.",
+    "image_alt": "Illustration of two identical websites: one with no results shown and one showing 20 leads by channel"
+  },
+  "es": {
+    "slug": "creacion-de-paginas-web-que-definir-antes",
+    "title": "Creación de páginas web: qué definir antes para vender",
+    "description": "Una página web sin medición es solo una tarjeta de presentación. Mira qué definir antes, cómo cruzar datos y qué preguntarle a la agencia.",
+    "image_alt": "Ilustración de dos sitios iguales: uno sin resultados y otro que muestra 20 contactos por canal"
   }
 }
