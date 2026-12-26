@@ -1,6 +1,6 @@
 # Cuánto cuesta anunciarse en Google y cómo gastar menos
 
-Anunciarse en Google no tiene precio fijo ni mensualidad: tú defines el presupuesto y, en la búsqueda, sueles pagar por clic. En una muestra de servicios comunes en Brasil, la oferta (o puja) para aparecer arriba fue de unos US$0,30 a US$14. Lo que decide si sale caro es cuántos clics se convierten en clientes.
+Anunciarse en Google no tiene precio fijo ni mensualidad: tú defines el presupuesto y, en la búsqueda, sueles pagar por clic. En una muestra de servicios comunes en Brasil, la oferta (o puja) para aparecer arriba fue de unos US$0.30 a US$14. Lo que decide si sale caro es cuántos clics se convierten en clientes.
 
 Esta guía muestra esos valores, hace la cuenta con un ejemplo y explica cómo usar los datos para gastar menos sin desaparecer de la búsqueda.
 
@@ -10,14 +10,14 @@ Varía mucho de un servicio a otro, porque cada clic se disputa en una subasta. 
 
 | Búsqueda | Oferta para la parte superior de la página |
 |---|---|
-| Instalación de aire acondicionado | US$0,34 a US$1,42 |
-| Clínica veterinaria | US$0,37 a US$1,54 |
-| Muebles a medida | US$0,29 a US$2,18 |
-| Electricista | US$0,46 a US$1,65 |
-| Dentista | US$0,52 a US$2,43 |
-| Implante dental | US$0,46 a US$2,44 |
-| Abogado laboral | US$1,55 a US$3,65 |
-| Destape de cañerías | US$1,70 a US$13,79 |
+| Instalación de aire acondicionado | US$0.34 a US$1.42 |
+| Clínica veterinaria | US$0.37 a US$1.54 |
+| Muebles a medida | US$0.29 a US$2.18 |
+| Electricista | US$0.46 a US$1.65 |
+| Dentista | US$0.52 a US$2.43 |
+| Implante dental | US$0.46 a US$2.44 |
+| Abogado laboral | US$1.55 a US$3.65 |
+| Destape de cañerías | US$1.70 a US$13.79 |
 
 *Rango bajo y alto de la oferta para la parte superior de la página, todo Brasil. Consulta nuestra del 24/12/2026. En tu país los precios pueden ser muy distintos: usa la tabla para ver cuánto varían entre servicios y consulta tus propias búsquedas en el Planificador.*
 
@@ -25,7 +25,7 @@ La oferta tampoco es el precio final. Según la [Ayuda de Google Ads](https://su
 
 ## ¿Cuál es el presupuesto mínimo para Google Ads?
 
-La página de costos de Google no menciona un gasto mínimo. Eliges un presupuesto diario promedio, y Google garantiza un tope: en el mes, no pagas más de 30,4 veces ese valor.
+La página de costos de Google no menciona un gasto mínimo. Eliges un presupuesto diario promedio, y Google garantiza un tope: en el mes, no pagas más de 30.4 veces ese valor.
 
 Con US$30 por día, el tope es de US$912 al mes. En un día de mucho movimiento, el gasto puede llegar al doble, es decir, US$60, pero el tope del mes sigue valiendo.
 
@@ -39,7 +39,7 @@ En algunos países, Google suma un cargo al costo de los anuncios. En la [págin
 - **Reino Unido:** 2%.
 - **Francia e Italia:** 3% desde el 1 de enero de 2027.
 
-En nuestra consulta del 24/12/2026, México, Argentina, Colombia y Chile no aparecían en esa lista. Brasil funciona de otra forma: desde el 1 de enero de 2027, las cuentas facturadas allí en reales pagan un [ajuste de precios del 2,9%](https://support.google.com/google-ads/answer/18857390?hl=es-419). Los impuestos locales van aparte. Revisa la página de Google antes de definir tu presupuesto, porque estos porcentajes cambian.
+En nuestra consulta del 24/12/2026, México, Argentina, Colombia y Chile no aparecían en esa lista. Brasil funciona de otra forma: desde el 1 de enero de 2027, las cuentas facturadas allí en reales pagan un [ajuste de precios del 2.9%](https://support.google.com/google-ads/answer/18857390?hl=es-419). Los impuestos locales van aparte. Revisa la página de Google antes de definir tu presupuesto, porque estos porcentajes cambian.
 
 ## ¿Cómo calcular si el anuncio vale la pena?
 
@@ -47,7 +47,7 @@ Divide lo que gastaste entre el número de clientes que llegaron por el anuncio.
 
 | Etapa | Cuenta | Resultado |
 |---|---|---|
-| Presupuesto del mes | US$30 por día × 30,4 | US$912 |
+| Presupuesto del mes | US$30 por día × 30.4 | US$912 |
 | Clics, a US$6 cada uno | 912 ÷ 6 | 152 |
 | Contactos, si escriben 5 de cada 100 | 152 × 5% | cerca de 8 |
 | Clientes, si contrata la mitad | 8 ÷ 2 | 4 |
