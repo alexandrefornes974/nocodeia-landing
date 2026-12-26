@@ -65,7 +65,7 @@ Solo por las visitas, habría invertido en el servicio que deja menos ganancia.
 
 En un solo lugar. Piensa en un gran repositorio digital que recibe los datos de adentro y de afuera y guarda el historial. Sin eso, cada herramienta muestra una parte, y el detalle se pierde con el tiempo: la versión gratuita de Google Analytics guarda los datos detallados durante [14 meses como máximo](https://support.google.com/analytics/answer/7667196?hl=es-419).
 
-Guardar es la mitad del trabajo. La otra mitad es el BI (business intelligence, o inteligencia de negocio): el panel que lee ese repositorio y responde lo que le interesa al dueño:
+Guardar es la mitad del trabajo. La otra mitad es el BI (business intelligence, o inteligencia de negocios): el panel que lee ese repositorio y responde lo que le interesa al dueño:
 
 - **Qué hacer ahora:** qué página crear o corregir primero.
 - **Qué dejar de hacer:** qué anuncio o contenido cuesta dinero o tiempo y no trae contactos.
@@ -129,7 +129,7 @@ Empezamos por los datos, no por el color. Estos son los pasos:
 
 El dominio, las cuentas y los datos son de tu empresa. En la mayoría de los casos, el sitio está listo en 2 a 4 semanas.
 
-Para quien quiere decidir con datos todos los meses, existe el plan mensual Oro. En él, los datos de adentro y de afuera van a ese repositorio, con acceso solo tuyo y de nuestro equipo. El BI señala la prioridad, y una persona decide contigo qué hacer y qué no hacer.
+Para quien quiere decidir con datos todos los meses, existe el plan mensual Oro. En él, los datos de adentro y de afuera van a un solo lugar, con historial y acceso solo tuyo y de nuestro equipo. El BI señala la prioridad, y una persona decide contigo qué hacer y qué no hacer.
 
 Conoce el servicio de [creación de sitios web](/es/#sitio-web).
 

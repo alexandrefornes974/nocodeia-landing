@@ -129,7 +129,7 @@ Começamos pelos dados, não pela cor. O caminho é este:
 
 O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.
 
-Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora vão para esse repositório, com acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
+Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora ficam em um só lugar, com histórico e acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
 
 Veja o serviço de [criação de sites](/#site) ou navegue pelos [modelos de site](/modelos/) para ter uma ideia.
 
