@@ -36,7 +36,7 @@ Si solo tienes una hora esta semana, haz los pasos 1 a 3.
 
 Según Google, tres factores pesan más: relevancia, distancia y popularidad.
 
-- **Relevancia:** qué tanto coincide tu perfil con la búsqueda. Una categoría y unos servicios bien completados ayudan.
+- **Relevancia:** qué tanto coincide tu perfil con la búsqueda. Ayuda tener bien completados la categoría y los servicios en el perfil.
 - **Distancia:** qué tan cerca estás de quien busca. Este factor no lo controlas.
 - **Popularidad:** qué tan conocida es tu empresa. Aquí entran las reseñas y las respuestas.
 

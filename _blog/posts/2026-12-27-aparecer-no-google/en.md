@@ -51,7 +51,7 @@ It's almost always one of these causes:
 | It doesn't show up even by name | Profile not created, not verified or very new | Verify the profile and wait |
 | It shows up by name, but not by service | Wrong category, or a service that isn't written anywhere | Fix the category and create the service page |
 | It only shows up near your location | The effect of distance | Strengthen your website and reviews |
-| The website doesn't show up | Google hasn't stored the pages yet, or the website blocks its crawler | Check Search Console |
+| The website doesn't show up | Google hasn't indexed the pages yet, or the website blocks its crawler | Check Search Console |
 
 For a quick test of your website, type `site:` and your address in the search box with no space, as in `site:yourbusiness.com`. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=en) explains that if results come up, your website is in the index, which is Google's catalog of pages.
 
@@ -72,7 +72,7 @@ It shows you what to do first. The seven steps apply to any business, but the pr
 
 On its own, each side tells only half the story. So we bring everything together in a single repository where data is stored with its history. BI, short for business intelligence, runs on top of it: it cross-checks the information and shows what could bring in more leads.
 
-A made-up example: an appliance repair shop wants to rebuild its whole website. The shop's own data shows that the fridge page gets many visits, but almost no one gets in touch. Market data shows strong demand for washing machine repair, and the business doesn't show up at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
+A made-up example: an appliance repair shop wants to rebuild its whole website. The shop's own data shows that the fridge page gets many visits, but almost no one gets in touch. Market data shows strong demand for washing machine repair, but the business doesn't show up for it at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
 
 At Nocodeia, the work follows a cycle: the assessment shows where the business stands, BI analyzes thousands of data points every night and points to the priority, and the client follows the results on their own dashboard. Those results go back into BI and guide the next decision.
 
@@ -88,7 +88,7 @@ Create and verify a Google Business Profile, fill in the details and ask real cu
 
 ### How do I get to the top of Google Search?
 
-No one can guarantee that spot, not even by paying. A complete profile, good reviews and pages that answer the search better improve your chances. Only ads appear through payment, and they carry the "Sponsored" label.
+No one can guarantee that spot, not even by paying. A complete profile, good reviews and pages that answer the search better improve your chances. Only ads can be bought, and they carry the "Sponsored" label.
 
 ### Do I need a website to show up on Google?
 
