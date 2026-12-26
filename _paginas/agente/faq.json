@@ -1,0 +1,11 @@
+[
+ ["Quanto custa um agente de IA para a minha empresa?", "Depende dos canais, dos sistemas ligados a ele e do volume de conversas. O diagnóstico é grátis, e você sai dele com o preço fechado: o que é pago uma vez fica separado do que é mensal."],
+ ["Em quanto tempo o agente fica pronto?", "Na maioria dos casos, em 2 a 4 semanas. Começamos por um canal e pelas perguntas que mais se repetem, para você ver funcionando logo."],
+ ["O agente de IA funciona no número de WhatsApp que eu já uso?", "Na maioria das vezes, sim, pela API oficial do WhatsApp. No diagnóstico, conferimos o seu número e o seu ramo, porque a Meta tem regras para alguns produtos. Se não der, o agente atende pelo site e pelo Instagram."],
+ ["Qual é a diferença entre chatbot e agente de IA?", "O chatbot comum segue botões e um roteiro fixo. O agente de IA entende o que o cliente escreve, consulta as informações da empresa e faz tarefas, como agendar ou registrar um pedido."],
+ ["E se a IA responder errado?", "Nenhuma IA acerta sempre. Por isso, o agente é configurado para usar só o que você aprovou e chamar uma pessoa quando não encontra a resposta. Também testamos antes de colocar no ar, guardamos as conversas e corrigimos o que aparecer."],
+ ["O cliente sabe que está falando com uma IA?", "Deve saber. Recomendamos que o agente se apresente como IA no começo da conversa e deixe sempre à vista o caminho para falar com uma pessoa."],
+ ["O agente de IA substitui a minha equipe?", "Ele substitui a parte repetitiva do trabalho. As pessoas cuidam do que pede conversa, como negociação, reclamação e casos fora do comum."],
+ ["Como ficam os dados dos meus clientes e a LGPD?", "O agente pede só o que precisa para atender. No projeto, definimos onde as conversas ficam guardadas, por quanto tempo e quem pode ver. As contas e os dados são da sua empresa."],
+ ["Ele se conecta ao sistema que eu já uso?", "Na maioria das vezes, sim. Antes de fechar o preço, conferimos se dá para ligar o agente à sua agenda, ao seu CRM, ao estoque ou à planilha."]
+]

@@ -64,6 +64,7 @@ servicos:
     - id: ia-no-atendimento
       nome: IA no atendimento
       titulo: IA que atende seus clientes no site, WhatsApp, Instagram ou Telegram
+      pagina: /agente-de-ia/
       entregas:
         - Responde dúvidas, consulta catálogo e preço, calcula frete e agenda horários.
         - Capta nome e WhatsApp e passa o cliente pronto para a sua equipe.
