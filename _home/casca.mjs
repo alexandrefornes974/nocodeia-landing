@@ -34,6 +34,9 @@ const lerYml = f => (cache[f] ??= YAML.parse(readFileSync(join(AQUI, 'conteudo',
 export const empresa = () => lerYml('empresa.yml');
 export const textos = l => lerYml(`${l}.yml`);
 
+// Título da aba e do Google: a marca só entra quando o total cabe em 60 caracteres (o Google corta o resto).
+export const comMarca = t => (t.length + 11 <= 60 ? `${t} | Nocodeia` : t);
+
 // CSS sem comentários e sem quebras, para ir inline no <head>.
 export const cssArquivo = nome => readFileSync(join(AQUI, nome), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').trim();
 
@@ -67,18 +70,38 @@ export const gtmNoscript = () => '';
 
 // Tudo o que a Nocodeia faz, em 3 grupos (menu da home e das páginas internas, só em português).
 // Serviço que ganhar página própria troca a âncora da home pelo endereço dela aqui, e o menu todo acompanha.
-export const SOLUCOES = [
-  ['Ser encontrado', 'SEO, anúncios, site, blog, posts e vídeos', [
-    ['Agência de SEO e GEO', '/agencia-de-seo-e-geo/'], ['Google Ads e Meta Ads', '/#anuncios'], ['Criação de sites', '/#site'],
-    ['Blog com IA', '/#blog'], ['Carrossel com IA', '/#carrossel'], ['Vídeos e clones com IA', '/#video']]],
-  ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
-    ['Agente de IA para WhatsApp', '/#ia-no-atendimento'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
-  ['Reduzir custos', 'Automação, sistemas e dados', [
-    ['Automação de processos', '/automacao-de-processos/'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
-];
-/** Grupos de soluções; naHome tira a barra das âncoras para não recarregar a página. */
-export const gruposSolucoes = (naHome = false) => SOLUCOES.map(([g, r, itens]) =>
-  `<details><summary>${esc(g)}<small>${esc(r)}</small></summary>${itens.map(([t, h]) => `<a href="${naHome ? h.replace(/^\/#/, '#') : h}">${esc(t)}</a>`).join('')}</details>`).join('');
+export const SOLUCOES = {
+  pt: [
+    ['Ser encontrado', 'SEO, anúncios, site, blog, posts e vídeos', [
+      ['Agência de SEO e GEO', '/agencia-de-seo-e-geo/'], ['Google Ads e Meta Ads', '/#anuncios'], ['Criação de sites', '/#site'],
+      ['Blog com IA', '/#blog'], ['Carrossel com IA', '/#carrossel'], ['Vídeos e clones com IA', '/#video']]],
+    ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
+      ['Agente de IA para WhatsApp', '/#ia-no-atendimento'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
+    ['Reduzir custos', 'Automação, sistemas e dados', [
+      ['Automação de processos', '/automacao-de-processos/'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
+  ],
+  en: [
+    ['Get found', 'SEO, ads, website, blog, posts and videos', [
+      ['SEO and GEO agency', '/en/seo-geo-agency/'], ['Google Ads and Meta Ads', '/en/#anuncios'], ['Website design', '/en/#website'],
+      ['AI blog', '/en/#blog'], ['AI carousels', '/en/#carrossel'], ['AI videos and clones', '/en/#video']]],
+    ['Sell and serve', 'AI agent, CRM, prospecting and calendar', [
+      ['AI agent for WhatsApp', '/en/#ai-customer-service'], ['CRM', '/en/#crm'], ['B2B prospecting', '/en/#clientes-novos'], ['Calendar and reminders', '/en/#agenda']]],
+    ['Cut costs', 'Automation, systems and data', [
+      ['Process automation', '/en/#automation'], ['Custom systems', '/en/#systems-and-products'], ['Results dashboard (BI)', '/en/#bi']]],
+  ],
+  es: [
+    ['Ser encontrado', 'SEO, anuncios, sitio, blog, posts y videos', [
+      ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Google Ads y Meta Ads', '/es/#anuncios'], ['Creación de sitios web', '/es/#sitio-web'],
+      ['Blog con IA', '/es/#blog'], ['Carruseles con IA', '/es/#carrossel'], ['Videos y clones con IA', '/es/#video']]],
+    ['Vender y atender', 'Agente de IA, CRM, prospección y agenda', [
+      ['Agente de IA para WhatsApp', '/es/#ia-en-la-atencion'], ['CRM', '/es/#crm'], ['Prospección B2B', '/es/#clientes-novos'], ['Agenda y recordatorios', '/es/#agenda']]],
+    ['Reducir costos', 'Automatización, sistemas y datos', [
+      ['Automatización de procesos', '/es/#automatizacion'], ['Sistemas a medida', '/es/#sistemas-y-productos'], ['Panel de resultados (BI)', '/es/#bi']]],
+  ],
+};
+/** Grupos de soluções; naHome tira o caminho das âncoras para não recarregar a página. */
+export const gruposSolucoes = (naHome = false, l = 'pt') => SOLUCOES[l].map(([g, r, itens]) =>
+  `<details><summary>${esc(g)}<small>${esc(r)}</small></summary>${itens.map(([t, h]) => `<a href="${naHome ? h.replace(/^\/(en\/|es\/)?#/, '#') : h}">${esc(t)}</a>`).join('')}</details>`).join('');
 
 const PULAR = { pt: 'Pular para o conteúdo', en: 'Skip to content', es: 'Saltar al contenido' };
 const RODAPE = { pt: 'Rodapé', en: 'Footer', es: 'Pie de página' };
@@ -92,24 +115,16 @@ export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
 export function topo(l, { idiomas, naHome = false, atual = null }) {
   const c = textos(l), emp = empresa(), base = IDIOMAS[l].base;
   const ancora = id => (naHome ? `#${id}` : `${base}/#${id}`);
-  const pt = l === 'pt';
-  const itens = pt ? [
-    [urlAgencia(l), c.menu.agencia, 'agencia'], [urlCasos(l), c.menu.casos, 'casos'], ['/modelos/', c.menu.modelos, 'modelos'],
-    [c.rodape.blog_url, c.menu.blog, 'blog'], ['/sobre/', 'Sobre', 'sobre'],
-  ] : [
-    [ancora('o-que-fazemos'), c.menu.o_que_fazemos, null],
-    ...(c.menu.agencia ? [[urlAgencia(l), c.menu.agencia, 'agencia']] : []),
-    [naHome ? '#casos' : urlCasos(l), c.menu.casos, 'casos'],
-    // Modelos de site: só em português (a galeria /modelos/ não tem versão em inglês nem em espanhol)
+  const itens = [
+    [urlAgencia(l), c.menu.agencia, 'agencia'], [urlCasos(l), c.menu.casos, 'casos'],
+    // Modelos e Sobre: só em português
     ...(c.menu.modelos ? [['/modelos/', c.menu.modelos, 'modelos']] : []),
-    [ancora('para-quem'), c.menu.para_quem, null],
-    [ancora('como-funciona'), c.menu.como_funciona, null],
-    [ancora('duvidas'), c.menu.duvidas, null],
     [c.rodape.blog_url, c.menu.blog, 'blog'],
+    [l === 'pt' ? '/sobre/' : `${base}/#sobre`, { pt: 'Sobre', en: 'About', es: 'Nosotros' }[l], 'sobre'],
   ];
   const marca = k => (k && k === atual ? ' aria-current="page"' : '');
-  const lista = (pt ? `<li><details class="sol"><summary>${esc(c.menu.o_que_fazemos)}</summary><div class="mega">${SOLUCOES.map(([g, , s]) => `<div><b>${esc(g)}</b>${s.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join('')}</div>`).join('')}</div></details></li>` : '') + itens.map(([h, t, k]) => `<li><a href="${h}"${marca(k)}>${esc(t)}</a></li>`).join('');
-  const painel = (pt ? gruposSolucoes() : '') + [...itens.filter(i => !pt || i[2] !== 'agencia'), ...(pt ? [[ancora('como-funciona'), c.menu.como_funciona, null], [ancora('duvidas'), 'Perguntas frequentes', null]] : [])].map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(k === 'agencia' ? c.menu.agencia_nome || t : t)}</a>`).join('');
+  const lista = `<li><details class="sol"><summary>${esc(c.menu.o_que_fazemos)}</summary><div class="mega">${SOLUCOES[l].map(([g, , s]) => `<div><b>${esc(g)}</b>${s.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join('')}</div>`).join('')}</div></details></li>` + itens.map(([h, t, k]) => `<li><a href="${h}"${marca(k)}>${esc(t)}</a></li>`).join('');
+  const painel = gruposSolucoes(false, l) + [...itens.filter(i => i[2] !== 'agencia'), [ancora('como-funciona'), c.menu.como_funciona, null], [ancora('duvidas'), l === 'pt' ? 'Perguntas frequentes' : c.menu.duvidas, null]].map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(k === 'agencia' ? c.menu.agencia_nome || t : t)}</a>`).join('');
   const seletor = Object.entries(IDIOMAS).map(([k, I]) =>
     `<a href="${idiomas[k] || `${I.base}/`}" hreflang="${I.html}" lang="${I.html}"${k === l ? ' aria-current="page"' : ''} title="${I.rotulo}">${k.toUpperCase()}</a>`).join('');
   const inicio = `${base}/`;

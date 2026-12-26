@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync, rmSync
 import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Marked } from 'marked';
-import { pagina, servico, servicosDaHome, servicosConhecidos, chamada, empresa, IDIOMAS as CASCA_IDIOMAS } from '../_home/casca.mjs';
+import { comMarca, pagina, servico, servicosDaHome, servicosConhecidos, chamada, empresa, IDIOMAS as CASCA_IDIOMAS } from '../_home/casca.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const SITE = join(AQUI, '..');
@@ -15,8 +15,8 @@ const SO_CONFERIR = process.argv.includes('--check');
 const IDIOMAS = {
   pt: {
     base: '', html: 'pt-BR', og: 'pt_BR', locale: 'pt-BR',
-    blog: 'Blog', blogTitulo: 'Blog da Nocodeia',
-    blogDescricao: 'Automação, agentes de IA, no-code e sites que o Google e a IA recomendam — explicado sem jargão, com exemplos do dia a dia de empresa.',
+    blog: 'Blog', blogTitulo: 'Blog da Nocodeia', blogAba: 'Blog de IA, SEO e automação para PMEs | Nocodeia',
+    blogDescricao: 'Automação, agentes de IA, no-code e sites preparados para o Google e a IA: tudo explicado sem jargão, com exemplos do dia a dia de empresa.',
     inicio: 'Início', casos: 'Casos', leitura: 'min de leitura', por: 'Por',
     atualizado: 'Atualizado em', voltar: '← Todos os posts', semPosts: 'Os primeiros posts chegam em breve.',
     faq: ['perguntas frequentes', 'faq'],
@@ -26,8 +26,8 @@ const IDIOMAS = {
   },
   en: {
     base: '/en', html: 'en', og: 'en_US', locale: 'en-US',
-    blog: 'Blog', blogTitulo: 'Nocodeia Blog',
-    blogDescricao: 'Automation, AI agents, no-code and websites Google and AI recommend — explained without jargon, with real business examples.',
+    blog: 'Blog', blogTitulo: 'Nocodeia Blog', blogAba: 'AI, SEO and Automation Blog for SMBs | Nocodeia',
+    blogDescricao: 'Automation, AI agents, no-code and websites ready for Google and AI, explained without jargon, with real business examples.',
     inicio: 'Home', casos: 'Cases', leitura: 'min read', por: 'By',
     atualizado: 'Updated', voltar: '← All posts', semPosts: 'The first posts are coming soon.',
     faq: ['frequently asked questions', 'faq'],
@@ -37,8 +37,8 @@ const IDIOMAS = {
   },
   es: {
     base: '/es', html: 'es', og: 'es_ES', locale: 'es-ES',
-    blog: 'Blog', blogTitulo: 'Blog de Nocodeia',
-    blogDescricao: 'Automatización, agentes de IA, no-code y sitios que Google y la IA recomiendan — explicado sin jerga, con ejemplos reales de empresa.',
+    blog: 'Blog', blogTitulo: 'Blog de Nocodeia', blogAba: 'Blog de IA, SEO y automatización para pymes | Nocodeia',
+    blogDescricao: 'Automatización, agentes de IA, no-code y sitios preparados para Google y la IA: todo explicado sin jerga, con ejemplos reales de empresa.',
     inicio: 'Inicio', casos: 'Casos', leitura: 'min de lectura', por: 'Por',
     atualizado: 'Actualizado el', voltar: '← Todos los posts', semPosts: 'Los primeros posts llegan pronto.',
     faq: ['preguntas frecuentes', 'faq'],
@@ -187,7 +187,7 @@ ${chamada(l, m.service, 'blog')}
 <div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${l === 'pt' ? `<a href="/sobre/">${L.autor}</a>` : L.autor}</strong><br>${L.autorBio}</p></div>
 </article></div>`;
   return {
-    html: pagina({ l, titulo: `${v.title} | Nocodeia`, descricao: v.description, canonico, alternativos, idiomas: seletorIdiomas(alternativos), imagem, tipoOg: 'article', ld, corpo, atual: 'blog' }),
+    html: pagina({ l, titulo: comMarca(v.title), descricao: v.description, canonico, alternativos, idiomas: seletorIdiomas(alternativos), imagem, tipoOg: 'article', ld, corpo, atual: 'blog' }),
     canonico, imagem
   };
 }
@@ -221,7 +221,7 @@ function paginaIndice(posts, l) {
     .concat(servicosDaHome(l).filter(s => contagem[s.id]).map(s => `<button type="button" data-cat="${s.id}" aria-pressed="false">${esc(s.nome)}<span>${contagem[s.id]}</span></button>`)).join('');
   const ld = {
     '@context': 'https://schema.org', '@type': 'Blog', '@id': `${BASE_URL}${urlBlog(l)}#blog`, name: L.blogTitulo, description: L.blogDescricao,
-    inLanguage: L.html, url: `${BASE_URL}${urlBlog(l)}`, publisher: { '@id': `${BASE_URL}/#empresa` },
+    inLanguage: L.html, url: `${BASE_URL}${urlBlog(l)}`, publisher: { '@type': 'Organization', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` },
     blogPost: meus.map(p => ({ '@type': 'BlogPosting', headline: p.versoes[l].title, url: `${BASE_URL}${urlPost(l, p.versoes[l].slug)}`, datePublished: p.meta.date }))
   };
   const corpo = `<div class="wrap">
@@ -232,13 +232,13 @@ ${cartoes}
 </div>` : `<p class="cabeca">${L.semPosts}</p>`}
 </div>`;
   const primeira = meus[0] ? `<link rel="preload" as="image" href="${capaDe(meus[0], meus[0].versoes[l])}" fetchpriority="high">\n` : '';
-  return pagina({ l, titulo: `${L.blogTitulo} | Nocodeia`, descricao: L.blogDescricao, canonico: urlBlog(l), alternativos, idiomas: alternativos, imagem: '/assets/og-image.png', tipoOg: 'website', ld, corpo, atual: 'blog', scriptExtra: SCRIPT_FILTRO, preload: primeira });
+  return pagina({ l, titulo: L.blogAba, descricao: L.blogDescricao, canonico: urlBlog(l), alternativos, idiomas: alternativos, imagem: '/assets/og-image.png', tipoOg: 'website', ld, corpo, atual: 'blog', scriptExtra: SCRIPT_FILTRO, preload: primeira });
 }
 
 // ---------- sitemap e llms.txt ----------
 // Páginas estáticas escritas à mão: [caminho, data da última alteração]. Atualize a data quando a página mudar.
 // A calculadora e a 404 são geradas por _paginas/build.mjs (a 404 não entra no sitemap).
-const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/sistema-sob-medida/', '2026-12-26'], ['/sobre/', '2026-12-26'], ['/automacao-de-processos/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-26'], ['/en/seo-geo-agency/', '2026-12-24'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
+const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/sistema-sob-medida/', '2026-12-26'], ['/sobre/', '2026-12-26'], ['/automacao-de-processos/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-26'], ['/en/seo-geo-agency/', '2026-12-26'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
 
 function sitemap(posts) {
   const hoje = new Date().toISOString().slice(0, 10);

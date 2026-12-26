@@ -61,7 +61,7 @@ Build the agent with a small, clear scope. An AI agent, here, is an assistant th
 4. **Handoff to a person:** decide when the agent calls your team and how it passes along a summary of the conversation.
 5. **Chat position:** put the chat where the question comes up, like the product page or the pricing page.
 
-If you would rather not build it yourself, Nocodeia builds [custom AI agents](/en/#servicos), programmed for your case. The costs of a project like this split into build, AI model, hosting and maintenance. At Nocodeia, price and deadline come out fixed from the free 45-minute diagnosis.
+If you would rather not build it yourself, Nocodeia builds [custom AI agents](/en/#servicos), programmed for your case. The costs of a project like this split into build, AI model, hosting and maintenance. At Nocodeia, price and deadline come out fixed from the free 45-minute assessment.
 
 ## How do you train the agent in the website chat before opening WhatsApp?
 
@@ -124,4 +124,4 @@ Run real conversations, test hard questions and log every mistake. Fix the infor
 
 ## Next step
 
-If you want help designing this path, the [free 45-minute diagnosis](/en/#vaga) looks at your support with you and tells you honestly whether an agent is worth it. Book your diagnosis.
+If you want help designing this path, the [free 45-minute assessment](/en/#vaga) looks at your support with you and tells you honestly whether an agent is worth it. Book your assessment.
