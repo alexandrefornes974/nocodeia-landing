@@ -56,7 +56,7 @@ Abre el código de la página y busca una frase que aparece en pantalla. Paso a 
 1. Abre una página de tu sitio en Chrome, haz clic derecho en un espacio vacío y elige "Ver el código fuente de la página" (o presiona Ctrl+U).
 2. Presiona Ctrl+F y busca una frase que aparece en pantalla, como el nombre de un servicio. ¿La encontraste? El texto va listo en el código. ¿No la encontraste, o solo ves líneas de programa y casi nada de texto? El texto se arma en el navegador.
 3. Repite con la dirección, el teléfono y los precios. Si no aparecen, vuelve a la página e intenta seleccionar ese texto con el mouse. Si no se puede seleccionar, está dentro de una imagen.
-4. Para ver lo que ve Google, usa la herramienta de inspección de URLs de Google Search Console, la herramienta gratuita de Google para dueños de sitios. Haz clic en "Probar URL publicada" y después en "Ver página probada". Te muestra el código que recibió Google y una captura de la página armada.
+4. Para ver lo que ve Google, usa la herramienta de inspección de URL de Google Search Console, la herramienta gratuita de Google para dueños de sitios. Haz clic en "Probar URL publicada" y después en "Ver página probada". Te muestra el código que recibió Google y una captura de la página armada.
 
 Cómo leer el resultado: el paso 2 muestra lo que recibe un robot que no ejecuta JavaScript, que era el caso de los robots de IA en el estudio citado arriba. El paso 4 muestra lo que ve Google después de armar la página. Si Google ve el texto y el código fuente no lo tiene, Google puede indexar la página, pero los robots de IA pueden quedarse sin el contenido. Es la misma prueba que hacemos en el sitio de Nocodeia.
 
@@ -86,11 +86,11 @@ Hay constructores con plan gratuito. Revisa en la página oficial qué incluye e
 
 ### ¿Por qué mi página web no aparece en Google?
 
-Tres causas comunes: el sitio todavía no está indexado, el texto se arma en el navegador o está en una imagen, o el robots.txt (el archivo que dice qué robots pueden entrar al sitio) bloquea al robot. Empieza por la herramienta de inspección de URLs de Search Console, que muestra si la página está en Google.
+Tres causas comunes: el sitio todavía no está indexado, el texto se arma en el navegador o está en una imagen, o el robots.txt (el archivo que dice qué robots pueden entrar al sitio) bloquea al robot. Empieza por la herramienta de inspección de URL de Search Console, que muestra si la página está en Google.
 
 ### Mi página de Wix no aparece en Google: ¿qué hago?
 
-Registra el sitio en Google Search Console y usa la inspección de URLs en la página que no aparece. Revisa también que servicios, dirección y teléfono estén escritos como texto, fuera de imágenes. Según Wix, sus sitios ya salen con la página armada en el servidor: empieza por la indexación y el texto.
+Registra el sitio en Google Search Console y usa la inspección de URL en la página que no aparece. Revisa también que servicios, dirección y teléfono estén escritos como texto, fuera de imágenes. Según Wix, sus sitios ya salen con la página armada en el servidor: empieza por la indexación y el texto.
 
 ### ¿Lovable es bueno para crear páginas web?
 

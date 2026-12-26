@@ -17,7 +17,7 @@ Lo obvio habría sido poner un agente de IA en WhatsApp. Pero ese camino estaba 
 
 Porque las reglas de WhatsApp Business prohíben usar la app para vender productos para adultos, y quien no las cumple puede perder la cuenta. La [política comercial de WhatsApp Business](https://www.whatsappbusiness.com/es-la/policy) (consultada en octubre de 2026) incluye los "productos y servicios para adultos" entre los artículos que no se pueden comprar, vender ni promocionar por la app.
 
-Para Amore Totale, automatizar WhatsApp era apostar el número de la tienda. Por eso Nocodeia no adaptó la solución estándar: sacó la venta de WhatsApp y la llevó al propio sitio web, donde la tienda pone las reglas, y dejó Instagram y Facebook solo para resolver dudas y redirigir. Si quieres conocer los caminos habituales, mira nuestra guía sobre [agente de IA para WhatsApp](/es/blog/agente-de-ia-para-whatsapp/).
+Para Amore Totale, automatizar WhatsApp era poner en riesgo el número de la tienda. Por eso Nocodeia no adaptó la solución estándar: sacó la venta de WhatsApp y la llevó al propio sitio web, donde la tienda pone las reglas, y dejó Instagram y Facebook solo para resolver dudas y redirigir. Si quieres conocer los caminos habituales, mira nuestra guía sobre [agente de IA para WhatsApp](/es/blog/agente-de-ia-para-whatsapp/).
 
 ## ¿Cómo atiende y vende Amora?
 
@@ -59,7 +59,7 @@ En los primeros meses de operación:
 - **Atención las 24 horas** en el sitio web, Instagram y Facebook.
 - **WhatsApp fuera de la operación de ventas**, sin exponer el número de la tienda a la política de la app.
 
-Cómo hicimos el cálculo del retorno: dividimos el costo de la implementación entre el ahorro mensual, que es el costo del empleado de atención menos la mensualidad de la operación. Con las cargas laborales estimadas para el Simples Nacional (el régimen tributario simplificado para pequeñas empresas de Brasil), la inversión se paga en poco más de 2 meses. Considerando solo el salario, en unos 4. Los valores en reales brasileños no se divulgan. Si el ahorro se mantiene, la proyección es un retorno de entre un 60% y un 130% sobre la inversión en el primer año.
+Cómo hicimos el cálculo del retorno: dividimos el costo de la implementación entre el ahorro mensual, que es el costo del empleado de atención menos la mensualidad de la operación. Con las cargas laborales estimadas para el Simples Nacional (el régimen tributario simplificado para pequeñas empresas de Brasil), la inversión se paga en poco más de 2 meses. Considerando solo el salario, en unos 4. Los valores en reales brasileños no se divulgan. Si el ahorro se mantiene, la proyección para el primer año es un retorno de entre un 60% y un 130% sobre todo lo invertido: la implementación más las 12 mensualidades.
 
 ¿Quieres hacer el mismo cálculo para tu caso? Mira [cuánto cuesta un agente de IA por conversación](/es/blog/cuanto-cuesta-un-agente-de-ia/).
 

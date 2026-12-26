@@ -47,7 +47,7 @@ For Google Search, you don't need special files or text written just for AI. The
 - **Write in a different way just for AI.**
 - **Force mentions of your business on other sites.** Google warns that seeking inauthentic mentions helps less than it seems.
 
-That guide applies to Google. ChatGPT and Perplexity have their own rules and don't publish all their criteria. So be wary of anyone who guarantees first place in any of them.
+That guide applies to Google. ChatGPT and Perplexity have their own rules and don't publish all their criteria. So be wary of anyone who guarantees the top spot in any of them.
 
 ## Where should a small business start?
 

@@ -90,9 +90,9 @@ On our own website:
 
 At the online store Amore Totale, Amora is an AI agent: an assistant that carries out tasks, not one that only answers. She serves customers on the website 24 hours a day and answers Instagram and Facebook conversations in a single inbox. To reply, she checks the store's catalog, shipping and blog, which means the website's content also works inside social media. Catalog data, like sizes and colors, had to be checked and filled in so she would answer correctly.
 
-That's what we deliver in our [A website that Google and ChatGPT recommend](/en/#website) service:
+Our [website design](/en/#website) service includes:
 
-- a new or redesigned website, with the text ready in the code;
+- a new or redesigned website, with the text already in the page's code;
 - SEO for Google and GEO to get cited by AI tools;
 - a blog written every week by an AI agent, with your approval;
 - Meta Pixel, ad tags and cookie banner installed the right way;
@@ -129,4 +129,4 @@ The old Facebook Pixel is now called the Meta Pixel. Create it in Events Manager
 
 ## Where should you start?
 
-Open your Instagram and check where your bio link goes. If it doesn't lead to a page with your services and contact details, start there. In the free 45-minute consultation, we look at your website with you and you walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).
+Open your Instagram and check where your bio link goes. If it doesn't lead to a page with your services and contact details, start there. In the free 45-minute assessment, we look at your website with you and you walk away with a fixed price and timeline. [Book your free assessment](/en/#vaga).

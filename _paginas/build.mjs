@@ -48,7 +48,7 @@ const CALC = {
   en: {
     url: '/en/whatsapp-cost-calculator/', h1: 'WhatsApp message cost calculator (official API)',
     titulo: 'WhatsApp Message Cost Calculator | Nocodeia',
-    descricao: 'Estimate what Meta charges per message on the official WhatsApp API using its Brazil rates, and see how much a website chat avoids in message fees.',
+    descricao: 'Estimate what Meta charges per message on the official WhatsApp API using its Brazil rates, and see how much a website chat saves you in message fees.',
     volta: ['/en/blog/how-to-create-an-ai-agent-for-whatsapp/', '← Back to the article: how to create an AI agent for WhatsApp'],
     so: 'Any (web browser)', requer: 'Requires JavaScript to recalculate',
   },

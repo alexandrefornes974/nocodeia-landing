@@ -52,7 +52,7 @@ servicos:
       prazo: Live in 2 to 4 weeks.
       exemplo:
         nome: Proacta CRM website
-        texto: Product page with the text ready in the code, so Google and AI tools read it on the first visit, plus a 14-day free trial sign-up with no credit card.
+        texto: Product page with the text already in the page's code, so Google and AI tools read it on the first visit, plus a 14-day free trial sign-up with no credit card.
         link: https://proactacrm.com/
         link_texto: See the website
     - id: ai-customer-service

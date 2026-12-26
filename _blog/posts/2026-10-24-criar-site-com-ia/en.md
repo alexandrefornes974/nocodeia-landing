@@ -6,7 +6,7 @@ You described your business, the builder created the pages and the site looks pr
 
 ## Can you build your business website with AI and show up on Google?
 
-Yes, as long as the text arrives ready in the code the server sends. The builder takes care of the look, fast. The question almost nobody asks is whether the crawler can read what's written.
+Yes, as long as the text arrives already written in the code the server sends. The builder takes care of the look, fast. The question almost nobody asks is whether the crawler can read what's written.
 
 A crawler, here, is the program Google and AI companies use to visit websites and read their content, like an automatic reader. The page's code is the file the server sends when someone opens the website's address.
 
@@ -54,7 +54,7 @@ What about other tools, like Canva or HostGator? We didn't check them. Each one 
 Open the page's code and look for a sentence that appears on screen. Step by step, on a computer:
 
 1. Open a page of your site in Chrome, right-click an empty area and choose "View page source" (or press Ctrl+U).
-2. Press Ctrl+F and search for a sentence that appears on screen, like the name of a service. Found it? The text goes out ready in the code. Didn't find it, or you only see lines of program and almost no text? The text is put together in the browser.
+2. Press Ctrl+F and search for a sentence that appears on screen, like the name of a service. Found it? The text is already in the code. Didn't find it, or you see only lines of code and almost no text? The text is put together in the browser.
 3. Repeat with your address, phone number and prices. If they don't show up, go back to the page and try to select that text with your mouse. If you can't select it, it's inside an image.
 4. To see what Google sees, use the URL Inspection tool in Google Search Console, Google's free tool for website owners. Click "Test live URL" and then "View tested page". It shows the code Google received and a screenshot of the built page.
 
@@ -70,7 +70,7 @@ Fix the cause the test pointed to first. By situation:
 - **Hostinger site created before September 21, 2026:** ask support whether your site already uses server-side rendering.
 - **Text in an image:** rewrite your services, address, phone number, hours and prices as real text. The image stays as support.
 - **Blocked crawlers or a site that isn't on Google:** the step-by-step for robots.txt and Search Console is in the guide on [how to get your business on ChatGPT](/en/blog/how-to-get-my-business-on-chatgpt/).
-- **A builder that won't let you deliver the text ready:** rebuild the main pages (home, services and contact) with the text ready in the code. That's the kind of work our [A website Google and AI recommend](/en/#servicos) service does.
+- **A builder that won't let you deliver the text ready:** rebuild the main pages (home, services and contact) with the text already in the page's code. That's what our [website design](/en/#servicos) service does.
 
 ## When is an AI builder enough, and when should you call someone?
 
@@ -102,4 +102,4 @@ Add the site to Google Search Console, which is free, submit the sitemap (the li
 
 ## Where should you start?
 
-Run the 5-minute test today, on your home page and your services page. If the text doesn't show up in the code, or if you'd rather not handle it yourself, see [how the 45-minute consultation works](/en/#como-funciona) and [book your free consultation](/en/#vaga): we look at your website with you and you walk away with a fixed price and timeline to fix it.
+Run the 5-minute test today, on your home page and your services page. If the text doesn't show up in the code, or if you'd rather not handle it yourself, see [how the 45-minute assessment works](/en/#como-funciona) and [book your free assessment](/en/#vaga): we look at your website with you and you walk away with a fixed price and timeline to fix it.
