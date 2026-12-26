@@ -9,7 +9,7 @@
 //
 // Uso (na pasta site):  node _paginas/build.mjs [--check]
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -181,16 +181,25 @@ for (const l of LS) {
   }));
 }
 
-// ---------- sistema sob medida (só em português) ----------
-{
-  const url = '/sistema-sob-medida/', l = 'pt', nome = 'Sistema sob medida';
-  const titulo = 'Sistema e software sob medida para empresas | Nocodeia';
-  const descricao = 'Criamos o sistema sob medida que tira a sua empresa da planilha: pedidos, metas, ordens de serviço ou portal do cliente. Diagnóstico grátis.';
-  const faq = JSON.parse(readFileSync(join(AQUI, 'sistema', 'faq.json'), 'utf8'));
-  const msg = 'Olá! Vim pela página de sistema sob medida e quero agendar o diagnóstico grátis.';
+// ---------- páginas de serviço (só em português) ----------
+// Cada serviço tem uma pasta em _paginas/ com pt.html e faq.json; o estilo comum fica em sistema/estilo.css.
+const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
+const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
+const SERVICOS = [
+  { pasta: 'sistema', url: '/sistema-sob-medida/', nome: 'Sistema sob medida', titulo: 'Sistema e software sob medida para empresas | Nocodeia',
+    descricao: 'Criamos o sistema sob medida que tira a sua empresa da planilha: pedidos, metas, ordens de serviço ou portal do cliente. Diagnóstico grátis.',
+    outros: ['Software sob medida', 'Software personalizado'], tipo: 'Desenvolvimento de software sob medida' },
+  { pasta: 'automacao', url: '/automacao-de-processos/', nome: 'Automação de processos', titulo: 'Automação de processos para PMEs: menos custo | Nocodeia',
+    descricao: 'Pedido, cobrança e relatório sem copiar e colar. Automatizamos os processos da sua empresa em 1 a 3 semanas, com preço fechado. Diagnóstico grátis.',
+    outros: ['Automação empresarial', 'Integração de sistemas'], tipo: 'Automação de processos e integração de sistemas', script: 'calc.js' },
+];
+for (const S of SERVICOS) {
+  const { url, nome, titulo, descricao, pasta } = S, l = 'pt';
+  const faq = JSON.parse(readFileSync(join(AQUI, pasta, 'faq.json'), 'utf8'));
+  const msg = `Olá! Vim pela página de ${nome.toLowerCase()} e quero agendar o diagnóstico grátis.`;
   const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: nome, alternateName: ['Software sob medida', 'Software personalizado'], serviceType: 'Desenvolvimento de software sob medida', description: descricao, url: `${BASE_URL}${url}`,
+    { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: nome, alternateName: S.outros, serviceType: S.tipo, description: descricao, url: `${BASE_URL}${url}`,
       areaServed: AG.pt.area, audience: { '@type': 'BusinessAudience', name: AG.pt.publico },
       provider: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
     { '@type': 'FAQPage', '@id': `${BASE_URL}${url}#faq`, inLanguage: IDIOMAS[l].html, mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
@@ -198,9 +207,10 @@ for (const l of LS) {
   ] };
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
-    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, ''),
-    corpo: frag('sistema', l).replace('{{ZAP_TOPO}}', zap('sistema-topo')).replace('{{ZAP_FIM}}', zap('sistema-fim'))
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + cssServico,
+    corpo: frag(pasta, l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
       .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
+    scriptExtra: S.script ? `\n<script>${readFileSync(join(AQUI, pasta, S.script), 'utf8').trim()}</script>` : '',
   }));
 }
 

@@ -1,0 +1,10 @@
+[
+ ["O que é automação de processos?", "É deixar um sistema fazer sozinho uma tarefa que segue sempre os mesmos passos, como lançar um pedido, enviar uma cobrança ou montar um relatório. A pessoa cuida só do que foge da regra."],
+ ["Quanto custa automatizar um processo?", "Depende de quantos passos e sistemas ele envolve. O diagnóstico é grátis, e você sai dele com o preço fechado: o que é pago uma vez fica separado do que é mensal."],
+ ["Quanto tempo leva?", "A maioria das automações fica pronta em 1 a 3 semanas. Começamos por uma tarefa só, para você ver funcionando antes de seguir para a próxima."],
+ ["Preciso trocar o sistema que eu já uso?", "Na maioria das vezes, não. No diagnóstico, antes de fechar o preço, conferimos se dá para ligar a automação ao que você já usa, como Bling, Omie, TOTVS, planilhas ou e-mail."],
+ ["Qual é a diferença entre automação com IA e sem IA?", "Sem IA, a automação segue uma regra fixa: chegou o pedido, lance no sistema. Com IA, ela também entende texto, como a mensagem de um cliente, e prepara uma resposta. Usamos IA só onde a regra fixa não basta."],
+ ["Automação de processos é o mesmo que RPA?", "RPA é um dos jeitos de automatizar: um robô repete na tela os cliques que uma pessoa faria. Quando os sistemas permitem, ligamos um ao outro direto, porque quebra menos."],
+ ["A automação vai substituir a minha equipe?", "O objetivo é tirar da equipe o trabalho de copiar e colar. O tempo que sobra vai para vender, atender melhor e resolver o que precisa de uma pessoa."],
+ ["E se a automação errar?", "Ela avisa. Cada automação registra o que fez e chama a sua equipe quando encontra algo fora do combinado. O que envolve dinheiro ou cliente pode esperar a aprovação de uma pessoa."]
+]

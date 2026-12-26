@@ -39,7 +39,7 @@ Repare que nenhuma dessas tarefas tira o vendedor da conversa. Elas tiram o vend
 
 ## Como escolher a primeira automação em 4 passos?
 
-Escolha a tarefa que mais consome horas do time e que tem regra clara. É o mesmo método que usamos no [diagnóstico da Nocodeia](/#como-funciona) antes de qualquer projeto de [automação de processos](/#servicos):
+Escolha a tarefa que mais consome horas do time e que tem regra clara. É o mesmo método que usamos no [diagnóstico da Nocodeia](/#como-funciona) antes de qualquer projeto de [automação de processos](/automacao-de-processos/):
 
 1. **Liste as tarefas repetidas da semana.** Peça para cada pessoa do time anotar, durante cinco dias, o que fez mais de três vezes.
 2. **Meça o tempo e faça a conta.** Se alguém gasta 2 horas por dia respondendo orçamentos, são 2 horas vezes 20 dias úteis, ou 40 horas por mês. É uma semana inteira de trabalho, todo mês.
