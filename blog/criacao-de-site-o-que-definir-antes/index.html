@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<!-- Aviso de cookies Nocodeia v1: precisa ser o PRIMEIRO item dentro do <head> -->
+<script>
+window.NOCODEIA_AVISO = {"namespace":"nocodeia","politica":"/privacidade/#site","cor":"#0047FF","corTexto":"#1a1a1a","fonte":"inherit","semMarketing":false,"textos":{"essenciais":"Necessários para o site funcionar e para lembrar a sua escolha de cookies. Não podem ser desligados.","estatisticas":"Contam visitas, mostram quais páginas interessam mais e medem a velocidade e os erros do site, para melhorarmos o site.","aviso":"Usamos cookies para o site funcionar e, se você permitir, para entender como ele é usado e medir anúncios.","marketing":"Permitem medir e personalizar anúncios no Meta (Instagram/Facebook) e no LinkedIn."}};
+(function(w,d){var ns=w.NOCODEIA_AVISO.namespace,FILAS=["dataLayer","dataLayerGa4"];
+function lido(id){try{return localStorage.getItem("stcm."+ns+".consent."+id)}catch(e){return null}}
+function args(){return arguments}
+function estado(a,m){return{analytics_storage:a?"granted":"denied",ad_storage:m?"granted":"denied",ad_user_data:m?"granted":"denied",ad_personalization:m?"granted":"denied"}}
+var a=lido("analytics")==="true",m=lido("marketing")==="true",ini=estado(a,m);ini.wait_for_update=500;
+var antes=[args("consent","default",ini),args("set","ads_data_redaction",!m)];
+/* Google: a decisão "padrão" entra na frente de tudo, mesmo se a plataforma recriar a fila depois */
+function prep(f){if(!f.__nc){for(var i=antes.length-1;i>=0;i--)f.unshift(antes[i]);f.__nc=1}return f}
+FILAS.forEach(function(n){var atual=prep(w[n]||[]);try{Object.defineProperty(w,n,{configurable:true,enumerable:true,get:function(){return atual},set:function(v){atual=prep(v||[])}})}catch(e){w[n]=atual}});
+w.ncConsent={atualizar:function(a,m){var s=estado(a,m);FILAS.forEach(function(n){w[n].push(args("consent","update",s))});w.dataLayer.push({event:"nc_consent_update",nc_analytics:a,nc_marketing:m})}};
+})(window,document);
+</script>
+<script async src="/kit/aviso-cookies/v1/aviso-cookies.js"></script>
+<!-- Google Tag Manager: só depois do aceite (Estatísticas ou Marketing) e depois da página. A fila de dados existe desde o início. -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(w,d){var foi=0,pronto=0,ns=(w.NOCODEIA_AVISO&&w.NOCODEIA_AVISO.namespace)||'nocodeia';
+function lido(id){try{return localStorage.getItem('stcm.'+ns+'.consent.'+id)==='true'}catch(e){return false}}
+var ok=lido('analytics')||lido('marketing');
+function gtm(){if(foi||!ok||!pronto)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-W3GSX8NZ';d.head.appendChild(j);}
+function ja(){pronto=1;gtm();}
+function depois(){setTimeout(ja,5000);}
+if(d.readyState==='complete')depois();else w.addEventListener('load',depois);
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,ja,{once:true,passive:true});});
+var nc=w.ncConsent;if(nc&&nc.atualizar){var at=nc.atualizar;nc.atualizar=function(a,m){at(a,m);var antes=ok;ok=!!(a||m);if(ok&&!antes)ja();};}
+})(window,document);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criação de site: o que definir antes para trazer clientes</title>
+<meta name="description" content="Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.">
+<link rel="canonical" href="https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/">
+<link rel="alternate" hreflang="pt-BR" href="https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/">
+<link rel="alternate" hreflang="x-default" href="https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0E0F14">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nocodeia">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Criação de site: o que definir antes para trazer clientes">
+<meta property="og:description" content="Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.">
+<meta property="og:url" content="https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/">
+<meta property="og:image" content="https://nocodeiaww.com/blog/img/criacao-de-site-o-que-definir-antes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fontes/space-grotesk.woff2) format("woff2")}:root{--bg:#0E0F14;--surface:#161821;--raise:#1D2030;--line:#2A2D3A;--text:#F2F3F7;--muted:#A6ABBC;--blue:#2B4BFF;--violet:#8A2BE2;--zap:#25D366;--grad:linear-gradient(100deg,var(--blue),var(--violet));--display:"Space Grotesk",system-ui,sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--wrap:min(1160px,100% - 2.5rem);}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}a{color:inherit}img{display:block;max-width:100%;height:auto}:focus-visible{outline:3px solid #8FA2FF;outline-offset:3px;border-radius:6px}.wrap{width:var(--wrap);margin-inline:auto}.pular{position:absolute;left:-999px;top:0;background:var(--text);color:var(--bg);padding:.6rem 1rem;z-index:30}.pular:focus{left:1rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;padding:.75rem 1.35rem;border-radius:12px;font:600 1rem/1.2 var(--body);text-decoration:none;border:0;cursor:pointer}.btn-main{background:var(--grad);color:#fff}.btn-zap{background:transparent;color:var(--text);border:1px solid var(--line)}.btn-zap svg{width:1.15rem;height:1.15rem;fill:var(--zap)}.topo{position:sticky;top:0;z-index:10;background:rgba(14,15,20,.97);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.25rem}.nav .logo img{width:120px;height:44px}.menu{display:flex;align-items:center;gap:1.4rem}.menu ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;font-size:.95rem;color:var(--muted)}.menu ul a{text-decoration:none;white-space:nowrap}.menu ul a:hover{color:var(--text)}.idiomas{display:flex;gap:.15rem;font-size:.8rem;font-weight:600}.idiomas a{min-width:2.2rem;min-height:2.2rem;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;text-decoration:none;color:var(--muted)}.idiomas a[aria-current]{color:var(--text);background:var(--line)}.nav .btn{min-height:2.6rem;padding:.55rem 1rem;font-size:.92rem}.burger{display:none;position:relative}.burger summary{list-style:none;cursor:pointer;min-width:2.75rem;min-height:2.75rem;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px}.burger summary::-webkit-details-marker{display:none}.burger summary svg{width:1.3rem;height:1.3rem;stroke:var(--text)}.burger .painel{position:absolute;right:0;top:calc(100% + .5rem);width:min(18rem,calc(100vw - 2rem));background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.6rem;display:grid;gap:.1rem;box-shadow:0 12px 30px rgba(0,0,0,.45)}.burger .painel a{padding:.7rem .8rem;border-radius:8px;text-decoration:none}.burger .painel a:hover{background:var(--raise)}.burger .idiomas{padding:.4rem .5rem 0;border-top:1px solid var(--line);margin-top:.3rem}.burger .painel{max-height:calc(100svh - 5.5rem);overflow:auto}.burger .painel details{border-bottom:1px solid var(--line)}.burger .painel details summary{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;position:relative;padding:.6rem 2rem .6rem .8rem;font-weight:600}.burger .painel details summary::after{content:"+";position:absolute;right:.8rem;top:.4rem;font-size:1.3rem;font-weight:400}.burger .painel details[open] summary::after{content:"–"}.burger .painel details summary:focus-visible{outline:3px solid #8FA2FF;border-radius:8px}.burger .painel small{display:block;color:var(--muted);font-size:.85rem;font-weight:400;line-height:1.35}.burger .painel details[open] small{display:none}.burger .painel details a{display:block;padding:.6rem .8rem .6rem 1.4rem}.sol{position:relative}.sol summary{list-style:none;cursor:pointer;white-space:nowrap}.sol summary::-webkit-details-marker{display:none}.sol summary::after{content:"";display:inline-block;width:.4rem;height:.4rem;margin-left:.45rem;border:solid;border-width:0 1.5px 1.5px 0;transform:translateY(-.15rem) rotate(45deg)}.sol summary:hover,.sol[open] summary{color:var(--text)}.mega{position:absolute;left:50%;transform:translateX(-40%);top:calc(100% + 1.4rem);width:44rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;box-shadow:0 12px 30px rgba(0,0,0,.45)}.mega b{display:block;padding:.4rem .7rem;font:700 1rem var(--display);color:#C9BEFF}.menu .mega a{display:block;padding:.55rem .7rem;border-radius:8px;color:var(--text);white-space:normal}.menu .mega a:hover{background:var(--raise)}.nav .logo{flex:none}.nav .btn-cta{white-space:nowrap}@media (max-width:1320px){.menu{gap:.9rem}.menu ul{gap:.85rem;font-size:.9rem}}@media (max-width:1240px){.menu>nav{display:none}.burger{display:block}}@media (max-width:760px){.menu>.idiomas,.menu>.btn-cta{display:none}.burger{display:block}}footer.site{border-top:1px solid var(--line);padding:2.5rem 0 5.5rem;color:var(--muted);font-size:.92rem}footer.site .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem}footer.site a{text-decoration:none}footer.site a:hover{color:var(--text)}footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}.float-zap{position:fixed;right:1rem;bottom:1rem;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:20}.float-zap svg{width:1.7rem;height:1.7rem;fill:#fff}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em}main{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(4rem,8vw,6rem)}.tag{display:inline-flex;align-items:center;min-height:1.9rem;padding:.2rem .75rem;border:1px solid rgba(175,160,255,.45);border-radius:999px;color:#C9BEFF;font:600 .8rem/1.2 var(--body);text-decoration:none;letter-spacing:.01em}a.tag:hover{border-color:#AFA0FF;color:#fff}.cabeca{max-width:46rem}.cabeca h1{font-size:clamp(2.3rem,5.5vw,3.9rem);line-height:1.04;margin:0}.cabeca p{color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem);margin:1rem 0 0}.filtro{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}.filtro button{min-height:2.6rem;padding:.45rem 1rem;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:600 .92rem var(--body);cursor:pointer}.filtro button:hover{color:var(--text)}.filtro button[aria-pressed="true"]{color:#fff;border-color:var(--violet);background:rgba(138,43,226,.16)}.filtro button span{font-weight:400;opacity:.75;margin-left:.3rem}.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(20rem,100%),1fr));gap:1.25rem;margin-top:2rem}.cartao{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s}.cartao:hover{border-color:#4A4F66}.cartao[hidden]{display:none}.cartao>img{width:100%;aspect-ratio:1200/630;object-fit:cover;background:var(--raise)}.cartao .corpo{display:flex;flex-direction:column;gap:.6rem;padding:1.25rem 1.3rem 1.4rem;flex:1}.cartao .linha{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem}.cartao .data{font-size:.85rem;color:var(--muted)}.cartao h2{font-size:1.25rem;line-height:1.22;max-width:none;margin:0}.cartao h2 a{text-decoration:none}.cartao h2 a::after{content:"";position:absolute;inset:0}.cartao p{color:var(--muted);font-size:.95rem;margin:0}.cartao .mais{margin-top:auto;padding-top:.3rem;color:#B9A6FF;font-weight:600;font-size:.92rem}.cartao .tag{position:relative;z-index:1}.cartao .faixa{aspect-ratio:1200/630;background:var(--grad);display:flex;flex-direction:column;justify-content:flex-end;gap:.4rem;padding:1.4rem}.cartao .faixa strong{font:700 clamp(2.6rem,5vw,3.6rem)/1 var(--display);letter-spacing:-.02em;color:#fff}.cartao .faixa span{color:#fff;font-size:.98rem;line-height:1.35;max-width:34ch}.cartao .cliente{font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}article{max-width:46rem;margin-inline:auto}.trilha{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}.volta{color:var(--muted);font-size:.95rem;text-decoration:none}.volta:hover{color:var(--text)}article h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.06;margin:1.1rem 0 1rem}.resumo{color:var(--muted);font-size:clamp(1.08rem,1.8vw,1.25rem);margin:0 0 1.1rem}.meta{display:flex;flex-wrap:wrap;gap:.3rem .9rem;color:var(--muted);font-size:.9rem;margin-bottom:2rem}.capa{margin:0 0 2.25rem}.capa img{width:100%;border-radius:18px;background:var(--raise)}.capa figcaption{font-size:.78rem;color:var(--muted);margin-top:.5rem}.conteudo{font-size:1.1rem;line-height:1.7;color:#E2E4EC}.conteudo>*:first-child{margin-top:0}.conteudo p{margin:0 0 1.25rem}.conteudo a{color:#B9A6FF}.conteudo a:hover{color:#D6CCFF}.conteudo h2{font-size:clamp(1.55rem,3vw,2rem);line-height:1.15;margin:3rem 0 .9rem;color:#fff;max-width:none;scroll-margin-top:5.5rem}.conteudo h3{font-size:1.25rem;line-height:1.25;margin:2rem 0 .6rem;color:#fff;scroll-margin-top:5.5rem}.conteudo ul,.conteudo ol{margin:0 0 1.4rem;padding-left:1.4rem}.conteudo li{margin-bottom:.5rem}.conteudo strong{color:#fff}.conteudo blockquote{margin:2rem 0;padding:1.2rem 1.4rem;border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 14px 14px 0;background:var(--surface);color:var(--text)}.conteudo blockquote p:last-child{margin:0}.conteudo code{font-size:.9em;background:var(--raise);padding:.1rem .4rem;border-radius:6px}.conteudo pre{background:#0A0B0F;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto}.conteudo pre code{background:none;padding:0}.conteudo table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.98rem;display:block;overflow-x:auto}.conteudo th,.conteudo td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;vertical-align:top}.conteudo th{background:var(--surface)}.conteudo img{border-radius:12px}.conteudo hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0}.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:.5rem 0 2.25rem}.numeros div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.35rem}.numeros strong{font:700 1.6rem/1.1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.numeros span{font-size:.88rem;line-height:1.4;color:var(--muted)}.fluxo{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.5rem 0 1.75rem;font-size:.9rem}.fluxo span{padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.fluxo span.destaque{background:var(--grad);border-color:transparent;font-weight:600;color:#fff}.fluxo b{color:var(--muted);font-weight:400}.tela{margin:.5rem 0 2rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}.tela img{width:100%}.tela figcaption{padding:.75rem 1rem;border-top:1px solid var(--line);font-size:.88rem;line-height:1.5;color:var(--muted)}.chamada{margin:3.5rem 0 0;padding:clamp(1.6rem,4vw,2.5rem);border-radius:22px;background:var(--grad);color:#fff}.chamada .tag{border-color:rgba(255,255,255,.55);color:#fff}.chamada h2{font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.12;margin:.9rem 0 .6rem;max-width:none}.chamada p{margin:0;opacity:.95;max-width:40rem}.chamada .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;margin-top:1.4rem}.btn-claro{background:#fff;color:#14152A}.chamada .btn-zap{border-color:rgba(255,255,255,.55);color:#fff}.chamada .btn-zap svg{fill:#fff}.chamada .ver{color:#fff;font-weight:600;font-size:.95rem}.autor{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:flex-start}.autor img{width:3rem;height:3rem;flex-shrink:0;object-fit:contain}.autor p{margin:0;font-size:.95rem;color:var(--muted)}.autor strong{color:var(--text)}@media (max-width:560px){.conteudo{font-size:1.04rem}.chamada .acoes .btn{width:100%}}.nc-calc{--sup:var(--surface);--borda:var(--line);--texto:var(--text);--suave:#D3D6E0;--apagado:var(--muted)}.pagina-larga h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.06;margin:1.1rem 0 1rem;max-width:22ch}.pagina-larga .intro{color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem);max-width:62ch;margin:0 0 2.25rem}.pagina-larga .bloco{max-width:46rem;margin:clamp(2.5rem,5vw,4rem) 0 0}.pagina-larga .bloco h2{font-size:clamp(1.4rem,2.6vw,1.75rem);line-height:1.2;margin:0 0 1rem;max-width:none}.pagina-larga .bloco p,.pagina-larga .bloco li{color:#E2E4EC}.pagina-larga .bloco p{margin:0 0 .9rem}.pagina-larga .bloco ul{padding-left:1.4rem;margin:0 0 1rem}.pagina-larga .bloco li{margin-bottom:.5rem}.pagina-larga .bloco a{color:#B9A6FF}.pagina-larga .avisos{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 14px 14px 0;padding:clamp(1rem,3vw,1.5rem)}.pagina-larga .avisos p{font-size:.98rem}.pagina-larga .avisos p:last-child{margin:0}.pagina-larga .tabela{overflow-x:auto;margin:0 0 1rem}.pagina-larga .tabela table{width:100%;border-collapse:collapse;font-size:.98rem}.pagina-larga .tabela th,.pagina-larga .tabela td{border:1px solid var(--line);padding:.55rem .75rem;text-align:left}.pagina-larga .tabela thead th,.pagina-larga .tabela tbody th{background:var(--surface)}.pagina-larga .chamada{max-width:46rem}.erro404{max-width:40rem;padding-block:clamp(1rem,5vw,3rem)}.erro404 .codigo{font:700 clamp(4rem,12vw,7rem)/1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:0}.erro404 h1{font-size:clamp(2rem,5vw,3rem);line-height:1.08;margin:.6rem 0 .8rem}.erro404 p{color:var(--muted);margin:0}.erro404 .acoes{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}.erro404 .contato{margin-top:2rem;font-size:.92rem}.erro404 .contato a{color:var(--text)}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/#post","headline":"Criação de site: o que definir antes para trazer clientes","description":"Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.","inLanguage":"pt-BR","datePublished":"2027-01-19","dateModified":"2027-01-19","image":"https://nocodeiaww.com/blog/img/criacao-de-site-o-que-definir-antes.jpg","url":"https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/","mainEntityOfPage":"https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/","articleSection":"Site","author":{"@type":"Person","@id":"https://nocodeiaww.com/#fundador","name":"Alexandre Fornes","url":"https://nocodeiaww.com/sobre/"},"publisher":{"@type":"Organization","@id":"https://nocodeiaww.com/#empresa","name":"Nocodeia","sameAs":["https://www.linkedin.com/company/nocodeiaww/","https://www.instagram.com/nocodeiaww/","https://www.facebook.com/profile.php?id=61595488161472"],"logo":{"@type":"ImageObject","url":"https://nocodeiaww.com/assets/icon.png"}},"isPartOf":{"@type":"Blog","@id":"https://nocodeiaww.com/blog/#blog","name":"Blog da Nocodeia"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://nocodeiaww.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://nocodeiaww.com/blog/"},{"@type":"ListItem","position":3,"name":"Criação de site: o que definir antes para trazer clientes","item":"https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/"}]},{"@type":"FAQPage","@id":"https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/#faq","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"O que é um data lake, e uma pequena empresa precisa de um?","acceptedAnswer":{"@type":"Answer","text":"É um repositório que junta e guarda os dados de várias fontes: site, anúncios, atendimento, vendas e mercado. Vale a pena quando você já tem site, anúncios e atendimento em ferramentas separadas e quer saber qual traz cliente. Se está começando, uma planilha bem preenchida resolve."}},{"@type":"Question","name":"Quanto custa a criação de um site?","acceptedAnswer":{"@type":"Answer","text":"Depende da quantidade de páginas, dos textos, das fotos e do que precisa ser ligado a ele, como agenda ou pagamento. Compare propostas pelo que está incluído: medição, SEO, textos e quem cuida depois."}},{"@type":"Question","name":"Quanto tempo leva para criar um site?","acceptedAnswer":{"@type":"Answer","text":"Um site de pequena empresa costuma ficar pronto em 2 a 4 semanas na Nocodeia. O que mais atrasa é a falta de textos e fotos, então separe esse material antes."}},{"@type":"Question","name":"Preciso refazer meu site para começar a medir?","acceptedAnswer":{"@type":"Answer","text":"Em geral, não. Dá para instalar a medição no site atual e usar os dados para decidir se vale a pena refazer."}},{"@type":"Question","name":"Quantas visitas um site precisa ter?","acceptedAnswer":{"@type":"Answer","text":"Não existe um número certo. Dez visitas de quem procura o seu serviço na sua cidade costumam valer mais do que mil visitas de curiosos. Acompanhe os contatos."}}]}]}
+</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="wrap nav">
+<a class="logo" href="/" aria-label="Nocodeia"><img src="/assets/logo_h.webp" alt="Nocodeia" width="120" height="44"></a>
+<div class="menu">
+<nav aria-label="Principal"><ul><li><details class="sol"><summary>Soluções</summary><div class="mega"><div><b>Ser encontrado</b><a href="/agencia-de-seo-e-geo/">Agência de SEO e GEO</a><a href="/#anuncios">Google Ads e Meta Ads</a><a href="/#site">Criação de sites</a><a href="/#blog">Blog com IA</a><a href="/#carrossel">Carrossel com IA</a><a href="/#video">Vídeos e clones com IA</a></div><div><b>Vender e atender</b><a href="/agente-de-ia/">Agente de IA para empresas</a><a href="/#crm">CRM</a><a href="/#clientes-novos">Prospecção B2B</a><a href="/#agenda">Agenda e lembretes</a></div><div><b>Reduzir custos</b><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/#bi">Painel de resultados (BI)</a></div></div></details></li><li><a href="/agencia-de-seo-e-geo/">Agência</a></li><li><a href="/casos/">Casos</a></li><li><a href="/modelos/">Modelos</a></li><li><a href="/blog/" aria-current="page">Blog</a></li><li><a href="/sobre/">Sobre</a></li></ul></nav>
+<div class="idiomas" role="group" aria-label="Idioma"><a href="/blog/criacao-de-site-o-que-definir-antes/" hreflang="pt-BR" lang="pt-BR" aria-current="page" title="Português">PT</a><a href="/en/blog/" hreflang="en" lang="en" title="English">EN</a><a href="/es/blog/" hreflang="es" lang="es" title="Español">ES</a></div>
+<a class="btn btn-main btn-cta" href="/#diagnostico">Agendar diagnóstico</a>
+<details class="burger"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+<div class="painel"><details><summary>Ser encontrado<small>SEO, anúncios, site, blog, posts e vídeos</small></summary><a href="/agencia-de-seo-e-geo/">Agência de SEO e GEO</a><a href="/#anuncios">Google Ads e Meta Ads</a><a href="/#site">Criação de sites</a><a href="/#blog">Blog com IA</a><a href="/#carrossel">Carrossel com IA</a><a href="/#video">Vídeos e clones com IA</a></details><details><summary>Vender e atender<small>Agente de IA, CRM, prospecção e agenda</small></summary><a href="/agente-de-ia/">Agente de IA para empresas</a><a href="/#crm">CRM</a><a href="/#clientes-novos">Prospecção B2B</a><a href="/#agenda">Agenda e lembretes</a></details><details><summary>Reduzir custos<small>Automação, sistemas e dados</small></summary><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/#bi">Painel de resultados (BI)</a></details><a href="/casos/">Casos</a><a href="/modelos/">Modelos</a><a href="/blog/" aria-current="page">Blog</a><a href="/sobre/">Sobre</a><a href="/#como-funciona">Como funciona</a><a href="/#duvidas">Perguntas frequentes</a><a href="/#diagnostico">Agendar diagnóstico</a><div class="idiomas" role="group" aria-label="Idioma"><a href="/blog/criacao-de-site-o-que-definir-antes/" hreflang="pt-BR" lang="pt-BR" aria-current="page" title="Português">PT</a><a href="/en/blog/" hreflang="en" lang="en" title="English">EN</a><a href="/es/blog/" hreflang="es" lang="es" title="Español">ES</a></div></div>
+</details>
+</div>
+</div>
+</header>
+<main id="conteudo">
+<div class="wrap"><article>
+<div class="trilha"><a class="volta" href="/blog/">← Todos os posts</a><a class="tag" href="/blog/?servico=site">Site</a></div>
+<h1>Criação de site: o que definir antes para trazer clientes</h1>
+<p class="resumo">Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.</p>
+<div class="meta"><span>Por Alexandre</span><span aria-hidden="true">·</span><time datetime="2027-01-19">19 de janeiro de 2027</time><span aria-hidden="true">·</span><span>10 min de leitura</span></div>
+<figure class="capa"><img src="/blog/img/criacao-de-site-o-que-definir-antes.jpg" alt="Ilustração de dois sites iguais: um com o resultado em branco e outro mostrando 20 contatos por canal" width="1200" height="630" fetchpriority="high"><figcaption>Nocodeia</figcaption></figure>
+<div class="conteudo">
+<p>Antes de contratar a criação de um site, defina cinco coisas: qual ação o visitante deve fazer, o que ele pesquisa, o que você vai medir, onde os dados vão ficar guardados e quem cuida do site depois. Sem isso, ele vira um cartão de visita: fica no ar, é bonito e ninguém sabe se trouxe um único cliente.</p>
+<p>Muita empresa faz o caminho contrário. Escolhe a cor, aprova o desenho, publica e só meses depois pergunta: &quot;esse site dá resultado?&quot;. Aí não há resposta, porque nada foi medido. Este guia mostra o que decidir antes, com exemplos para usar na próxima conversa com quem vai criar o seu site.</p>
+<h2 id="por-que-um-site-bonito-pode-nao-trazer-nenhum-cliente">Por que um site bonito pode não trazer nenhum cliente?</h2>
+<p>Porque beleza não diz ao visitante o que fazer nem diz a você o que funcionou. Imagine duas oficinas com sites parecidos e 500 visitas no mês. Os números são inventados:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Site sem medição</th>
+<th>Site com objetivo e medição</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Visitas no mês</td>
+<td>500</td>
+<td>500</td>
+</tr>
+<tr>
+<td>O que o dono sabe</td>
+<td>&quot;Teve gente entrando&quot;</td>
+<td>20 pessoas chamaram no WhatsApp</td>
+</tr>
+<tr>
+<td>De onde vieram</td>
+<td>Não sabe</td>
+<td>9 do Google, 6 do Instagram, 3 de anúncio, 2 de indicação</td>
+</tr>
+<tr>
+<td>O que travou</td>
+<td>Não sabe</td>
+<td>A página de freios tem visita, mas quase ninguém chama</td>
+</tr>
+<tr>
+<td>Próxima decisão</td>
+<td>Trocar a cor do botão, no palpite</td>
+<td>Arrumar a página de freios</td>
+</tr>
+</tbody></table>
+<p>O segundo site não é mais bonito. Ele foi criado para responder a perguntas.</p>
+<h2 id="o-que-definir-antes-de-contratar-a-criacao-do-site">O que definir antes de contratar a criação do site?</h2>
+<p>Cinco decisões cabem em uma folha e mudam o projeto inteiro:</p>
+<ol>
+<li><strong>A ação principal.</strong> O que o visitante deve fazer: chamar no WhatsApp, pedir orçamento, agendar ou comprar? Escolha uma. Uma clínica quer agendamento; uma indústria quer pedido de orçamento.</li>
+<li><strong>O que o cliente pesquisa.</strong> Escreva as cinco perguntas que mais chegam ao seu atendimento. Cada serviço importante ganha a própria página, com o nome que o cliente usa. Ele procura &quot;conserto de ar-condicionado&quot;, não &quot;soluções em climatização&quot;.</li>
+<li><strong>O que será medido.</strong> Decida quais ações contam como resultado antes de o site ir ao ar.</li>
+<li><strong>Onde os dados vão ficar.</strong> Número espalhado em cinco painéis não ajuda ninguém a decidir. Combine desde o começo um lugar só para guardar tudo, com histórico.</li>
+<li><strong>Quem cuida depois.</strong> Preço muda, serviço muda, foto envelhece. Defina quem atualiza, em quanto tempo e em nome de quem ficam o domínio e as contas.</li>
+</ol>
+<p>Se a agência começa pela cor e não pergunta nada disso, puxe você o assunto.</p>
+<h2 id="quais-metricas-o-site-precisa-ter-desde-o-primeiro-dia">Quais métricas o site precisa ter desde o primeiro dia?</h2>
+<p>As que mostram contato, não só visita: clique no WhatsApp, ligação, formulário enviado. No Google Analytics, a ferramenta gratuita de medição do Google, essas ações podem ser marcadas como eventos principais. O Google define: um evento principal <a href="https://support.google.com/analytics/answer/9355848?hl=pt-BR" target="_blank" rel="noopener">&quot;mede uma ação particularmente importante para o sucesso da sua empresa&quot;</a>.</p>
+<table>
+<thead>
+<tr>
+<th>O que medir</th>
+<th>Pergunta que responde</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Clique no WhatsApp e no telefone</td>
+<td>Quantas pessoas quiseram falar comigo?</td>
+</tr>
+<tr>
+<td>Formulário enviado</td>
+<td>Quantos pedidos de orçamento chegaram?</td>
+</tr>
+<tr>
+<td>Origem do contato</td>
+<td>Vale mais o Google, o Instagram ou o anúncio?</td>
+</tr>
+<tr>
+<td>Página de entrada</td>
+<td>Qual serviço atrai gente?</td>
+</tr>
+<tr>
+<td>Buscas em que o site aparece</td>
+<td>O que as pessoas digitam antes de me achar?</td>
+</tr>
+</tbody></table>
+<p>A última linha vem do Google Search Console, outra ferramenta gratuita. Para montar isso passo a passo, veja <a href="/blog/metricas-de-marketing-digital/">quais métricas de marketing digital acompanhar no site</a>.</p>
+<p>Falta um dado que o site não mostra quando a venda é fechada fora dele: quais contatos viraram clientes. Anote de onde veio cada venda, em uma planilha ou em um <a href="/#crm">sistema CRM</a>. É o que transforma &quot;tive 20 contatos&quot; em &quot;o Google me trouxe 4 clientes&quot;.</p>
+<h2 id="medir-so-o-proprio-site-basta-para-decidir">Medir só o próprio site basta para decidir?</h2>
+<p>Não. O site mostra só o que acontece nele. Falta juntar o resto da empresa, como atendimento e vendas, e o que está do lado de fora: o que as pessoas procuram, quem aparece no seu lugar e o que o concorrente faz melhor.</p>
+<table>
+<thead>
+<tr>
+<th>Dados de dentro</th>
+<th>Dados de fora</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Visitas, contatos e páginas do site</td>
+<td>Quantas pessoas buscam cada serviço</td>
+</tr>
+<tr>
+<td>Conversas do WhatsApp e do atendimento</td>
+<td>Quem aparece no Google nessas buscas</td>
+</tr>
+<tr>
+<td>Gasto e retorno dos anúncios</td>
+<td>Quais empresas o ChatGPT e outras IAs citam</td>
+</tr>
+<tr>
+<td>Orçamentos e vendas</td>
+<td>O que os sites concorrentes têm e o seu não tem</td>
+</tr>
+</tbody></table>
+<p>O ganho vem de cruzar os dois lados. Veja outro caso fictício, de uma oficina que ainda não tem página de freios. Ela olha os dados de dentro e vê que &quot;troca de óleo&quot; é a página mais visitada. A vontade é investir nela. Nas vendas, porém, o serviço de freios traz mais lucro. E os dados de fora mostram que muita gente busca &quot;barulho no freio&quot; na cidade, e nenhum concorrente tem uma página sobre isso. A decisão muda: em vez de mexer na página mais visitada, a oficina cria a página de freios.</p>
+<p>Só pelas visitas, ela teria investido no serviço que dá menos lucro.</p>
+<h2 id="onde-guardar-os-dados-para-decidir-sem-palpite">Onde guardar os dados para decidir sem palpite?</h2>
+<p>Em um lugar só. Usamos um data lake: um grande repositório digital que recebe os dados de dentro e de fora e guarda o histórico. Sem isso, cada ferramenta mostra um pedaço, e o detalhe se perde com o tempo: o Google Analytics gratuito guarda os dados detalhados por <a href="https://support.google.com/analytics/answer/7667196?hl=pt-BR" target="_blank" rel="noopener">no máximo 14 meses</a>.</p>
+<p>Guardar é metade do trabalho. A outra metade é o BI (business intelligence, ou inteligência de negócio): o painel que lê esse repositório e responde ao que interessa ao dono:</p>
+<ul>
+<li><strong>O que fazer agora:</strong> qual página criar ou corrigir primeiro.</li>
+<li><strong>O que parar de fazer:</strong> qual anúncio ou conteúdo custa dinheiro ou tempo e não traz contato.</li>
+<li><strong>O que funcionou:</strong> como estava antes da mudança e como ficou depois.</li>
+</ul>
+<p>Assim, a decisão de cada mês parte do que já foi aprendido, e não do zero.</p>
+<h2 id="o-seo-entra-antes-ou-depois-de-o-site-ficar-pronto">O SEO entra antes ou depois de o site ficar pronto?</h2>
+<p>Antes. SEO é o trabalho para o site aparecer no Google. O próprio <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-BR" target="_blank" rel="noopener">Google diz</a> que, se você pensa em contratar um profissional da área, o lançamento de um site novo ou a mudança de design é um bom momento.</p>
+<p>O motivo é prático. É mais barato decidir as páginas, os nomes e os endereços no começo do que refazer tudo com o site no ar. Isso também vale para aparecer nas respostas de IAs como o ChatGPT. Esse trabalho se chama GEO. Se o assunto é novo para você, leia <a href="/blog/seo-e-geo-qual-a-diferenca/">qual é a diferença entre SEO e GEO</a>.</p>
+<p>Dois avisos do Google ajudam a escolher com quem trabalhar:</p>
+<ul>
+<li><strong><a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo?hl=pt-BR" target="_blank" rel="noopener">Ninguém garante o primeiro lugar</a>.</strong> Desconfie de quem promete.</li>
+<li><strong>Resultado leva tempo.</strong> Pode <a href="https://developers.google.com/search/docs/basics/get-on-google?hl=pt-BR" target="_blank" rel="noopener">levar algumas semanas</a> só para o Google encontrar um site novo.</li>
+</ul>
+<h2 id="o-que-perguntar-para-quem-vai-criar-o-seu-site">O que perguntar para quem vai criar o seu site?</h2>
+<p>Leve esta lista para a conversa. A resposta certa está ao lado:</p>
+<table>
+<thead>
+<tr>
+<th>Pergunte</th>
+<th>A resposta que você quer ouvir</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Qual vai ser a ação principal do site?</td>
+<td>Uma só, ligada ao jeito que você vende</td>
+</tr>
+<tr>
+<td>O que vou conseguir medir no primeiro dia?</td>
+<td>Contatos por canal, e não só visitas</td>
+</tr>
+<tr>
+<td>Onde ficam os dados, e por quanto tempo?</td>
+<td>Em um lugar só, com histórico e acesso seu</td>
+</tr>
+<tr>
+<td>Vocês olham os concorrentes e as buscas?</td>
+<td>Sim, antes de decidir as páginas e também depois</td>
+</tr>
+<tr>
+<td>Em nome de quem ficam domínio, contas e dados?</td>
+<td>Da sua empresa</td>
+</tr>
+<tr>
+<td>O Google e as IAs conseguem ler o texto das páginas?</td>
+<td>Sim, e mostram como testar</td>
+</tr>
+<tr>
+<td>O site é rápido no celular?</td>
+<td>Sim, com o teste na mão</td>
+</tr>
+<tr>
+<td>Quem atualiza, e em quanto tempo?</td>
+<td>Nome e prazo definidos</td>
+</tr>
+</tbody></table>
+<p>Na velocidade, peça número. O Google recomenda que o conteúdo principal apareça <a href="https://web.dev/articles/vitals?hl=pt-br" target="_blank" rel="noopener">em até 2,5 segundos</a>. E, para conferir a leitura, faça o <a href="/blog/criar-site-com-ia/">teste de 5 minutos que mostra se o Google lê o seu site</a>.</p>
+<h2 id="o-que-olhar-nos-primeiros-90-dias-do-site">O que olhar nos primeiros 90 dias do site?</h2>
+<p>Olhe pouco, mas toda semana. Um roteiro simples:</p>
+<ul>
+<li><strong>Semana 1:</strong> faça você mesmo um teste. Clique no WhatsApp, envie o formulário e veja se o contato foi registrado.</li>
+<li><strong>Do dia 8 ao dia 30:</strong> confira se o Google encontrou as páginas e quais buscas já mostram o site.</li>
+<li><strong>Do dia 31 ao dia 60:</strong> compare os canais. Qual trouxe contato, e não só visita?</li>
+<li><strong>Do dia 61 ao dia 90:</strong> entre os serviços que dão mais lucro, escolha uma página com muita visita e pouco contato e melhore só ela. Depois, compare.</li>
+</ul>
+<p>Mudar uma coisa por vez é o que mostra o que funcionou.</p>
+<h2 id="quando-ainda-nao-vale-a-pena-criar-um-site">Quando ainda não vale a pena criar um site?</h2>
+<p>Quando você ainda não definiu o que vende, para quem vende e quem vai responder aos contatos. Site traz conversa, e conversa sem resposta vira cliente perdido. Resolva isso primeiro.</p>
+<p>Se a dúvida é se a sua empresa precisa mesmo de um, leia <a href="/blog/importancia-de-ter-um-site/">por que o Instagram não basta</a>.</p>
+<h2 id="como-a-nocodeia-cria-um-site">Como a Nocodeia cria um site?</h2>
+<p>Começamos pelos dados, não pela cor. O caminho é este:</p>
+<ol>
+<li><strong>Olhamos para fora.</strong> O que o seu cliente busca, quem aparece no Google e nas IAs e o que esses sites têm.</li>
+<li><strong>Olhamos para dentro.</strong> O que o seu site, os anúncios, o atendimento e as vendas já mostram.</li>
+<li><strong>Definimos o site.</strong> A ação principal, as páginas e o que será medido.</li>
+<li><strong>Guardamos os dados no data lake.</strong> Eles ficam em um só lugar, com histórico, e só você e a nossa equipe têm acesso.</li>
+<li><strong>Decidimos com o painel.</strong> O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.</li>
+</ol>
+<p>O site vai ao ar com o clique no WhatsApp e o formulário já medidos e o texto pronto para o Google e para as IAs. O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.</p>
+<p>Veja o serviço de <a href="/#site">criação de sites</a> ou navegue pelos <a href="/modelos/">modelos de site</a> para ter uma ideia.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3 id="o-que-e-um-data-lake-e-uma-pequena-empresa-precisa-de-um">O que é um data lake, e uma pequena empresa precisa de um?</h3>
+<p>É um repositório que junta e guarda os dados de várias fontes: site, anúncios, atendimento, vendas e mercado. Vale a pena quando você já tem site, anúncios e atendimento em ferramentas separadas e quer saber qual traz cliente. Se está começando, uma planilha bem preenchida resolve.</p>
+<h3 id="quanto-custa-a-criacao-de-um-site">Quanto custa a criação de um site?</h3>
+<p>Depende da quantidade de páginas, dos textos, das fotos e do que precisa ser ligado a ele, como agenda ou pagamento. Compare propostas pelo que está incluído: medição, SEO, textos e quem cuida depois.</p>
+<h3 id="quanto-tempo-leva-para-criar-um-site">Quanto tempo leva para criar um site?</h3>
+<p>Um site de pequena empresa costuma ficar pronto em 2 a 4 semanas na Nocodeia. O que mais atrasa é a falta de textos e fotos, então separe esse material antes.</p>
+<h3 id="preciso-refazer-meu-site-para-comecar-a-medir">Preciso refazer meu site para começar a medir?</h3>
+<p>Em geral, não. Dá para instalar a medição no site atual e usar os dados para decidir se vale a pena refazer.</p>
+<h3 id="quantas-visitas-um-site-precisa-ter">Quantas visitas um site precisa ter?</h3>
+<p>Não existe um número certo. Dez visitas de quem procura o seu serviço na sua cidade costumam valer mais do que mil visitas de curiosos. Acompanhe os contatos.</p>
+<h2 id="por-onde-comecar">Por onde começar?</h2>
+<p>Pegue uma folha e responda: o que eu quero que o visitante faça? Se a resposta sair em uma frase, a primeira das cinco decisões está tomada. No diagnóstico grátis de 45 minutos, definimos isso com você e, se você já tem site, mostramos o que ele consegue medir hoje. Você sai com preço e prazo fechados. <a href="/#vaga">Marque seu diagnóstico grátis</a>.</p>
+
+</div>
+<aside class="chamada" aria-labelledby="chamada-titulo">
+<a class="tag" href="/#site">Site</a>
+<h2 id="chamada-titulo">Quer isso na sua empresa?</h2>
+<p>Um site feito para a sua empresa, preparado para o Google e para as IAs. No ar em 2 a 4 semanas. O diagnóstico é grátis e leva 45 minutos. Você sai com preço e prazo fechados.</p>
+<div class="acoes">
+<a class="btn btn-claro" href="/#diagnostico">Agendar diagnóstico grátis</a>
+<a class="btn btn-zap" href="https://wa.me/5511967886969?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Nocodeia%20e%20preciso%20de%20um%20site%20que%20apare%C3%A7a%20no%20Google%20e%20no%20ChatGPT.%20Quero%20agendar%20o%20diagn%C3%B3stico%20gr%C3%A1tis." data-wa="blog" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>Falar no WhatsApp</a>
+<a class="ver" href="/#site">Ver o serviço →</a>
+</div>
+</aside>
+<div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong><a href="/sobre/">Alexandre, fundador da Nocodeia</a></strong><br>Mais de 25 anos em tecnologia, em empresas como IBM, Xerox, DHL e Bosch. Hoje coloca produtos no ar com no-code e IA em semanas.</p></div>
+</article></div>
+</main>
+<footer class="site">
+<div class="wrap cols">
+<div>Nocodeia · Campinas (SP) · atendimento em todo o Brasil e no exterior<br>A.V.Fornes Tecnologia e Soluções Digitais LTDA · CNPJ 10.393.653/0001-31<br><!--email_off--><a href="mailto:contato@nocodeiaww.com">contato@nocodeiaww.com</a><!--/email_off--><br>© 2026 Nocodeia. Todos os direitos reservados.</div>
+<nav aria-label="Rodapé"><a href="https://www.linkedin.com/company/nocodeiaww/" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.instagram.com/nocodeiaww/" target="_blank" rel="noopener me">Instagram</a><a href="https://www.facebook.com/profile.php?id=61595488161472" target="_blank" rel="noopener me">Facebook</a><a href="/casos/">Casos</a><a href="/agencia-de-seo-e-geo/">Agência de SEO e GEO</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a><a href="/modelos/">Modelos</a><a href="/blog/">Blog</a><a href="/privacidade/">Privacidade</a></nav>
+</div>
+</footer>
+<a class="float-zap" href="https://wa.me/5511967886969?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nocodeia." data-wa="flutuante" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-wa]');if(a){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'whatsapp_click',wa_origem:a.getAttribute('data-wa')});}
+document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){if(!m.contains(e.target)||e.target.closest('.painel a,.mega a'))m.removeAttribute('open');});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){m.open=false;m.firstElementChild.focus();});});
+</script>
+</body>
+</html>
