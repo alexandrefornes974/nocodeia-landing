@@ -65,6 +65,21 @@ var nc=w.ncConsent;if(nc&&nc.atualizar){var at=nc.atualizar;nc.atualizar=functio
 // Sem o <noscript> do GTM: sem JavaScript o aviso de cookies não aparece, então não há aceite (NW-D02).
 export const gtmNoscript = () => '';
 
+// Tudo o que a Nocodeia faz, em 3 grupos (menu da home e das páginas internas, só em português).
+// Serviço que ganhar página própria troca a âncora da home pelo endereço dela aqui, e o menu todo acompanha.
+export const SOLUCOES = [
+  ['Ser encontrado', 'SEO, anúncios, site, blog, posts e vídeos', [
+    ['Agência de SEO e GEO', '/agencia-de-seo-e-geo/'], ['Google Ads e Meta Ads', '/#anuncios'], ['Criação de sites', '/#site'],
+    ['Blog com IA', '/#blog'], ['Carrossel com IA', '/#carrossel'], ['Vídeos e clones com IA', '/#video']]],
+  ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
+    ['Agente de IA para WhatsApp', '/#ia-no-atendimento'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
+  ['Reduzir custos', 'Automação, sistemas e dados', [
+    ['Automação de processos', '/#automacao'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
+];
+/** Grupos de soluções; naHome tira a barra das âncoras para não recarregar a página. */
+export const gruposSolucoes = (naHome = false) => SOLUCOES.map(([g, r, itens]) =>
+  `<details><summary>${esc(g)}<small>${esc(r)}</small></summary>${itens.map(([t, h]) => `<a href="${naHome ? h.replace(/^\/#/, '#') : h}">${esc(t)}</a>`).join('')}</details>`).join('');
+
 const PULAR = { pt: 'Pular para o conteúdo', en: 'Skip to content', es: 'Saltar al contenido' };
 const RODAPE = { pt: 'Rodapé', en: 'Footer', es: 'Pie de página' };
 export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
@@ -77,7 +92,11 @@ export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
 export function topo(l, { idiomas, naHome = false, atual = null }) {
   const c = textos(l), emp = empresa(), base = IDIOMAS[l].base;
   const ancora = id => (naHome ? `#${id}` : `${base}/#${id}`);
-  const itens = [
+  const pt = l === 'pt';
+  const itens = pt ? [
+    [urlAgencia(l), c.menu.agencia, 'agencia'], [urlCasos(l), c.menu.casos, 'casos'], ['/modelos/', c.menu.modelos, 'modelos'],
+    [c.rodape.blog_url, c.menu.blog, 'blog'], ['/sobre/', 'Sobre', 'sobre'],
+  ] : [
     [ancora('o-que-fazemos'), c.menu.o_que_fazemos, null],
     ...(c.menu.agencia ? [[urlAgencia(l), c.menu.agencia, 'agencia']] : []),
     [naHome ? '#casos' : urlCasos(l), c.menu.casos, 'casos'],
@@ -89,8 +108,8 @@ export function topo(l, { idiomas, naHome = false, atual = null }) {
     [c.rodape.blog_url, c.menu.blog, 'blog'],
   ];
   const marca = k => (k && k === atual ? ' aria-current="page"' : '');
-  const lista = itens.map(([h, t, k]) => `<li><a href="${h}"${marca(k)}>${esc(t)}</a></li>`).join('');
-  const painel = itens.map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(k === 'agencia' ? c.menu.agencia_nome || t : t)}</a>`).join('');
+  const lista = (pt ? `<li><details class="sol"><summary>${esc(c.menu.o_que_fazemos)}</summary><div class="mega">${SOLUCOES.map(([g, , s]) => `<div><b>${esc(g)}</b>${s.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join('')}</div>`).join('')}</div></details></li>` : '') + itens.map(([h, t, k]) => `<li><a href="${h}"${marca(k)}>${esc(t)}</a></li>`).join('');
+  const painel = (pt ? gruposSolucoes() : '') + [...itens.filter(i => !pt || i[2] !== 'agencia'), ...(pt ? [[ancora('como-funciona'), c.menu.como_funciona, null], [ancora('duvidas'), 'Perguntas frequentes', null]] : [])].map(([h, t, k]) => `<a href="${h}"${marca(k)}>${esc(k === 'agencia' ? c.menu.agencia_nome || t : t)}</a>`).join('');
   const seletor = Object.entries(IDIOMAS).map(([k, I]) =>
     `<a href="${idiomas[k] || `${I.base}/`}" hreflang="${I.html}" lang="${I.html}"${k === l ? ' aria-current="page"' : ''} title="${I.rotulo}">${k.toUpperCase()}</a>`).join('');
   const inicio = `${base}/`;
@@ -115,7 +134,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/sistema-sob-medida/">Sistema sob medida</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }
@@ -165,7 +184,8 @@ ${s ? `<a class="ver" href="${s.url}">${esc(K.ver_servico)} →</a>` : ''}
 // Script comum das páginas internas: fecha o menu do celular e mede cliques no WhatsApp.
 export const SCRIPT_COMUM = `<script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-wa]');if(a){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'whatsapp_click',wa_origem:a.getAttribute('data-wa')});}
-var m=document.querySelector('.burger[open]');if(m&&(!m.contains(e.target)||e.target.closest('.painel a')))m.removeAttribute('open');});
+document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){if(!m.contains(e.target)||e.target.closest('.painel a,.mega a'))m.removeAttribute('open');});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){m.open=false;m.firstElementChild.focus();});});
 </script>`;
 
 /**
