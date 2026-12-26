@@ -79,7 +79,7 @@ O vendedor responde "Quero prospectar" ou "Não serve". Quando recusa, diz o mot
 
 ### 3. Ajuda a encontrar quem decide
 
-Achar a empresa é metade do caminho; a outra é saber com quem falar. O Proacta CRM busca os sócios, a diretoria e a gerência da empresa, com e-mail, telefone e LinkedIn quando estão disponíveis. Cada busca usa um crédito da cota do seu plano.
+Achar a empresa é metade do caminho; a outra é saber com quem falar. O Proacta CRM busca os sócios, a diretoria e a gerência da empresa, com e-mail, telefone e LinkedIn quando estão disponíveis. Cada busca de contatos usa um crédito da cota do seu plano.
 
 ### 4. Você conta o que aconteceu, e a IA registra
 

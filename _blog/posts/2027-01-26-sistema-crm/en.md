@@ -1,8 +1,8 @@
 # CRM System: What It Is and How to Choose the Right One
 
-A CRM system is the software that keeps every customer, every conversation and every deal in one place and shows the next step for each sale. CRM stands for customer relationship management. It's there so you don't lose sales because someone forgot.
+A CRM system is the software that keeps every customer, every conversation and every deal in one place and shows the next step for each sale. CRM stands for customer relationship management. It's there so you don't lose sales because someone forgot to follow up.
 
-You know the scene: a customer asks for a quote on Tuesday, the salesperson promises to get back to them and the week goes by. By the next Tuesday, the customer has bought from someone else. The contact was in a notebook, the conversation on a phone and the price in a spreadsheet. A CRM brings the three together and tells you when to call.
+You know the scene: a customer asks for a quote on Tuesday, the salesperson promises to get back to them and the week goes by. By the next Tuesday, the customer has bought from someone else. The contact info was in a notebook, the conversation on a phone and the price in a spreadsheet. A CRM brings the three together and tells you when to call.
 
 ## What does a CRM system do in practice?
 
@@ -10,10 +10,10 @@ It lets you know four things without asking anyone: who you're talking to, how m
 
 | Without a CRM | With a CRM |
 |---|---|
-| The contact stays on the salesperson's phone | The contact stays with the company |
+| Contact info stays on the salesperson's phone | Contact info stays with the company |
 | Following up depends on memory | The system tells you when to call |
-| "I think we'll have a good month" | Open value at each stage of the sale |
-| The salesperson leaves and takes the history along | The history stays |
+| "I think we'll have a good month" | The dollar value of open deals at each stage |
+| The salesperson leaves and takes the history with them | The history stays |
 
 The most common layout is the sales pipeline: a screen with columns such as "first contact", "quote sent" and "negotiation". Each deal is a card that moves from one column to the next.
 
@@ -32,7 +32,7 @@ For a small business, the distinction that matters is who you sell to:
 - **CRM for selling to businesses (B2B).** Fewer deals, higher values, more than one person deciding. It needs a pipeline, history and data about the client company. Example: a packaging manufacturer.
 - **CRM for selling to consumers (B2C).** Many contacts, quick sales, conversations by text or WhatsApp. It needs customer service, reminders and repeat purchases. Example: a clinic or a store.
 
-With the wrong type, the team tends to give up. A clinic doesn't need company data about its patients, and a manufacturer doesn't live on appointment reminders.
+With the wrong type, the team tends to give up. A clinic has no use for company records, and a manufacturer doesn't run on appointment reminders.
 
 ## How do you choose a CRM system?
 
@@ -41,9 +41,9 @@ Test it with real cases, not just with the vendor's demo. Bring five customers a
 1. **How much do you have to type?** Add a customer and count the fields.
 2. **Does it tell you what to do today?** Open the first screen. If it only shows charts, the main thing is missing.
 3. **Can the team use it on a phone?** Ask a salesperson to log a visit while out of the office.
-4. **Can you leave with your data?** Ask how to export everything before you sign.
+4. **Can you take your data with you if you leave?** Ask how to export everything before you sign.
 5. **Does it help you find new customers and the person who decides?** Or does it only store the contacts you already have?
-6. **Who helps you get started?** Importing the spreadsheet and training the team decide whether the CRM sticks.
+6. **Who helps you get started?** How well your spreadsheet is imported and your team is trained decides whether the CRM sticks.
 
 If the team doesn't use it during the trial, find out why before you sign.
 
@@ -65,7 +65,7 @@ The ratios in the table are an example, and they vary from one business to anoth
 
 ## What does Proacta CRM do differently?
 
-It already has the companies inside and helps you choose who to talk to. [Proacta CRM](https://proactacrm.com) (in Portuguese) is the CRM that Nocodeia built for companies that sell to other businesses in Brazil. Sign-up requires a CNPJ, the Brazilian company registration number, so it suits the team, branch or partner you have there. Four points set it apart from a CRM that only organizes the customers you already have.
+It comes with the companies already loaded and helps you choose who to talk to. [Proacta CRM](https://proactacrm.com) (in Portuguese) is the CRM that Nocodeia built for companies that sell to other businesses in Brazil. Sign-up requires a CNPJ, the Brazilian company registration number, so it suits the team, branch or partner you have there. Four points set it apart from a CRM that only organizes the customers you already have.
 
 ### 1. It comes with more than 28 million companies
 
@@ -79,7 +79,7 @@ The salesperson answers "I want to prospect" or "Not a fit". When they say no, t
 
 ### 3. It helps you find who decides
 
-Finding the company is half the way; the other half is knowing who to talk to. Proacta CRM looks for the company's partners, directors and managers, with email, phone and LinkedIn when available. Each search uses one credit from your plan's allowance.
+Finding the company is half the battle; the other half is knowing who to talk to. Proacta CRM looks for the company's owners, directors and managers, with email, phone and LinkedIn profile when available. Each contact search uses one credit from your plan's allowance.
 
 ### 4. You say what happened, and the AI records it
 
@@ -87,21 +87,21 @@ Instead of filling in a form, you write what happened. The AI records it and cre
 
 Putting it all together: a packaging manufacturer has five coffee roasters as good customers. It enters those companies, gets a list of similar ones in the region, picks ten, looks for who decides at each one and starts the week with a list of people to contact.
 
-Since this is our own product, check each point during the 14-day trial. To understand how the search for similar companies works, see our guide to [Brazil's open company database and B2B prospecting](/en/blog/brazil-company-database/).
+Since this is our own product, check each point during the 14-day trial (no credit card required). To understand how the search for similar companies works, see our guide to [Brazil's open company database and B2B prospecting](/en/blog/brazil-company-database/).
 
 ## When isn't Proacta CRM the best choice?
 
 When you sell to consumers, as a store, salon or clinic does, or when your customers are outside Brazil. Its strength is data on Brazilian companies.
 
-Two more things are worth knowing. The product is in beta, which means it still gets frequent adjustments and new features. And WhatsApp for salespeople inside the CRM is still being built.
+Two more things are worth knowing. The product is in beta, which means it still gets frequent adjustments and new features. And the built-in WhatsApp feature for salespeople is still in development.
 
 ## Do I need a CRM, or will a spreadsheet do?
 
 A spreadsheet works while a single person handles everything and remembers every deal. It's time to change when:
 
 - more than one person deals with the same customer;
-- a quote went unanswered because someone forgot;
-- you can't say how much you have under negotiation today;
+- a quote never got a follow-up because someone forgot;
+- you can't say how much you have in open deals today;
 - a salesperson left and nobody knows what they had agreed on.
 
 If one of these happens in your business, it's worth trying a CRM.
@@ -118,7 +118,7 @@ Yes, usually with a limit on users, contacts or features. It's good for building
 
 ### What is the best CRM for a small business?
 
-The one your team uses every day. If you sell to businesses, give weight to automatic data entry and to finding new customers. If you sell to consumers, give weight to messaging and reminders.
+The one your team uses every day. If you sell to businesses, prioritize automatic data entry and finding new customers. If you sell to consumers, prioritize messaging and reminders.
 
 ### How long does it take to set up a CRM?
 

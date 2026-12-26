@@ -28,7 +28,7 @@
     },
     "es": {
       "nome": "CRM",
-      "titulo": "Un solo lugar para tus ventas, con aviso cuando toca retomar cada presupuesto",
+      "titulo": "Un solo lugar para tus ventas, con aviso cuando toca retomar cada cotización",
       "prazo": "",
       "url": "/es/#crm"
     }
@@ -42,7 +42,7 @@
   "es": {
     "slug": "sistema-crm-que-es-y-como-elegir",
     "title": "Sistema CRM: qué es y cómo elegir el de tu empresa",
-    "description": "Un sistema CRM guarda clientes y ventas en un solo lugar. Mira cómo elegir, cuántas empresas prospectar y qué hace diferente Proacta CRM.",
+    "description": "Un sistema CRM guarda clientes y ventas en un solo lugar. Mira cómo elegir, cuántas empresas prospectar y en qué se diferencia Proacta CRM.",
     "image_alt": "Ilustración de un CRM vacío junto a Proacta CRM, que ya trae empresas parecidas y a quien decide"
   }
 }
