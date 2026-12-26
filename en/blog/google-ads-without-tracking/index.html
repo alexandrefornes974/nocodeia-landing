@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Aviso de cookies Nocodeia v1: precisa ser o PRIMEIRO item dentro do <head> -->
+<script>
+window.NOCODEIA_AVISO = {"namespace":"nocodeia","politica":"/en/privacy/#site","cor":"#0047FF","corTexto":"#1a1a1a","fonte":"inherit","semMarketing":false,"textos":{"essenciaisRotulo":"Essential","essenciais":"Needed for the site to work and to remember your cookie choice. They cannot be turned off.","estatisticasRotulo":"Statistics","estatisticas":"Count visits, show which pages interest people most and measure the site speed and errors, so we can improve the site.","aviso":"We use cookies to make the site work and, if you allow it, to understand how it is used and measure ads.","marketing":"Allow us to measure and personalize ads on Meta (Instagram/Facebook) and LinkedIn.","politica":"Privacy policy","aceitar":"Accept all","recusar":"Reject non-essential","escolher":"Choose","escolherAria":"Choose which cookies to allow","preferenciasTitulo":"Your cookie preferences","preferencias":"Turn each type on or off. You can change your mind at any time using the icon in the corner of the screen.","salvar":"Save and close","credito":"Cookie banner by Silktide"}};
+(function(w,d){var ns=w.NOCODEIA_AVISO.namespace,FILAS=["dataLayer","dataLayerGa4"];
+function lido(id){try{return localStorage.getItem("stcm."+ns+".consent."+id)}catch(e){return null}}
+function args(){return arguments}
+function estado(a,m){return{analytics_storage:a?"granted":"denied",ad_storage:m?"granted":"denied",ad_user_data:m?"granted":"denied",ad_personalization:m?"granted":"denied"}}
+var a=lido("analytics")==="true",m=lido("marketing")==="true",ini=estado(a,m);ini.wait_for_update=500;
+var antes=[args("consent","default",ini),args("set","ads_data_redaction",!m)];
+/* Google: a decisão "padrão" entra na frente de tudo, mesmo se a plataforma recriar a fila depois */
+function prep(f){if(!f.__nc){for(var i=antes.length-1;i>=0;i--)f.unshift(antes[i]);f.__nc=1}return f}
+FILAS.forEach(function(n){var atual=prep(w[n]||[]);try{Object.defineProperty(w,n,{configurable:true,enumerable:true,get:function(){return atual},set:function(v){atual=prep(v||[])}})}catch(e){w[n]=atual}});
+w.ncConsent={atualizar:function(a,m){var s=estado(a,m);FILAS.forEach(function(n){w[n].push(args("consent","update",s))});w.dataLayer.push({event:"nc_consent_update",nc_analytics:a,nc_marketing:m})}};
+})(window,document);
+</script>
+<script async src="/kit/aviso-cookies/v1/aviso-cookies.js"></script>
+<!-- Google Tag Manager: só depois do aceite (Estatísticas ou Marketing) e depois da página. A fila de dados existe desde o início. -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(w,d){var foi=0,pronto=0,ns=(w.NOCODEIA_AVISO&&w.NOCODEIA_AVISO.namespace)||'nocodeia';
+function lido(id){try{return localStorage.getItem('stcm.'+ns+'.consent.'+id)==='true'}catch(e){return false}}
+var ok=lido('analytics')||lido('marketing');
+function gtm(){if(foi||!ok||!pronto)return;foi=1;w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-W3GSX8NZ';d.head.appendChild(j);}
+function ja(){pronto=1;gtm();}
+function depois(){setTimeout(ja,5000);}
+if(d.readyState==='complete')depois();else w.addEventListener('load',depois);
+['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,ja,{once:true,passive:true});});
+var nc=w.ncConsent;if(nc&&nc.atualizar){var at=nc.atualizar;nc.atualizar=function(a,m){at(a,m);var antes=ok;ok=!!(a||m);if(ok&&!antes)ja();};}
+})(window,document);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Ads Without Tracking Is Money Down the Drain</title>
+<meta name="description" content="Before you run ads, bring together data from your website, Instagram, Facebook and the market. See how a skilled agency can help your return on investment.">
+<link rel="canonical" href="https://nocodeiaww.com/en/blog/google-ads-without-tracking/">
+<link rel="alternate" hreflang="pt-BR" href="https://nocodeiaww.com/blog/google-ads-sem-medir/">
+<link rel="alternate" hreflang="en" href="https://nocodeiaww.com/en/blog/google-ads-without-tracking/">
+<link rel="alternate" hreflang="es" href="https://nocodeiaww.com/es/blog/google-ads-sin-medir/">
+<link rel="alternate" hreflang="x-default" href="https://nocodeiaww.com/blog/google-ads-sem-medir/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0E0F14">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nocodeia">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Google Ads Without Tracking Is Money Down the Drain">
+<meta property="og:description" content="Before you run ads, bring together data from your website, Instagram, Facebook and the market. See how a skilled agency can help your return on investment.">
+<meta property="og:url" content="https://nocodeiaww.com/en/blog/google-ads-without-tracking/">
+<meta property="og:image" content="https://nocodeiaww.com/blog/img/google-ads-without-tracking.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fontes/space-grotesk.woff2) format("woff2")}:root{--bg:#0E0F14;--surface:#161821;--raise:#1D2030;--line:#2A2D3A;--text:#F2F3F7;--muted:#A6ABBC;--blue:#2B4BFF;--violet:#8A2BE2;--zap:#25D366;--grad:linear-gradient(100deg,var(--blue),var(--violet));--display:"Space Grotesk",system-ui,sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--wrap:min(1160px,100% - 2.5rem);}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}a{color:inherit}img{display:block;max-width:100%;height:auto}:focus-visible{outline:3px solid #8FA2FF;outline-offset:3px;border-radius:6px}.wrap{width:var(--wrap);margin-inline:auto}.pular{position:absolute;left:-999px;top:0;background:var(--text);color:var(--bg);padding:.6rem 1rem;z-index:30}.pular:focus{left:1rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;padding:.75rem 1.35rem;border-radius:12px;font:600 1rem/1.2 var(--body);text-decoration:none;border:0;cursor:pointer}.btn-main{background:var(--grad);color:#fff}.btn-zap{background:transparent;color:var(--text);border:1px solid var(--line)}.btn-zap svg{width:1.15rem;height:1.15rem;fill:var(--zap)}.topo{position:sticky;top:0;z-index:10;background:rgba(14,15,20,.97);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.25rem}.nav .logo img{width:120px;height:44px}.menu{display:flex;align-items:center;gap:1.4rem}.menu ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;font-size:.95rem;color:var(--muted)}.menu ul a{text-decoration:none;white-space:nowrap}.menu ul a:hover{color:var(--text)}.idiomas{display:flex;gap:.15rem;font-size:.8rem;font-weight:600}.idiomas a{min-width:2.2rem;min-height:2.2rem;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;text-decoration:none;color:var(--muted)}.idiomas a[aria-current]{color:var(--text);background:var(--line)}.nav .btn{min-height:2.6rem;padding:.55rem 1rem;font-size:.92rem}.burger{display:none;position:relative}.burger summary{list-style:none;cursor:pointer;min-width:2.75rem;min-height:2.75rem;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px}.burger summary::-webkit-details-marker{display:none}.burger summary svg{width:1.3rem;height:1.3rem;stroke:var(--text)}.burger .painel{position:absolute;right:0;top:calc(100% + .5rem);width:min(18rem,calc(100vw - 2rem));background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.6rem;display:grid;gap:.1rem;box-shadow:0 12px 30px rgba(0,0,0,.45)}.burger .painel a{padding:.7rem .8rem;border-radius:8px;text-decoration:none}.burger .painel a:hover{background:var(--raise)}.burger .idiomas{padding:.4rem .5rem 0;border-top:1px solid var(--line);margin-top:.3rem}.burger .painel{max-height:calc(100svh - 5.5rem);overflow:auto}.burger .painel details{border-bottom:1px solid var(--line)}.burger .painel details summary{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;position:relative;padding:.6rem 2rem .6rem .8rem;font-weight:600}.burger .painel details summary::after{content:"+";position:absolute;right:.8rem;top:.4rem;font-size:1.3rem;font-weight:400}.burger .painel details[open] summary::after{content:"–"}.burger .painel details summary:focus-visible{outline:3px solid #8FA2FF;border-radius:8px}.burger .painel small{display:block;color:var(--muted);font-size:.85rem;font-weight:400;line-height:1.35}.burger .painel details[open] small{display:none}.burger .painel details a{display:block;padding:.6rem .8rem .6rem 1.4rem}.sol{position:relative}.sol summary{list-style:none;cursor:pointer;white-space:nowrap}.sol summary::-webkit-details-marker{display:none}.sol summary::after{content:"";display:inline-block;width:.4rem;height:.4rem;margin-left:.45rem;border:solid;border-width:0 1.5px 1.5px 0;transform:translateY(-.15rem) rotate(45deg)}.sol summary:hover,.sol[open] summary{color:var(--text)}.mega{position:absolute;left:50%;transform:translateX(-40%);top:calc(100% + 1.4rem);width:44rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;box-shadow:0 12px 30px rgba(0,0,0,.45)}.mega b{display:block;padding:.4rem .7rem;font:700 1rem var(--display);color:#C9BEFF}.menu .mega a{display:block;padding:.55rem .7rem;border-radius:8px;color:var(--text);white-space:normal}.menu .mega a:hover{background:var(--raise)}.nav .logo{flex:none}.nav .btn-cta{white-space:nowrap}@media (max-width:1320px){.menu{gap:.9rem}.menu ul{gap:.85rem;font-size:.9rem}}@media (max-width:1240px){.menu>nav{display:none}.burger{display:block}}@media (max-width:760px){.menu>.idiomas,.menu>.btn-cta{display:none}.burger{display:block}}footer.site{border-top:1px solid var(--line);padding:2.5rem 0 5.5rem;color:var(--muted);font-size:.92rem}footer.site .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem}footer.site a{text-decoration:none}footer.site a:hover{color:var(--text)}footer.site nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem}.float-zap{position:fixed;right:1rem;bottom:1rem;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--zap);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:20}.float-zap svg{width:1.7rem;height:1.7rem;fill:#fff}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em}main{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(4rem,8vw,6rem)}.tag{display:inline-flex;align-items:center;min-height:1.9rem;padding:.2rem .75rem;border:1px solid rgba(175,160,255,.45);border-radius:999px;color:#C9BEFF;font:600 .8rem/1.2 var(--body);text-decoration:none;letter-spacing:.01em}a.tag:hover{border-color:#AFA0FF;color:#fff}.cabeca{max-width:46rem}.cabeca h1{font-size:clamp(2.3rem,5.5vw,3.9rem);line-height:1.04;margin:0}.cabeca p{color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem);margin:1rem 0 0}.filtro{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}.filtro button{min-height:2.6rem;padding:.45rem 1rem;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:600 .92rem var(--body);cursor:pointer}.filtro button:hover{color:var(--text)}.filtro button[aria-pressed="true"]{color:#fff;border-color:var(--violet);background:rgba(138,43,226,.16)}.filtro button span{font-weight:400;opacity:.75;margin-left:.3rem}.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(20rem,100%),1fr));gap:1.25rem;margin-top:2rem}.cartao{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s}.cartao:hover{border-color:#4A4F66}.cartao[hidden]{display:none}.cartao>img{width:100%;aspect-ratio:1200/630;object-fit:cover;background:var(--raise)}.cartao .corpo{display:flex;flex-direction:column;gap:.6rem;padding:1.25rem 1.3rem 1.4rem;flex:1}.cartao .linha{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem}.cartao .data{font-size:.85rem;color:var(--muted)}.cartao h2{font-size:1.25rem;line-height:1.22;max-width:none;margin:0}.cartao h2 a{text-decoration:none}.cartao h2 a::after{content:"";position:absolute;inset:0}.cartao p{color:var(--muted);font-size:.95rem;margin:0}.cartao .mais{margin-top:auto;padding-top:.3rem;color:#B9A6FF;font-weight:600;font-size:.92rem}.cartao .tag{position:relative;z-index:1}.cartao .faixa{aspect-ratio:1200/630;background:var(--grad);display:flex;flex-direction:column;justify-content:flex-end;gap:.4rem;padding:1.4rem}.cartao .faixa strong{font:700 clamp(2.6rem,5vw,3.6rem)/1 var(--display);letter-spacing:-.02em;color:#fff}.cartao .faixa span{color:#fff;font-size:.98rem;line-height:1.35;max-width:34ch}.cartao .cliente{font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}article{max-width:46rem;margin-inline:auto}.trilha{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}.volta{color:var(--muted);font-size:.95rem;text-decoration:none}.volta:hover{color:var(--text)}article h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.06;margin:1.1rem 0 1rem}.resumo{color:var(--muted);font-size:clamp(1.08rem,1.8vw,1.25rem);margin:0 0 1.1rem}.meta{display:flex;flex-wrap:wrap;gap:.3rem .9rem;color:var(--muted);font-size:.9rem;margin-bottom:2rem}.capa{margin:0 0 2.25rem}.capa img{width:100%;border-radius:18px;background:var(--raise)}.capa figcaption{font-size:.78rem;color:var(--muted);margin-top:.5rem}.conteudo{font-size:1.1rem;line-height:1.7;color:#E2E4EC}.conteudo>*:first-child{margin-top:0}.conteudo p{margin:0 0 1.25rem}.conteudo a{color:#B9A6FF}.conteudo a:hover{color:#D6CCFF}.conteudo h2{font-size:clamp(1.55rem,3vw,2rem);line-height:1.15;margin:3rem 0 .9rem;color:#fff;max-width:none;scroll-margin-top:5.5rem}.conteudo h3{font-size:1.25rem;line-height:1.25;margin:2rem 0 .6rem;color:#fff;scroll-margin-top:5.5rem}.conteudo ul,.conteudo ol{margin:0 0 1.4rem;padding-left:1.4rem}.conteudo li{margin-bottom:.5rem}.conteudo strong{color:#fff}.conteudo blockquote{margin:2rem 0;padding:1.2rem 1.4rem;border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 14px 14px 0;background:var(--surface);color:var(--text)}.conteudo blockquote p:last-child{margin:0}.conteudo code{font-size:.9em;background:var(--raise);padding:.1rem .4rem;border-radius:6px}.conteudo pre{background:#0A0B0F;border:1px solid var(--line);border-radius:12px;padding:1rem;overflow-x:auto}.conteudo pre code{background:none;padding:0}.conteudo table{width:100%;border-collapse:collapse;margin:0 0 1.5rem;font-size:.98rem;display:block;overflow-x:auto}.conteudo th,.conteudo td{border:1px solid var(--line);padding:.6rem .75rem;text-align:left;vertical-align:top}.conteudo th{background:var(--surface)}.conteudo img{border-radius:12px}.conteudo hr{border:0;border-top:1px solid var(--line);margin:2.5rem 0}.numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:.75rem;margin:.5rem 0 2.25rem}.numeros div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.35rem}.numeros strong{font:700 1.6rem/1.1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.numeros span{font-size:.88rem;line-height:1.4;color:var(--muted)}.fluxo{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.5rem 0 1.75rem;font-size:.9rem}.fluxo span{padding:.5rem .75rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.fluxo span.destaque{background:var(--grad);border-color:transparent;font-weight:600;color:#fff}.fluxo b{color:var(--muted);font-weight:400}.tela{margin:.5rem 0 2rem;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}.tela img{width:100%}.tela figcaption{padding:.75rem 1rem;border-top:1px solid var(--line);font-size:.88rem;line-height:1.5;color:var(--muted)}.chamada{margin:3.5rem 0 0;padding:clamp(1.6rem,4vw,2.5rem);border-radius:22px;background:var(--grad);color:#fff}.chamada .tag{border-color:rgba(255,255,255,.55);color:#fff}.chamada h2{font-size:clamp(1.6rem,3.2vw,2.2rem);line-height:1.12;margin:.9rem 0 .6rem;max-width:none}.chamada p{margin:0;opacity:.95;max-width:40rem}.chamada .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;margin-top:1.4rem}.btn-claro{background:#fff;color:#14152A}.chamada .btn-zap{border-color:rgba(255,255,255,.55);color:#fff}.chamada .btn-zap svg{fill:#fff}.chamada .ver{color:#fff;font-weight:600;font-size:.95rem}.autor{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:flex-start}.autor img{width:3rem;height:3rem;flex-shrink:0;object-fit:contain}.autor p{margin:0;font-size:.95rem;color:var(--muted)}.autor strong{color:var(--text)}@media (max-width:560px){.conteudo{font-size:1.04rem}.chamada .acoes .btn{width:100%}}.nc-calc{--sup:var(--surface);--borda:var(--line);--texto:var(--text);--suave:#D3D6E0;--apagado:var(--muted)}.pagina-larga h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.06;margin:1.1rem 0 1rem;max-width:22ch}.pagina-larga .intro{color:var(--muted);font-size:clamp(1.05rem,1.6vw,1.2rem);max-width:62ch;margin:0 0 2.25rem}.pagina-larga .bloco{max-width:46rem;margin:clamp(2.5rem,5vw,4rem) 0 0}.pagina-larga .bloco h2{font-size:clamp(1.4rem,2.6vw,1.75rem);line-height:1.2;margin:0 0 1rem;max-width:none}.pagina-larga .bloco p,.pagina-larga .bloco li{color:#E2E4EC}.pagina-larga .bloco p{margin:0 0 .9rem}.pagina-larga .bloco ul{padding-left:1.4rem;margin:0 0 1rem}.pagina-larga .bloco li{margin-bottom:.5rem}.pagina-larga .bloco a{color:#B9A6FF}.pagina-larga .avisos{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 14px 14px 0;padding:clamp(1rem,3vw,1.5rem)}.pagina-larga .avisos p{font-size:.98rem}.pagina-larga .avisos p:last-child{margin:0}.pagina-larga .tabela{overflow-x:auto;margin:0 0 1rem}.pagina-larga .tabela table{width:100%;border-collapse:collapse;font-size:.98rem}.pagina-larga .tabela th,.pagina-larga .tabela td{border:1px solid var(--line);padding:.55rem .75rem;text-align:left}.pagina-larga .tabela thead th,.pagina-larga .tabela tbody th{background:var(--surface)}.pagina-larga .chamada{max-width:46rem}.erro404{max-width:40rem;padding-block:clamp(1rem,5vw,3rem)}.erro404 .codigo{font:700 clamp(4rem,12vw,7rem)/1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:0}.erro404 h1{font-size:clamp(2rem,5vw,3rem);line-height:1.08;margin:.6rem 0 .8rem}.erro404 p{color:var(--muted);margin:0}.erro404 .acoes{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.75rem}.erro404 .contato{margin-top:2rem;font-size:.92rem}.erro404 .contato a{color:var(--text)}</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://nocodeiaww.com/en/blog/google-ads-without-tracking/#post","headline":"Google Ads Without Tracking Is Money Down the Drain","description":"Before you run ads, bring together data from your website, Instagram, Facebook and the market. See how a skilled agency can help your return on investment.","inLanguage":"en","datePublished":"2026-12-26","dateModified":"2026-12-26","image":"https://nocodeiaww.com/blog/img/google-ads-without-tracking.jpg","url":"https://nocodeiaww.com/en/blog/google-ads-without-tracking/","mainEntityOfPage":"https://nocodeiaww.com/en/blog/google-ads-without-tracking/","articleSection":"Website","author":{"@type":"Person","@id":"https://nocodeiaww.com/#fundador","name":"Alexandre Fornes","url":"https://nocodeiaww.com/sobre/"},"publisher":{"@type":"Organization","@id":"https://nocodeiaww.com/#empresa","name":"Nocodeia","sameAs":["https://www.linkedin.com/company/nocodeiaww/","https://www.instagram.com/nocodeiaww/","https://www.facebook.com/profile.php?id=61595488161472"],"logo":{"@type":"ImageObject","url":"https://nocodeiaww.com/assets/icon.png"}},"isPartOf":{"@type":"Blog","@id":"https://nocodeiaww.com/en/blog/#blog","name":"Nocodeia Blog"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://nocodeiaww.com/en/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://nocodeiaww.com/en/blog/"},{"@type":"ListItem","position":3,"name":"Google Ads Without Tracking Is Money Down the Drain","item":"https://nocodeiaww.com/en/blog/google-ads-without-tracking/"}]},{"@type":"FAQPage","@id":"https://nocodeiaww.com/en/blog/google-ads-without-tracking/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How do I know if Google Ads is working?","acceptedAnswer":{"@type":"Answer","text":"Divide what you spent in the period by the number of sales that came from the ads. If your sales take time to close, use three months instead of one. If that cost per sale is lower than the profit each sale brings before ad costs, the ads are paying off."}},{"@type":"Question","name":"What is a conversion in Google Ads?","acceptedAnswer":{"@type":"Answer","text":"It's an action you define as important and that someone takes after interacting with the ad, such as submitting a form, calling or buying."}},{"@type":"Question","name":"Can I track sales made on WhatsApp or in the store?","acceptedAnswer":{"@type":"Answer","text":"Yes, but it isn't automatic. The website records the click, your team records the sale and its source, and sales can be imported into Google Ads when there's something that links them to the click, such as the ad's code or the email left on the form."}},{"@type":"Question","name":"Do I need Google Analytics to track Google Ads?","acceptedAnswer":{"@type":"Answer","text":"It's not required, because Google Ads has its own conversion tracking. But Google Analytics helps you see what people did on the website and compare ads with your other channels. See which metrics to track on your website."}}]}]}
+</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Skip to content</a>
+<header class="topo">
+<div class="wrap nav">
+<a class="logo" href="/en/" aria-label="Nocodeia"><img src="/assets/logo_h.webp" alt="Nocodeia" width="120" height="44"></a>
+<div class="menu">
+<nav aria-label="Main"><ul><li><details class="sol"><summary>Solutions</summary><div class="mega"><div><b>Get found</b><a href="/en/seo-geo-agency/">SEO and GEO agency</a><a href="/en/#anuncios">Google Ads and Meta Ads</a><a href="/en/#website">Website design</a><a href="/en/#blog">AI blog</a><a href="/en/#carrossel">AI carousels</a><a href="/en/#video">AI videos and clones</a></div><div><b>Sell and serve</b><a href="/en/#ai-customer-service">AI agent for WhatsApp</a><a href="/en/#crm">CRM</a><a href="/en/#clientes-novos">B2B prospecting</a><a href="/en/#agenda">Calendar and reminders</a></div><div><b>Cut costs</b><a href="/en/#automation">Process automation</a><a href="/en/#systems-and-products">Custom systems</a><a href="/en/#bi">Results dashboard (BI)</a></div></div></details></li><li><a href="/en/seo-geo-agency/">Agency</a></li><li><a href="/en/cases/">Cases</a></li><li><a href="/en/blog/" aria-current="page">Blog</a></li><li><a href="/en/#sobre">About</a></li></ul></nav>
+<div class="idiomas" role="group" aria-label="Language"><a href="/blog/google-ads-sem-medir/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><a href="/en/blog/google-ads-without-tracking/" hreflang="en" lang="en" aria-current="page" title="English">EN</a><a href="/es/blog/google-ads-sin-medir/" hreflang="es" lang="es" title="Español">ES</a></div>
+<a class="btn btn-main btn-cta" href="/en/#diagnostico">Book an assessment</a>
+<details class="burger"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+<div class="painel"><details><summary>Get found<small>SEO, ads, website, blog, posts and videos</small></summary><a href="/en/seo-geo-agency/">SEO and GEO agency</a><a href="/en/#anuncios">Google Ads and Meta Ads</a><a href="/en/#website">Website design</a><a href="/en/#blog">AI blog</a><a href="/en/#carrossel">AI carousels</a><a href="/en/#video">AI videos and clones</a></details><details><summary>Sell and serve<small>AI agent, CRM, prospecting and calendar</small></summary><a href="/en/#ai-customer-service">AI agent for WhatsApp</a><a href="/en/#crm">CRM</a><a href="/en/#clientes-novos">B2B prospecting</a><a href="/en/#agenda">Calendar and reminders</a></details><details><summary>Cut costs<small>Automation, systems and data</small></summary><a href="/en/#automation">Process automation</a><a href="/en/#systems-and-products">Custom systems</a><a href="/en/#bi">Results dashboard (BI)</a></details><a href="/en/cases/">Cases</a><a href="/en/blog/" aria-current="page">Blog</a><a href="/en/#sobre">About</a><a href="/en/#como-funciona">How it works</a><a href="/en/#duvidas">FAQ</a><a href="/en/#diagnostico">Book an assessment</a><div class="idiomas" role="group" aria-label="Language"><a href="/blog/google-ads-sem-medir/" hreflang="pt-BR" lang="pt-BR" title="Português">PT</a><a href="/en/blog/google-ads-without-tracking/" hreflang="en" lang="en" aria-current="page" title="English">EN</a><a href="/es/blog/google-ads-sin-medir/" hreflang="es" lang="es" title="Español">ES</a></div></div>
+</details>
+</div>
+</div>
+</header>
+<main id="conteudo">
+<div class="wrap"><article>
+<div class="trilha"><a class="volta" href="/en/blog/">← All posts</a><a class="tag" href="/en/blog/?servico=website">Website</a></div>
+<h1>Google Ads Without Tracking Is Money Down the Drain</h1>
+<p class="resumo">Before you run ads, bring together data from your website, Instagram, Facebook and the market. See how a skilled agency can help your return on investment.</p>
+<div class="meta"><span>By Alexandre</span><span aria-hidden="true">·</span><time datetime="2026-12-26">December 26, 2026</time><span aria-hidden="true">·</span><span>11 min read</span></div>
+<figure class="capa"><img src="/blog/img/google-ads-without-tracking.jpg" alt="Illustration of two searches with the same cost per click and very different costs per sale" width="1200" height="630" fetchpriority="high"><figcaption>Nocodeia</figcaption></figure>
+<div class="conteudo">
+<p>There&#39;s no point in creating an ad before you have the facts in hand. Who visits your website? What do people ask on Instagram and Facebook? Who buys, and who&#39;s just looking? What is the market searching for? Without those answers, you pay to find out, click by click, what your own data could already tell you.</p>
+<p>You have a better chance of a return if you do it the other way around: first bring together the data from inside and outside your business, then decide who to advertise to, and only then spend the budget. This guide shows what to gather, what to track and how a skilled agency can help you with your return on investment.</p>
+<h2 id="what-information-do-you-need-before-creating-an-ad">What information do you need before creating an ad?</h2>
+<p>Combine what your business already knows with what the market shows. Much of it already exists; it&#39;s just scattered:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Where it comes from</th>
+<th>What it tells you for the ad</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Inside</strong></td>
+<td>Website</td>
+<td>Which pages attract people, where visitors come from and where they give up</td>
+</tr>
+<tr>
+<td><strong>Inside</strong></td>
+<td>Instagram and Facebook</td>
+<td>Which topics start conversations, who follows you and which questions keep coming up</td>
+</tr>
+<tr>
+<td><strong>Inside</strong></td>
+<td>WhatsApp and customer service</td>
+<td>The words customers use and what makes them hesitate</td>
+</tr>
+<tr>
+<td><strong>Inside</strong></td>
+<td>Sales</td>
+<td>Who buys, what they buy and how much profit they bring</td>
+</tr>
+<tr>
+<td><strong>Outside</strong></td>
+<td>Google searches</td>
+<td>What people look for and what&#39;s growing</td>
+</tr>
+<tr>
+<td><strong>Outside</strong></td>
+<td>Competitors on Google and in AI tools</td>
+<td>Who shows up instead of you and where there&#39;s room</td>
+</tr>
+</tbody></table>
+<p>For example, if the question you get most on Instagram is &quot;do you offer payment plans?&quot;, payment plans need to be in the ad and on the page. You already had that answer, for free.</p>
+<p>On their own, these pieces of data tell parts of the story. Together, they show who your customer is, where they are and what they search for.</p>
+<h2 id="why-isn-39-t-a-click-a-result">Why isn&#39;t a click a result?</h2>
+<p>Because a click only proves that someone opened your page. That person may have left in two seconds, been looking for a job or just been checking prices. In general, you pay for the click either way.</p>
+<p>Take a made-up custom furniture store that spent $9,000 over three months on two searches. The numbers were invented for the example:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>&quot;custom furniture&quot;</th>
+<th>&quot;custom kitchen price&quot;</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Spend</td>
+<td>$5,400</td>
+<td>$3,600</td>
+</tr>
+<tr>
+<td>Clicks</td>
+<td>900</td>
+<td>600</td>
+</tr>
+<tr>
+<td>Cost per click</td>
+<td>$6</td>
+<td>$6</td>
+</tr>
+<tr>
+<td>Leads</td>
+<td>54</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Cost per lead</td>
+<td>$100</td>
+<td>$120</td>
+</tr>
+<tr>
+<td>Sales</td>
+<td>3</td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>Cost per sale</strong></td>
+<td><strong>$1,800</strong></td>
+<td><strong>$300</strong></td>
+</tr>
+</tbody></table>
+<p>Notice how the decision changes depending on what the owner tracks:</p>
+<ul>
+<li><strong>Clicks only:</strong> a click costs the same on both searches. There&#39;s no way to tell which one is better.</li>
+<li><strong>Clicks and leads:</strong> the first one looks better. The owner would put more budget there.</li>
+<li><strong>All the way to the sale:</strong> the second one brought in 12 sales, versus 3 from the first, and cost less. That&#39;s where the budget should be.</li>
+</ul>
+<p>Tracking only half the journey also leads to the wrong decision. And the most important question is still open, one the dashboard doesn&#39;t answer: <strong>why</strong> does the second search sell more?</p>
+<h2 id="what-should-the-data-tell-you-before-you-spend">What should the data tell you before you spend?</h2>
+<p>It should answer three questions, in this order: who your ideal customer is, where your target audience is and which keywords they use. Each one leads to the next.</p>
+<h3 id="1-who-is-your-ideal-customer">1. Who is your ideal customer?</h3>
+<p>It&#39;s the profile of the people who are best for your business: they decide faster, spend more, come back and refer others. You&#39;ll find it in your sales. Look at the last 12 months and pick out the customers who brought the most profit. What do they have in common?</p>
+<p>At the furniture store, the owner thought the customer was &quot;anyone who wants furniture&quot;. Sales and Instagram conversations showed something else: the best customer has just picked up the keys to a new apartment and wants to start with the kitchen.</p>
+<h3 id="2-who-is-the-campaign-39-s-target-audience">2. Who is the campaign&#39;s target audience?</h3>
+<p>It&#39;s the part of the market where that ideal customer is: location, stage of life, income range, type of company. With the profile defined, the store stops advertising to the whole city and focuses on neighborhoods with newly finished buildings. The ad copy changes too: &quot;A custom kitchen for your first apartment&quot;.</p>
+<h3 id="3-which-keywords-does-that-customer-use">3. Which keywords does that customer use?</h3>
+<p>A keyword shows what the person wants at that moment. Compare four similar searches:</p>
+<table>
+<thead>
+<tr>
+<th>Search</th>
+<th>What the person wants</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;kitchen ideas&quot;</td>
+<td>Get inspired</td>
+<td>Attract them with content, without paying for the click</td>
+</tr>
+<tr>
+<td>&quot;custom furniture&quot;</td>
+<td>Research, not sure what they need yet</td>
+<td>Test with a small budget</td>
+</tr>
+<tr>
+<td>&quot;custom kitchen price&quot;</td>
+<td>Compare before buying</td>
+<td>Prioritize</td>
+</tr>
+<tr>
+<td>&quot;woodworking course&quot;</td>
+<td>Learn</td>
+<td>Block</td>
+</tr>
+</tbody></table>
+<p>A keyword with lots of searches isn&#39;t automatically a good one. A good keyword is the one your ideal customer types when they&#39;re close to buying.</p>
+<h2 id="what-does-nocodeia-do-to-make-your-budget-go-further">What does Nocodeia do to make your budget go further?</h2>
+<p>We do the work that comes before the ad, run the campaign and measure what it brought in. The difference is the order: data comes first.</p>
+<ol>
+<li><strong>Assessment.</strong> We look at your website, your social media, Google and your competitors. That gives us a starting point and a goal.</li>
+<li><strong>Tracking.</strong> We connect your website, Instagram and Facebook to the tools that record visits and leads, such as Google Analytics (GA4) and the Meta pixel. We also agree with your team on how to record each sale. The accounts are in your company&#39;s name.</li>
+<li><strong>Everything in one place.</strong> We bring together the data from inside and outside the business, with its history. It&#39;s your company&#39;s memory: it stays there when someone leaves or the campaign changes.</li>
+<li><strong>Analysis.</strong> Our business intelligence (BI) combines that data and shows where it&#39;s worth taking action. Based on that, we define with you the ideal customer, the keywords that deserve budget and the pages to improve.</li>
+<li><strong>Campaign.</strong> Only now do we create the ad, on Google, Instagram or Facebook, with the keyword, location and message the data pointed to.</li>
+<li><strong>Results.</strong> With sales recorded, we measure from the click to the sale. Every result goes back into the analysis and guides the next decision.</li>
+</ol>
+<p>The data shows the way, and a person decides with you.</p>
+<p>Here&#39;s what changes for the business owner:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Ads without data</th>
+<th>With Nocodeia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Choosing the keyword</td>
+<td>A guess, or the most searched one</td>
+<td>The one your ideal customer uses</td>
+</tr>
+<tr>
+<td>Who sees the ad</td>
+<td>The whole city</td>
+<td>The areas where buyers are</td>
+</tr>
+<tr>
+<td>What you track</td>
+<td>Clicks</td>
+<td>Leads and sales</td>
+</tr>
+<tr>
+<td>When a campaign underperforms</td>
+<td>Change the copy and hope</td>
+<td>The data shows whether the problem is the keyword, the page or your customer service</td>
+</tr>
+<tr>
+<td>What stays with the company</td>
+<td>Little or nothing</td>
+<td>The history, in your own accounts</td>
+</tr>
+</tbody></table>
+<h3 id="an-example-of-how-the-numbers-can-change">An example of how the numbers can change</h3>
+<p>Back to the furniture store: suppose each sale brings $1,500 in profit, before ad costs. These are made-up numbers, not a forecast, and they don&#39;t include the cost of the service:</p>
+<table>
+<thead>
+<tr>
+<th>Over three months</th>
+<th>Before combining the data</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Budget</td>
+<td>$9,000</td>
+<td>$9,000</td>
+</tr>
+<tr>
+<td>Where it went</td>
+<td>Two searches, whole city</td>
+<td>Searches the ideal customer makes, in the right neighborhoods</td>
+</tr>
+<tr>
+<td>Sales</td>
+<td>15</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Cost per sale</td>
+<td>$600</td>
+<td>$450</td>
+</tr>
+<tr>
+<td>Profit from sales</td>
+<td>$22,500</td>
+<td>$30,000</td>
+</tr>
+<tr>
+<td>Left after ad costs</td>
+<td>$13,500</td>
+<td>$21,000</td>
+</tr>
+<tr>
+<td><strong>Net return on ad spend</strong></td>
+<td><strong>150%</strong></td>
+<td><strong>233%</strong></td>
+</tr>
+</tbody></table>
+<p>The budget is the same. In the example, what changed was knowing who to advertise to. The cost per sale didn&#39;t drop to the $300 of the best search because, when you put more budget into just a few keywords, each new sale usually costs more. Actual results depend on your market.</p>
+<h2 id="what-should-you-track-in-google-ads">What should you track in Google Ads?</h2>
+<p>Track the whole journey, from the ad to the sale. In Google Ads, each important action a visitor takes after the click is called a <strong>conversion</strong>. In the table, an event is the automatic record of an action on the website, set up by whoever manages it.</p>
+<table>
+<thead>
+<tr>
+<th>What to track</th>
+<th>How to record it</th>
+<th>What it tells you</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>WhatsApp click</td>
+<td>Event on the website</td>
+<td>Who wanted to talk to you</td>
+</tr>
+<tr>
+<td>Form submitted</td>
+<td>Event on the confirmation</td>
+<td>Who left their details</td>
+</tr>
+<tr>
+<td>Phone call</td>
+<td>Click on the phone number on the website</td>
+<td>Who preferred to talk right away</td>
+</tr>
+<tr>
+<td>Quote sent</td>
+<td>CRM (the system that stores contacts and sales) or spreadsheet</td>
+<td>Which leads were good</td>
+</tr>
+<tr>
+<td>Sale and amount</td>
+<td>CRM, spreadsheet or online store</td>
+<td>How much the ad brought back</td>
+</tr>
+</tbody></table>
+<p>One thing to watch: a WhatsApp click shows intent, not a conversation. Some people open the app and never send anything. So compare the number of clicks with the messages you actually received.</p>
+<h2 id="what-39-s-the-most-common-tracking-mistake">What&#39;s the most common tracking mistake?</h2>
+<p>Counting the wrong action as a conversion. If &quot;visited the page&quot; or &quot;stayed 30 seconds&quot; counts as a result, the dashboard fills up with conversions while the phone stays silent.</p>
+<p>The problem goes beyond the report. In campaigns with automated bidding, Google decides how much to bid for each click, and it can use conversions to do so. Google itself separates two types in its <a href="https://support.google.com/google-ads/answer/10995103?hl=en" target="_blank" rel="noopener">help page on conversion goals</a>:</p>
+<ul>
+<li><strong>Primary action:</strong> appears in the &quot;Conversions&quot; column and can guide bidding.</li>
+<li><strong>Secondary action:</strong> is for observation only, in the &quot;All conversions&quot; column.</li>
+</ul>
+<p>In practice, keep as primary whatever is closest to money: leads, quotes and sales. Visits and time on page should be secondary. Otherwise, you teach the campaign to look for people who browse, not people who buy.</p>
+<h2 id="how-do-you-know-which-ad-brought-the-sale">How do you know which ad brought the sale?</h2>
+<p>Save where each lead came from and carry that information through to the sale. In four steps:</p>
+<ol>
+<li><strong>Identify the click.</strong> With auto-tagging turned on, which is an account setting, Google Ads adds a code for each click, called the GCLID, to the page address. The website stores that code and sends it along with the form.</li>
+<li><strong>Record it in the CRM.</strong> The lead goes in with name, date, source and the code. On WhatsApp, where the code doesn&#39;t come through on its own, use a page made just for the ad, with its own pre-written message on the button. That way, you know the lead came from there.</li>
+<li><strong>Log the outcome.</strong> The salesperson records whether the lead bought and for how much, or why the sale was lost.</li>
+<li><strong>Send the sale back to Google.</strong> You can <a href="https://support.google.com/google-ads/answer/7012522?hl=en" target="_blank" rel="noopener">import sales that were closed outside the website</a>. That way, the campaign learns from the people who bought, not just the people who clicked.</li>
+</ol>
+<p>The third step is the one that fails most often, because it depends on the team&#39;s habits. If your leads are still scattered, see <a href="/en/#crm">how a CRM organizes your sales</a>.</p>
+<p>Because personal data is involved, the website needs a cookie notice and a privacy policy that explains how that data is used.</p>
+<h2 id="5-minute-test-is-your-budget-in-the-right-place">5-minute test: is your budget in the right place?</h2>
+<p>Ask whoever manages your ads these questions:</p>
+<ol>
+<li>Who is our ideal customer, and what data is that based on?</li>
+<li>Why did we choose these keywords, and which ones did we block?</li>
+<li>How many leads and how many sales came from Google Ads last month?</li>
+<li>What is set as the primary conversion in the account?</li>
+<li>Is the Google Ads account in my company&#39;s name, and do I have access to it?</li>
+</ol>
+<p>If the answer is only about clicks and how many people saw the ad, you still don&#39;t know whether the ad makes a profit. The fifth question matters too: if the account isn&#39;t yours, you could lose the history when you change providers.</p>
+<h2 id="do-i-need-to-stop-advertising-until-everything-is-tracked">Do I need to stop advertising until everything is tracked?</h2>
+<p>You don&#39;t need to stop, but don&#39;t increase the budget before you&#39;re tracking. Start with your customer list and the questions you already get. Then record your leads and note which ad each sale came from.</p>
+<p>Once leads are being recorded, wait until you have enough data before cutting a search. Five clicks without a lead prove nothing. If you normally get 5 leads for every 100 clicks, 200 clicks with none is a warning sign. If what you sell is expensive or takes time to decide on, wait longer, because the sale may come weeks after the click.</p>
+<h2 id="faq">FAQ</h2>
+<h3 id="how-do-i-know-if-google-ads-is-working">How do I know if Google Ads is working?</h3>
+<p>Divide what you spent in the period by the number of sales that came from the ads. If your sales take time to close, use three months instead of one. If that cost per sale is lower than the profit each sale brings before ad costs, the ads are paying off.</p>
+<h3 id="what-is-a-conversion-in-google-ads">What is a conversion in Google Ads?</h3>
+<p>It&#39;s an action you define as important and that someone takes after interacting with the ad, such as submitting a form, calling or buying.</p>
+<h3 id="can-i-track-sales-made-on-whatsapp-or-in-the-store">Can I track sales made on WhatsApp or in the store?</h3>
+<p>Yes, but it isn&#39;t automatic. The website records the click, your team records the sale and its source, and sales can be imported into Google Ads when there&#39;s something that links them to the click, such as the ad&#39;s code or the email left on the form.</p>
+<h3 id="do-i-need-google-analytics-to-track-google-ads">Do I need Google Analytics to track Google Ads?</h3>
+<p>It&#39;s not required, because Google Ads has its own conversion tracking. But Google Analytics helps you see what people did on the website and compare ads with your other channels. See <a href="/en/blog/digital-marketing-metrics/">which metrics to track on your website</a>.</p>
+<h2 id="find-out-where-your-budget-is-going">Find out where your budget is going</h2>
+<p>In the free 45-minute assessment, we look at your business on Google and in AI tools with you, talk about your social media and ads, and show you the first step. See how our <a href="/en/seo-geo-agency/">SEO and GEO agency</a> works; it also manages Google Ads and Meta Ads. <a href="/en/#diagnostico">Book your assessment</a>.</p>
+
+</div>
+<aside class="chamada" aria-labelledby="chamada-titulo">
+<a class="tag" href="/en/#anuncios">Google Ads</a>
+<h2 id="chamada-titulo">Want this in your business?</h2>
+<p>The ideal customer, the right keyword and ads tracked all the way to the sale.  The assessment is free and takes 45 minutes. You leave with a fixed price and timeline.</p>
+<div class="acoes">
+<a class="btn btn-claro" href="/en/#diagnostico">Book a free assessment</a>
+<a class="btn btn-zap" href="https://wa.me/5511967886969?text=Hi!%20I%20found%20Nocodeia%20through%20the%20website%20and%20I%20need%20a%20website%20that%20shows%20up%20on%20Google%20and%20ChatGPT.%20I'd%20like%20to%20book%20the%20free%20assessment." data-wa="blog" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>Chat on WhatsApp</a>
+<a class="ver" href="/en/#anuncios">See the service →</a>
+</div>
+</aside>
+<div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>Alexandre, founder of Nocodeia</strong><br>25+ years in tech at companies like IBM, Xerox, DHL and Bosch. Today he ships products with no-code and AI in weeks.</p></div>
+</article></div>
+</main>
+<footer class="site">
+<div class="wrap cols">
+<div>Nocodeia · Campinas, Brazil<br>A.V.Fornes Tecnologia e Soluções Digitais LTDA · Tax ID (CNPJ) 10.393.653/0001-31<br><!--email_off--><a href="mailto:contato@nocodeiaww.com">contato@nocodeiaww.com</a><!--/email_off--><br>© 2026 Nocodeia. All rights reserved.</div>
+<nav aria-label="Footer"><a href="https://www.linkedin.com/company/nocodeiaww/" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.instagram.com/nocodeiaww/" target="_blank" rel="noopener me">Instagram</a><a href="https://www.facebook.com/profile.php?id=61595488161472" target="_blank" rel="noopener me">Facebook</a><a href="/en/cases/">Cases</a><a href="/en/seo-geo-agency/">SEO and GEO agency</a><a href="/en/blog/">Blog</a><a href="/en/privacy/">Privacy</a></nav>
+</div>
+</footer>
+<a class="float-zap" href="https://wa.me/5511967886969?text=Hi%2C%20I%20found%20Nocodeia%20through%20the%20website." data-wa="flutuante" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-wa]');if(a){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'whatsapp_click',wa_origem:a.getAttribute('data-wa')});}
+document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){if(!m.contains(e.target)||e.target.closest('.painel a,.mega a'))m.removeAttribute('open');});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.burger[open],.sol[open]').forEach(function(m){m.open=false;m.firstElementChild.focus();});});
+</script>
+</body>
+</html>

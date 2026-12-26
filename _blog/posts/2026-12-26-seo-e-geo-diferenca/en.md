@@ -77,7 +77,7 @@ AI answers change from one time to the next. So look at the trend over a few mon
 
 ## Where does business intelligence (BI) come in?
 
-Business intelligence, or BI, comes in when a spreadsheet is no longer enough. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. BI brings all of that into one place so you can decide what to do first. That data is stored in a data lake, a single repository that keeps the history of your website and your market.
+Business intelligence, or BI, comes in when a spreadsheet is no longer enough. Over time, the data spreads out: Google searches, website visits, messages from customers, competitors and AI answers. BI brings all of that into one place so you can decide what to do first. That data is stored in a single repository that keeps the history of your website and your market.
 
 An example: one page gets many visits and almost no leads. Another gets few visits, but almost all of them turn into conversations. Looking only at visits, you'd invest in the first one. When you combine the data, you see that the second deserves more attention.
 
