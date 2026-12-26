@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-26",
+  "updated": "2026-12-26",
+  "draft": false,
+  "image": "capa.jpg",
+  "image_credit": "Nocodeia",
+  "service": "site-seo-geo",
+  "keyword": "google ads conversão",
+  "audience": "pme",
+  "pt": {
+    "slug": "google-ads-sem-medir",
+    "title": "Google Ads sem medir é jogar dinheiro fora: como ter retorno",
+    "description": "Antes do anúncio, junte os dados do site, do Instagram, do Facebook e do mercado. Veja como uma agência capacitada pode ajudar no retorno do investimento.",
+    "image_alt": "Ilustração de duas buscas com o mesmo custo por clique e custos por venda bem diferentes"
+  },
+  "chamada": {
+    "pt": {
+      "nome": "Google Ads",
+      "titulo": "Cliente ideal, palavra certa e anúncio medido até a venda",
+      "prazo": "",
+      "url": "/#anuncios"
+    },
+    "en": {
+      "nome": "Google Ads",
+      "titulo": "The ideal customer, the right keyword and ads tracked all the way to the sale",
+      "prazo": "",
+      "url": "/en/#anuncios"
+    },
+    "es": {
+      "nome": "Google Ads",
+      "titulo": "Cliente ideal, palabra clave correcta y anuncios medidos hasta la venta",
+      "prazo": "",
+      "url": "/es/#anuncios"
+    }
+  },
+  "en": {
+    "slug": "google-ads-without-tracking",
+    "title": "Google Ads Without Tracking Is Money Down the Drain",
+    "description": "Before you run ads, bring together data from your website, Instagram, Facebook and the market. See how a skilled agency can help your return on investment.",
+    "image_alt": "Illustration of two searches with the same cost per click and very different costs per sale"
+  },
+  "es": {
+    "slug": "google-ads-sin-medir",
+    "title": "Google Ads sin medir es tirar el dinero: cómo obtener retorno",
+    "description": "Antes del anuncio, reúne los datos del sitio, Instagram, Facebook y el mercado. Descubre cómo una agencia capacitada puede ayudarte con el retorno de la inversión.",
+    "image_alt": "Ilustración de dos búsquedas con el mismo costo por clic y costos por venta muy distintos"
+  }
+}
