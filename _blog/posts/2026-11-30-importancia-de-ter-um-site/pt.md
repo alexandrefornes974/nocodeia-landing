@@ -127,4 +127,4 @@ O antigo Pixel do Facebook hoje se chama Pixel da Meta. Crie no Gerenciador de E
 
 ## Por onde começar?
 
-Abra o seu Instagram e veja para onde vai o link da bio. Se ele não leva a uma página com seus serviços e contato, comece por aí. No diagnóstico grátis de 45 minutos, olhamos o seu site junto com você. Depois, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis](/#vaga).
+Abra o seu Instagram e veja para onde vai o link da bio. Se ele não leva a uma página com seus serviços e contato, comece por aí. No diagnóstico grátis de 45 minutos, olhamos o seu site junto com você. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).

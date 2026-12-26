@@ -116,4 +116,4 @@ A base aberta do CNPJ é gratuita, mas exige trabalho técnico para usar. O Proa
 
 ## Por onde começar?
 
-Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Se quiser montar a prospecção junto com a gente, ou avaliar se o seu processo pede um agente sob medida, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho definido e, depois, recebe o valor e o prazo por escrito.
+Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Se quiser montar a prospecção junto com a gente, ou avaliar se o seu processo pede um agente sob medida, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho definido e com preço e prazo fechados.

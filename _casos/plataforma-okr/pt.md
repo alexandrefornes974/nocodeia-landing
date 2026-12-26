@@ -79,7 +79,7 @@ A ferramenta pronta resolve rápido quando há orçamento e o processo cabe nela
 
 ### Quanto tempo leva para montar uma plataforma de OKR?
 
-Depende do número de papéis, das regras de aprovação e das integrações. Você recebe o valor e o prazo por escrito depois do diagnóstico grátis. Sistemas internos como este costumam levar de 1 a 3 meses.
+Depende do número de papéis, das regras de aprovação e das integrações. O preço e o prazo saem fechados do diagnóstico grátis. Sistemas internos como este costumam levar de 1 a 3 meses.
 
 ## Sua gestão de metas ainda vive em planilha?
 

@@ -66,7 +66,7 @@ Compare o resultado com o custo de manter código próprio: servidor, manutenç�
 Começamos rápido com no-code para validar e partimos para código sob medida quando o negócio pede. É assim que trabalhamos com startups:
 
 1. **Diagnóstico grátis de 45 minutos.** Entendemos o produto, o momento da startup e onde dói. Veja [como funciona o diagnóstico](/#como-funciona).
-2. **Escopo com valor e prazo por escrito.** Você sabe quanto vai pagar e quando recebe, antes de começar.
+2. **Escopo com preço e prazo fechados.** Você sabe quanto vai pagar e quando recebe, antes de começar.
 3. **MVP no ar em 2 a 6 semanas.** No-code, código ou a combinação dos dois, conforme o que o produto precisa. É o nosso [MVP de produto no ar em semanas](/#servicos).
 4. **Migração por partes.** Quando os sinais da seção anterior aparecem, reescrevemos em código primeiro a parte que mais dói, mantendo no ar o que já funciona.
 
@@ -110,4 +110,4 @@ Nos planos de nuvem, o n8n cobra por execuções de fluxo por mês, então o cus
 
 ## Sua startup chegou ao limite do no-code?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu produto, aponta quais sinais já apareceram e diz se é hora de migrar ou de continuar no no-code. Depois, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu produto, aponta quais sinais já apareceram e diz se é hora de migrar ou de continuar no no-code. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).

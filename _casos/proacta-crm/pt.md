@@ -74,7 +74,7 @@ Para ver o produto em ação numa prospecção de verdade, leia o nosso guia de 
 
 ### Quanto tempo leva para criar um CRM sob medida?
 
-O MVP do Proacta CRM ficou pronto em 2 semanas. Na Nocodeia, um MVP leva de 2 a 6 semanas, e sistemas maiores, de 1 a 3 meses, sempre entregues em fatias que já vão para o ar. Você recebe o prazo por escrito depois do diagnóstico grátis.
+O MVP do Proacta CRM ficou pronto em 2 semanas. Na Nocodeia, um MVP leva de 2 a 6 semanas, e sistemas maiores, de 1 a 3 meses, sempre entregues em fatias que já vão para o ar. O prazo sai fechado do diagnóstico grátis.
 
 ### Vale mais a pena criar um CRM próprio ou assinar um pronto?
 

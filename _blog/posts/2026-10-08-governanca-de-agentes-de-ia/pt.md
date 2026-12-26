@@ -74,7 +74,7 @@ Construímos [sistemas internos e agentes sob medida](/#servicos), programados e
 5. **Acesso por perfil.**
 6. **LGPD considerada desde o desenho.**
 
-O caminho começa com um [diagnóstico grátis de 45 minutos](/#como-funciona), passa por um escopo com valor e prazo por escrito e chega ao sistema interno em 1 a 3 meses.
+O caminho começa com um [diagnóstico grátis de 45 minutos](/#como-funciona), passa por um escopo com preço e prazo fechados e chega ao sistema interno em 1 a 3 meses.
 
 Já construímos o Proacta CRM, um CRM (sistema de gestão de clientes) de vendas com agente de prospecção no LinkedIn, e uma plataforma de gestão de metas (OKR) para estrutura corporativa. Veja os [projetos que já entregamos](/#casos). O fundador tem mais de 25 anos em tecnologia, em empresas como IBM, Xerox, DHL e Bosch, e você fala direto com ele do começo ao fim.
 
@@ -102,4 +102,4 @@ Existe. O NIST AI RMF, do instituto de padrões dos Estados Unidos, é uma refer
 
 ## Sua empresa já tem agentes de IA sem regra clara?
 
-No diagnóstico gratuito de 45 minutos, a gente olha os agentes que a sua área usa ou planeja, ajuda a classificar cada um e mostra como construir com controle desde o início. Depois, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha os agentes que a sua área usa ou planeja, ajuda a classificar cada um e mostra como construir com controle desde o início. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).

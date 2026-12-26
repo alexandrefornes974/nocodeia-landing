@@ -180,7 +180,7 @@ como_funciona:
     - titulo: Protótipo em 48 horas
       texto: Você clica no fluxo antes de assinar qualquer contrato.
     - titulo: No ar em semanas
-      texto: Prazo por escrito. Contas e dados no nome da sua empresa.
+      texto: Prazo fechado. Contas e dados no nome da sua empresa.
     - titulo: Evolução contínua
       texto: Novas funções, conteúdo, ajustes de SEO e monitoramento da IA, mês a mês.
 
@@ -246,7 +246,7 @@ diagnostico:
 # Bloco no fim de cada post e case do blog (o nome e o prazo do serviço vêm da aba correspondente acima)
 chamada:
   titulo: Quer isso na sua empresa?
-  nota: O diagnóstico é grátis e leva 45 minutos. Depois, você recebe o valor por escrito e só então decide.
+  nota: O diagnóstico é grátis e leva 45 minutos. Você sai com preço e prazo fechados.
   botao: Agendar diagnóstico grátis
   ver_servico: Ver o serviço
 

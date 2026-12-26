@@ -89,4 +89,4 @@ A automação sem IA segue regras fixas, como "se chegou um formulário, crie o 
 
 ## Quer saber por qual tarefa a sua empresa deve começar?
 
-No diagnóstico gratuito de 45 minutos, a gente olha a rotina de marketing e vendas da sua empresa e aponta a primeira automação que dá retorno. Depois, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha a rotina de marketing e vendas da sua empresa e aponta a primeira automação que dá retorno. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).

@@ -76,7 +76,7 @@ Dá para montar em cinco passos, como mostra o [guia da Exame](https://exame.com
 4. **Dê ações a ele.** Consultar a agenda, registrar o pedido na planilha, avisar o vendedor.
 5. **Teste antes de pôr no ar.** Converse com o agente como se fosse um cliente difícil. Tente confundi-lo.
 
-Na Nocodeia, construímos agentes programados sob medida, e o caminho começa antes do passo 1: um [diagnóstico grátis de 45 minutos](/#como-funciona) para entender o atendimento, depois um escopo com valor e prazo por escrito, e a entrega costuma levar de 2 a 4 semanas.
+Na Nocodeia, construímos agentes programados sob medida, e o caminho começa antes do passo 1: um [diagnóstico grátis de 45 minutos](/#como-funciona) para entender o atendimento, depois um escopo com preço e prazo fechados, e a entrega costuma levar de 2 a 4 semanas.
 
 Construímos agentes como o de prospecção no LinkedIn do Proacta CRM e os agentes de conteúdo da Amore Totale (veja os [projetos que já entregamos](/#casos)), e os erros que mais vemos são sempre os mesmos:
 
@@ -120,4 +120,4 @@ Dá, e é um bom caminho para começar. O n8n é uma ferramenta de automação v
 
 ## Quer um agente completo atendendo o seu WhatsApp?
 
-Em 45 minutos de diagnóstico gratuito, a gente olha o seu atendimento e mostra qual dos três caminhos faz sentido para a sua empresa. Depois, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis de 45 minutos](/#vaga).
+Em 45 minutos de diagnóstico gratuito, a gente olha o seu atendimento e mostra qual dos três caminhos faz sentido para a sua empresa. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis de 45 minutos](/#vaga).

@@ -1,6 +1,6 @@
 # Nocodeia
 
-> A Nocodeia (Nocodeia Worldwide) é uma empresa de IA de Campinas (SP). Cria sites, agentes de IA, CRM, automações e sistemas sob medida para pequenas e médias empresas venderem mais e reduzirem custos. Também cuida de SEO, GEO e anúncios. O diagnóstico de 45 minutos é grátis; depois dele, o cliente recebe o valor e o prazo por escrito e só então decide.
+> A Nocodeia (Nocodeia Worldwide) é uma empresa de IA de Campinas (SP). Cria sites, agentes de IA, CRM, automações e sistemas sob medida para pequenas e médias empresas venderem mais e reduzirem custos. Também cuida de SEO, GEO e anúncios. O diagnóstico de 45 minutos é grátis, e o cliente sai dele com preço e prazo fechados.
 
 Fundador: Alexandre Fornes, mais de 25 anos em tecnologia em empresas como IBM, Xerox, DHL, Bosch, Rocket.Chat e Neoway. Mestrado em Business Analytics pela Hult International Business School (EUA). A primeira conversa é sempre com ele.
 
@@ -28,7 +28,7 @@ Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e 
 
 ## Perguntas frequentes
 
-- **Quanto custa?** Depende do que a empresa precisa. Depois do diagnóstico grátis, o cliente recebe o valor por escrito, com o que é pago uma vez separado do que é mensal.
+- **Quanto custa?** Depende do que a empresa precisa. O cliente sai do diagnóstico grátis com o preço fechado; o que é pago uma vez fica separado do que é mensal.
 - **Em quanto tempo fica pronto?** Sites, agentes de IA e automações levam de 1 a 6 semanas. Sistemas maiores, de 1 a 3 meses.
 - **Vocês garantem o primeiro lugar no Google?** Não. Ninguém controla o resultado do Google ou das IAs.
 - **De quem são o site, as contas e os dados?** Do cliente, desde o primeiro dia.

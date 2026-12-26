@@ -116,4 +116,4 @@ Segundo o O Tempo, quem usa o ChatGPT para pesquisar uma compra descreve o que q
 
 ## Por onde começar?
 
-Faça hoje os quatro passos de conferência nos produtos mais vendidos. Se quiser ajuda, [marque seu diagnóstico grátis](/#vaga) de 45 minutos: olhamos uma página de produto da sua loja junto com você. Depois, você recebe o valor e o prazo por escrito.
+Faça hoje os quatro passos de conferência nos produtos mais vendidos. Se quiser ajuda, [marque seu diagnóstico grátis](/#vaga) de 45 minutos: olhamos uma página de produto da sua loja junto com você. Você sai com preço e prazo fechados.
