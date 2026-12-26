@@ -70,13 +70,13 @@ Resolva primeiro a causa que o teste apontou. Por situação:
 - **Hostinger com site criado antes de 21/09/2026:** pergunte ao suporte se o seu site já usa renderização no servidor.
 - **Texto em imagem:** reescreva como texto de verdade os serviços, o endereço, o telefone, o horário e os preços. A imagem fica de apoio.
 - **Robôs bloqueados ou site fora do Google:** o passo a passo de robots.txt e Search Console está no guia sobre [como fazer a sua empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
-- **Construtor que não deixa entregar o texto pronto:** refaça as páginas principais (início, serviços e contato) com o texto pronto no código. É o tipo de trabalho do nosso serviço [Site que o Google e a IA recomendam](/#servicos).
+- **Construtor que não deixa entregar o texto pronto:** refaça as páginas principais (início, serviços e contato) com o texto pronto no código. É o tipo de trabalho do nosso serviço de [criação de site com IA](/#site).
 
 ## Quando o construtor de IA basta e quando vale chamar alguém?
 
 O construtor basta para começar se o site passou no teste, tem texto que responde às dúvidas do cliente e está no Search Console. Vale chamar ajuda quando o site não passa no teste, quando a empresa depende de ser encontrada (serviço local ou venda para outras empresas) ou quando você quer blog e medição.
 
-Para a parte da medição, veja como [medir de onde vêm os clientes que chegam pelo site](/blog/metricas-de-marketing-digital/). Na nossa avaliação, o erro mais caro é descobrir meses depois que o site nunca foi lido. Site bonito que ninguém encontra não fatura.
+Para a parte da medição, veja como [medir de onde vêm os clientes que chegam pelo site](/blog/metricas-de-marketing-digital/). Na nossa avaliação, o erro mais caro é descobrir meses depois que o site nunca foi lido. Site bonito que ninguém encontra não fatura. Se o seu site já existe e o problema é ser encontrado, esse é o trabalho da nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/).
 
 ## Perguntas frequentes
 
@@ -102,4 +102,4 @@ Cadastre o site no Google Search Console, que é gratuito, envie o sitemap (a li
 
 ## Por onde começar?
 
-Faça o teste de 5 minutos hoje, na página inicial e na de serviços. Se o texto não aparecer no código, ou se você não quiser mexer nisso sozinho, veja [como funciona o diagnóstico de 45 minutos](/#como-funciona) e [marque seu diagnóstico grátis](/#vaga): olhamos o seu site junto com você e você sai com preço e prazo fechados para resolver.
+Faça o teste de 5 minutos hoje, na página inicial e na de serviços. Se o texto não aparecer no código, ou se você não quiser mexer nisso sozinho, veja [como funciona o diagnóstico de 45 minutos](/#como-funciona) e [marque seu diagnóstico grátis](/#vaga): olhamos o seu site junto com você e, depois, enviamos por escrito o valor e o prazo para resolver.

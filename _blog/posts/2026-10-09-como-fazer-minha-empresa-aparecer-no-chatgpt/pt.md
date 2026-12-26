@@ -63,7 +63,7 @@ Aplicamos no nosso site o mesmo checklist. O que está no ar:
 6. **Google Search Console e Bing Webmaster Tools** configurados em 03/10/2026, com o sitemap enviado.
 7. **Blog semanal em português, inglês e espanhol**, escrito com agentes de IA e aprovado por uma pessoa antes de ir ao ar.
 
-Ainda é cedo para medir quantas citações isso traz; o que fizemos foi tirar os obstáculos do caminho do robô. É o trabalho do serviço [Site que o Google e a IA recomendam](/#servicos): reformulação do site, SEO, GEO (ajustes para o site ser lido e citado por IAs como ChatGPT e Gemini) e blog automatizado, em 2 a 4 semanas, mais o blog mensal. Veja também os [projetos que já saíram do papel](/#casos).
+Ainda é cedo para medir quantas citações isso traz; o que fizemos foi tirar os obstáculos do caminho do robô. É o trabalho do serviço de [criação de site com IA](/#site): reformulação do site, SEO, GEO (ajustes para o site ser lido e citado por IAs como ChatGPT e Gemini) e blog automatizado, em 2 a 4 semanas, mais o blog mensal. Veja também os [projetos que já saíram do papel](/#casos). Tem loja virtual? Veja o que é [comércio agêntico](/blog/comercio-agentico/) e o que a IA lê no catálogo.
 
 ## Dá para pagar para aparecer no ChatGPT?
 
@@ -101,4 +101,4 @@ Tem. Segundo o Canaltech, no Brasil desde agosto, nos planos gratuito e Go, sepa
 
 ## Por onde começar?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu site com você e mostra o que falta para os robôs lerem e para ele responder às perguntas dos seus clientes. Depois, a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/) pode cuidar do trabalho com você. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu site com você e mostra o que falta para os robôs lerem e para ele responder às perguntas dos seus clientes. Depois, a nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/) pode cuidar do trabalho com você. Nesse caso, você recebe o valor e o prazo por escrito. [Marque seu diagnóstico grátis](/#vaga).

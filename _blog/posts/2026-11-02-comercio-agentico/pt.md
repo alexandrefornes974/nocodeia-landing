@@ -1,4 +1,4 @@
-# Comércio agêntico: o que a IA lê no catálogo da sua loja
+# Comércio agêntico: o que é e como a IA lê a sua loja
 
 Comércio agêntico é a compra feita com ajuda de um agente de IA, que pesquisa, compara e, em alguns casos, fecha o pedido pelo cliente. Para escolher, o agente consulta os dados da loja: produto, preço, estoque, frete e condições de venda. Se ele não entende a oferta, dificilmente a escolhe.
 
@@ -76,7 +76,7 @@ Comece pelos mais vendidos, nesta ordem:
 7. **Marca e código de barras** em cada variação.
 8. **Dados estruturados de produto** na página.
 
-Essas mesmas correções ajudam o Google e o cliente que compra pelo celular. Se não quiser fazer sozinho, é o trabalho do nosso serviço [Site que o Google e a IA recomendam](/#servicos), que para loja virtual inclui dados estruturados de produto e a configuração do Google Merchant Center.
+Essas mesmas correções ajudam o Google e o cliente que compra pelo celular. Se não quiser fazer sozinho, é o trabalho do nosso serviço de [criação de site com IA](/#site), que para loja virtual inclui dados estruturados de produto e a configuração do Google Merchant Center.
 
 ## Como é um agente que consulta o catálogo por dentro?
 
@@ -116,4 +116,4 @@ Segundo o O Tempo, quem usa o ChatGPT para pesquisar uma compra descreve o que q
 
 ## Por onde começar?
 
-Faça hoje os quatro passos de conferência nos produtos mais vendidos. Se quiser ajuda, [marque seu diagnóstico grátis](/#vaga) de 45 minutos: olhamos uma página de produto da sua loja junto com você, e você sai com preço e prazo fechados.
+Faça hoje os quatro passos de conferência nos produtos mais vendidos. Se quiser ajuda, [marque seu diagnóstico grátis](/#vaga) de 45 minutos: olhamos uma página de produto da sua loja junto com você. Depois, você recebe o valor e o prazo por escrito.

@@ -86,7 +86,7 @@ Monte o agente com um escopo pequeno e claro. Agente de IA, aqui, é um assisten
 4. **Passagem para uma pessoa:** decida quando o agente chama a equipe e como ele entrega o resumo da conversa.
 5. **Posição do chat:** coloque o chat onde a dúvida aparece, como a página de produto ou de preços.
 
-Se preferir não montar sozinho, a Nocodeia constrói [agentes de IA sob medida](/#servicos), programados para o seu caso. Os custos de um projeto assim se dividem em montagem, modelo de IA, hospedagem e manutenção. Na Nocodeia, o preço e o prazo saem fechados do diagnóstico grátis de 45 minutos.
+Se preferir não montar sozinho, a Nocodeia constrói [agentes de IA sob medida](/#servicos), programados para o seu caso. Os custos de um projeto assim se dividem em montagem, modelo de IA, hospedagem e manutenção. Na Nocodeia, você recebe o valor e o prazo por escrito depois do diagnóstico grátis de 45 minutos.
 
 ## Como treinar o agente no chat do site antes de abrir o WhatsApp?
 

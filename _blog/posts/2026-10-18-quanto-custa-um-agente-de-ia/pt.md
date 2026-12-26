@@ -21,7 +21,7 @@ São cinco: modelo de IA, canal, servidor ou plataforma, montagem e o tempo do h
 | Modelo de IA | Por token de entrada (o que o modelo lê) e de saída (o que ele escreve) | Claude Sonnet 5.5: US$ 2 por milhão de tokens de entrada e US$ 10 por milhão de saída, na [página de preços da Claude](https://claude.com/pricing), consultada em outubro de 2026 |
 | Canal | No WhatsApp, a Meta cobra por mensagem entregue, com preço por categoria | Desde 1º de outubro de 2026, a resposta dentro da janela de 24 horas aberta pelo cliente custa R$ 0,035 no Brasil a partir da 1.001ª mensagem do mês, por número, segundo a [documentação de preços do WhatsApp](https://developers.facebook.com/docs/whatsapp/pricing) |
 | Servidor ou plataforma | Hospedagem, banco de dados ou mensalidade de ferramenta | Depende de como o agente é construído |
-| Montagem e ajustes | Projeto com escopo definido | Preço fechado depois do diagnóstico |
+| Montagem e ajustes | Projeto com escopo definido | Valor por escrito depois do diagnóstico |
 | Humano de retaguarda | Tempo da equipe nos casos que o agente passa adiante | Depende da regra de passagem |
 
 Mensagem de modelo é o texto pré-aprovado que a empresa usa para puxar conversa ou avisar o cliente fora da janela. O detalhe de [quanto custam as mensagens do WhatsApp para um agente](/blog/agente-de-ia-para-whatsapp/) está no nosso guia sobre o tema.
@@ -74,7 +74,7 @@ Um aviso contra a conta otimista: a Claude dá 50% de desconto no processamento 
 Colocando os controles no projeto desde o começo, e não depois da primeira fatura. Nós construímos agentes programados sob medida, como o agente de prospecção do Proacta CRM e a [Amora, agente de atendimento da Amore Totale](/casos/amore-totale/). O caminho é sempre o mesmo:
 
 1. **Diagnóstico grátis de 45 minutos** para entender o atendimento e o volume de conversas.
-2. **Escopo com preço e prazo fechados**, já considerando o volume de conversas do diagnóstico.
+2. **Escopo com valor e prazo por escrito**, já considerando o volume de conversas do diagnóstico.
 3. **Entrega, em geral, em 2 a 4 semanas**, já com quatro controles: modelo menor na triagem, cache das instruções, limite de trocas com passagem para humano e alerta de gasto.
 
 Eles se somam às [regras de controle para cada agente](/blog/governanca-de-agentes-de-ia/) que já descrevemos, como aprovação humana nas ações de risco e trilha de auditoria.
@@ -109,4 +109,4 @@ Há ferramentas com planos gratuitos limitados, bons para testar. Um agente em p
 
 ## Quer saber quanto vai custar o agente da sua startup?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e o volume de conversas e diz com franqueza se vale ter um agente. Você sai com preço e prazo fechados para [agentes de IA sob medida](/#servicos). [Marque seu diagnóstico grátis de 45 minutos](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e o volume de conversas e diz com franqueza se vale ter um agente. Depois, você recebe por escrito o valor e o prazo do seu [agente de IA sob medida](/#ia-no-atendimento). [Marque seu diagnóstico grátis de 45 minutos](/#vaga).

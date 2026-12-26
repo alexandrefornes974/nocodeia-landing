@@ -1,0 +1,17 @@
+/* Complemento da página de sistema sob medida (o resto vem de agencia/estilo.css). */
+.os{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.55rem 0;border-top:1px solid #EAECF0}
+.os:first-of-type{border-top:0}
+.os span{color:#475467}
+.os b{display:block;color:#101828}
+.os i{font-style:normal;font-weight:600;font-size:.8125rem;white-space:nowrap;border-radius:6px;padding:.15rem .5rem;background:#EAECF0;color:#344054}
+.os .ok{background:#D1FADF;color:#05603A}
+.os .an{background:#FEF0C7;color:#93370D}
+.sm .q4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nsm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.25rem,3vw,2.5rem);margin-top:2.25rem}
+.nsm strong{display:block;color:#fff;font:700 clamp(2rem,4vw,3rem)/1.1 var(--display)}
+.nsm span{color:var(--muted)}
+.telasm{margin:2.25rem 0 0}
+.telasm img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+.telasm figcaption{color:var(--muted);font-size:.92rem;margin-top:.7rem}
+@media (max-width:900px){.sm .q4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.sm .q4,.nsm{grid-template-columns:minmax(0,1fr)}}
