@@ -63,7 +63,7 @@ Going by visits alone, it would have invested in the service with the lower prof
 
 ## Where should you keep the data so you don't have to guess?
 
-In one place. Think of a large digital store that receives data from inside and outside the business and keeps the history. Without it, each tool shows only a piece, and the detail is lost over time: the free version of Google Analytics keeps detailed data for [14 months at most](https://support.google.com/analytics/answer/7667196?hl=en).
+In one place. Think of a central digital archive that takes in data from inside and outside the business and keeps the history. Without it, each tool shows only a piece, and the detail is lost over time: the free version of Google Analytics keeps detailed data for [14 months at most](https://support.google.com/analytics/answer/7667196?hl=en).
 
 Storing it is half the job. The other half is BI (business intelligence): the dashboard that reads that data and answers what the owner wants to know:
 
@@ -129,7 +129,7 @@ We start with the data, not the color. These are the steps:
 
 The domain, the accounts and the data belong to your company. In most cases, the website is ready in 2 to 4 weeks.
 
-If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business goes into that store, which only you and our team can access. BI points to the priority, and a person decides with you what to do and what not to do.
+If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business is kept in one place, with its history, and only you and our team can access it. BI points to the priority, and a person decides with you what to do and what not to do.
 
 See our [website service](/en/#website).
 
