@@ -63,7 +63,7 @@ Só pelas visitas, ela teria investido no serviço que dá menos lucro.
 
 ## Onde guardar os dados para decidir sem palpite?
 
-Em um lugar só. Usamos um data lake: um grande repositório digital que recebe os dados de dentro e de fora e guarda o histórico. Sem isso, cada ferramenta mostra um pedaço, e o detalhe se perde com o tempo: o Google Analytics gratuito guarda os dados detalhados por [no máximo 14 meses](https://support.google.com/analytics/answer/7667196?hl=pt-BR).
+Em um lugar só. O nome técnico é data lake: um grande repositório digital que recebe os dados de dentro e de fora e guarda o histórico. Sem isso, cada ferramenta mostra um pedaço, e o detalhe se perde com o tempo: o Google Analytics gratuito guarda os dados detalhados por [no máximo 14 meses](https://support.google.com/analytics/answer/7667196?hl=pt-BR).
 
 Guardar é metade do trabalho. A outra metade é o BI (business intelligence, ou inteligência de negócio): o painel que lê esse repositório e responde ao que interessa ao dono:
 
@@ -125,10 +125,11 @@ Começamos pelos dados, não pela cor. O caminho é este:
 1. **Olhamos para fora.** O que o seu cliente busca, quem aparece no Google e nas IAs e o que esses sites têm.
 2. **Olhamos para dentro.** O que o seu site, os anúncios, o atendimento e as vendas já mostram.
 3. **Definimos o site.** A ação principal, as páginas e o que será medido.
-4. **Guardamos os dados no data lake.** Eles ficam em um só lugar, com histórico, e só você e a nossa equipe têm acesso.
-5. **Decidimos com o painel.** O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
+4. **Colocamos no ar já medido.** O clique no WhatsApp e o formulário contam desde o primeiro dia, e o texto sai pronto para o Google e para as IAs.
 
-O site vai ao ar com o clique no WhatsApp e o formulário já medidos e o texto pronto para o Google e para as IAs. O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.
+O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.
+
+Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora vão para o data lake, com acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
 
 Veja o serviço de [criação de sites](/#site) ou navegue pelos [modelos de site](/modelos/) para ter uma ideia.
 
