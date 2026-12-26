@@ -81,7 +81,7 @@ Business intelligence, or BI, comes in when a spreadsheet is no longer enough. O
 
 An example: one page gets many visits and almost no leads. Another gets few visits, but almost all of them turn into conversations. Looking only at visits, you'd invest in the first one. When you combine the data, you see that the second deserves more attention.
 
-That's how we work at Nocodeia: the diagnosis shows the starting point, BI points to the priority and the client follows the results on their own dashboard.
+That's how we work at Nocodeia: the assessment shows the starting point, BI points to the priority and the client follows the results on their own dashboard.
 
 ## SEO, GEO or ads: where should you invest first?
 
@@ -117,4 +117,4 @@ In general, we assess the effect of each action between 4 and 12 weeks. Technica
 
 ## Find out who shows up instead of you
 
-Your customers already search on Google and already ask AI. The question is whether they find you or your competitor. In the free 45-minute diagnosis, we look at your business in both and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/) works or [book your diagnosis](/en/#vaga).
+Your customers already search on Google and already ask AI. The question is whether they find you or your competitor. In the free 45-minute assessment, we look at your business in both and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/) works or [book your assessment](/en/#vaga).

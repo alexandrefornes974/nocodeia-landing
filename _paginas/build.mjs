@@ -99,7 +99,7 @@ const altPriv = Object.fromEntries(LS.map(l => [l, PRIV[l].url]));
 for (const l of LS) {
   const P = PRIV[l];
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'WebPage', '@id': `${BASE_URL}${P.url}#pagina`, url: `${BASE_URL}${P.url}`, name: P.titulo.replace(' | Nocodeia', ''), description: P.descricao, inLanguage: IDIOMAS[l].html, isPartOf: { '@id': `${BASE_URL}/#site` }, publisher: { '@id': `${BASE_URL}/#empresa` } },
+    { '@type': 'WebPage', '@id': `${BASE_URL}${P.url}#pagina`, url: `${BASE_URL}${P.url}`, name: P.titulo.replace(' | Nocodeia', ''), description: P.descricao, inLanguage: IDIOMAS[l].html, isPartOf: { '@id': `${BASE_URL}/#site` }, publisher: { '@type': 'Organization', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
     breadcrumb(l, P.titulo.replace(' | Nocodeia', ''), P.url),
   ] };
   gravar(join(P.url.slice(1), 'index.html'), pagina({
@@ -122,7 +122,7 @@ ${frag('privacidade', l)}</article></div>`,
   const descricao = 'Quatro modelos de site que a Nocodeia criou para empresas fictícias: pet shop, pizzaria, cantina e dentista, com reserva e agendamento pelo WhatsApp.';
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'CollectionPage', '@id': `${BASE_URL}${url}#pagina`, url: `${BASE_URL}${url}`, name: h1, description: descricao, inLanguage: IDIOMAS[l].html,
-      isPartOf: { '@id': `${BASE_URL}/#site` }, publisher: { '@id': `${BASE_URL}/#empresa` },
+      isPartOf: { '@id': `${BASE_URL}/#site` }, publisher: { '@type': 'Organization', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` },
       mainEntity: { '@type': 'ItemList', itemListElement: MODELOS.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.titulo, url: `${BASE_URL}${url}${m.slug}/` })) } },
     breadcrumb(l, h1, url),
   ] };
@@ -150,8 +150,8 @@ const AG = {
     servicos: ['Consultoria de SEO', 'SEO para o Google', 'SEO para IA (Generative Engine Optimization)', 'Gestão do Google Meu Negócio (Perfil da Empresa) e Google Maps', 'Conteúdo para SEO', 'Google Ads e Meta Ads'],
     area: [{ '@type': 'City', name: 'Campinas' }, { '@type': 'City', name: 'São Paulo' }, { '@type': 'State', name: 'São Paulo' }, { '@type': 'Country', name: 'Brasil' }] },
   en: { nome: 'SEO and GEO Agency', titulo: 'SEO and GEO Agency for Small Businesses | Nocodeia',
-    descricao: 'Your customers search on Google and ask AI, but can\'t find your business? We use data to help you show up in both. Start with a free diagnosis.',
-    zap: 'Hi! I came from the SEO and GEO agency page and want to book the free diagnosis.', fim: 'New plan', publico: 'Small and mid-sized businesses', catalogo: 'Agency services',
+    descricao: 'Your customers search on Google and ask AI, but can\'t find your business? We use data to help you show up in both. Start with a free assessment.',
+    zap: 'Hi! I came from the SEO and GEO agency page and want to book the free assessment.', fim: 'New plan', publico: 'Small and mid-sized businesses', catalogo: 'Agency services',
     servicos: ['SEO consulting', 'SEO for Google', 'AI SEO (Generative Engine Optimization)', 'Google Business Profile and Google Maps management', 'SEO content', 'Google Ads and Meta Ads'] },
   es: { nome: 'Agencia SEO y GEO', titulo: 'Agencia SEO y GEO con datos para pymes | Nocodeia',
     descricao: '¿Tu cliente busca en Google y en la IA y no encuentra tu empresa? Usamos datos para que aparezcas en los dos. Empieza con un diagnóstico gratis.',

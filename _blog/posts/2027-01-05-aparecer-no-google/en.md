@@ -74,7 +74,7 @@ On its own, each side tells only half the story. So we bring everything together
 
 A made-up example: an appliance repair shop wants to rebuild its whole website. The inside data shows that the fridge page gets many visits, but almost no one gets in touch. The outside data shows strong demand for washing machine repair, and the business doesn't show up at all. Put the two together and the priority is clear: fix the contact options on the first page and create the second. The new website can wait.
 
-At Nocodeia, the work follows a cycle: the diagnosis shows where the business stands, BI analyzes thousands of data points every night and points to the priority, and the client follows the results on their own dashboard. Those results go back into BI and guide the next decision.
+At Nocodeia, the work follows a cycle: the assessment shows where the business stands, BI analyzes thousands of data points every night and points to the priority, and the client follows the results on their own dashboard. Those results go back into BI and guide the next decision.
 
 ## What about AI answers?
 
@@ -104,4 +104,4 @@ Yes, under another name: it's now called Google Business Profile. It does the sa
 
 ## See how your business shows up today
 
-In the free 45-minute diagnosis, we look up your business with you, on the map, in search and in AI tools, and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) can also take care of your profile and website, if you prefer. [Book your diagnosis](/en/#diagnostico).
+In the free 45-minute assessment, we look up your business with you, on the map, in search and in AI tools, and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) can also take care of your profile and website, if you prefer. [Book your assessment](/en/#diagnostico).

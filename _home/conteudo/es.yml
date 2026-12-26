@@ -7,8 +7,8 @@ meta:
   descricao: Nocodeia crea sitios web, agentes de IA, automatizaciones y sistemas a medida para pequeñas y medianas empresas, en línea en pocas semanas. Diagnóstico gratis de 45 minutos.
 
 menu:
-  o_que_fazemos: Qué hacemos
-  agencia: Google + IA
+  o_que_fazemos: Soluciones
+  agencia: Agencia
   agencia_nome: Agencia SEO y GEO
   casos: Casos
   para_quem: Para quién
@@ -43,7 +43,7 @@ servicos:
     # o "id" é o endereço da aba: nocodeiaww.com/es/#automatizacion abre a aba Automatización. Não mude depois de publicar.
     - id: sitio-web
       nome: Sitio web
-      titulo: Un sitio que Google y ChatGPT recomiendan
+      titulo: Un sitio hecho para tu empresa, preparado para Google y para la IA
       entregas:
         - Sitio nuevo o renovado, rápido en el celular y con tu WhatsApp a un toque.
         - SEO para Google y GEO para ser citado por ChatGPT, Gemini y Perplexity.
@@ -82,7 +82,7 @@ servicos:
         link_texto: Ver el blog
     - id: sistemas-y-productos
       nome: Sistemas y productos
-      titulo: "Sistemas y productos a medida: CRM, ERP, portales y apps"
+      titulo: Un sistema a medida en lugar de la hoja de cálculo
       entregas:
         - Sistema interno que reemplaza hojas de cálculo, con acceso por perfil.
         - Producto propio para vender, con login y pagos.
@@ -239,7 +239,7 @@ diagnostico:
 # Bloco no fim de cada post e case do blog (o nome e o prazo do serviço vêm da aba correspondente acima)
 chamada:
   titulo: ¿Quieres esto en tu empresa?
-  nota: Diagnóstico gratis de 45 minutos. Respondemos el mismo día hábil.
+  nota: El diagnóstico es gratis y dura 45 minutos. Sales con precio y plazo cerrados.
   botao: Agendar diagnóstico gratis
   ver_servico: Ver el servicio
 

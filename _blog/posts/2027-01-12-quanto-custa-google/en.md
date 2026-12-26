@@ -94,7 +94,7 @@ BI, or business intelligence, reads that data. It compares paid searches with fr
 
 A made-up example: two campaigns cost $500 a month each. The first brings 20 leads and the second brings 8. Looking only at the ads dashboard, you'd cut the second. Once sales come in, the picture flips: the first closed 1 customer and the second closed 4. The same information guides both jobs: the budget goes to the second campaign, and SEO creates a page for its searches.
 
-At Nocodeia, we start with a diagnosis and measure before we change anything. BI points to the priority, a person decides with you, and the results appear on your dashboard and guide the next step.
+At Nocodeia, we start with an assessment and measure before we change anything. BI points to the priority, a person decides with you, and the results appear on your dashboard and guide the next step.
 
 ## FAQ
 
@@ -120,4 +120,4 @@ No. Google states that it [doesn't accept payment to rank a site higher](https:/
 
 ## Find out where to start on Google
 
-In the free 45-minute diagnosis, we look at your business on Google and in AI tools and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) also manages Google Ads. [Book your diagnosis](/en/#diagnostico).
+In the free 45-minute assessment, we look at your business on Google and in AI tools and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) also manages Google Ads. [Book your assessment](/en/#diagnostico).
