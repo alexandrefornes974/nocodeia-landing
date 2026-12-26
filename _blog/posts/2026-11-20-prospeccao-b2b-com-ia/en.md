@@ -1,6 +1,6 @@
 # Brazil Company Database: Find B2B Clients With AI
 
-A Brazil company database is a searchable list of Brazilian businesses built from the CNPJ registry, the national company register that Brazil's federal tax authority publishes as open data every month. It shows each company's industry code, size, address and partners, so a sales team in Brazil can target firms that look like its best customers.
+A Brazil company database is a searchable list of Brazilian businesses built from the CNPJ registry, the national company register that Brazil's federal tax authority publishes as open data every month. It shows each company's industry code, size, address and owners (listed as partners), so a sales team in Brazil can target firms that look like its best customers.
 
 This guide is for companies with a team, branch, partner or distributor in Brazil. With AI on top of that data, the team compares its customer base with the registry, gets companies similar to its best customers, sees who decides and improves with every suggestion it accepts or rejects.
 
@@ -87,10 +87,10 @@ It comes loaded with 28 million active companies from the open CNPJ database, in
 
 - **Prospecting engine:** suggests companies similar to your customer base, looking at state, size and related activities, scores each one and learns from your accepts and rejects.
 - **Who decides:** shows the partners, directors and managers of the suggested companies, within your plan's contact quota.
-- **LinkedIn with a brake (an add-on):** AI writes the connection request, but it only goes out with your approval and within a daily limit.
+- **LinkedIn with built-in limits (an add-on):** AI writes the connection request, but it only goes out with your approval and within a daily limit.
 - **Full CRM:** column-based pipeline, multiple pipelines, tasks, dashboards and role-based permissions (admin, salesperson and SDR).
 
-The trial lasts 14 days and requires no credit card. Building Proacta taught us a lesson that applies to any tool: AI suggests, a person approves. It is the same principle we defend when we talk about [how much autonomy to give an AI agent](/en/blog/ai-agent-governance/).
+The trial lasts 14 days and requires no credit card. Building Proacta CRM taught us a lesson that applies to any tool: AI suggests, a person approves. It is the same principle we follow when we talk about [how much autonomy to give an AI agent](/en/blog/ai-agent-governance/).
 
 ## What does Brazil's LGPD require when you prospect companies?
 
@@ -104,7 +104,7 @@ That calls for transparency and a right to object. The [LGPD](https://www.planal
 4. **Offer an easy channel** for the person to object, unsubscribe and ask for deletion, as the ANPD guide's checklist asks. The right to object is in art. 18, paragraph 2.
 5. **Keep a block list** so that anyone who asked to leave never hears from you again.
 
-Be careful with MEIs: the company name often carries the owner's name, so that data is personal. In Proacta, the part that belongs to the tool comes ready: declared legal basis, right to object (including for partners), block list, deletion, and a published privacy policy, terms and data processing agreement.
+Be careful with MEIs: the company name often carries the owner's name, so that data is personal. In Proacta CRM, the tool's side is already covered: declared legal basis, right to object (including for partners), block list, deletion, and a published privacy policy, terms and data processing agreement.
 
 ## When is a custom prospecting agent worth it?
 
@@ -142,4 +142,4 @@ In Proacta CRM's November 20, 2026 load of the open CNPJ database, there are 28,
 
 ## Where to start?
 
-Start with the right question: who are your three best customers in Brazil, and what do they have in common? With that answer, AI already knows what to look for. If you want to plan prospecting for your team in Brazil with us, or check whether your process calls for a custom agent, book the [free 45-minute diagnostic](/en/#vaga). Nocodeia works remotely with companies in Brazil and abroad. You leave with the path, the price and the timeline set.
+Start with the right question: who are your three best customers in Brazil, and what do they have in common? With that answer, AI already knows what to look for. If you want to plan prospecting for your team in Brazil with us, or check whether your process calls for a custom agent, book the [free 45-minute assessment](/en/#vaga). Nocodeia works remotely with companies in Brazil and abroad. You leave with a fixed price and timeline.

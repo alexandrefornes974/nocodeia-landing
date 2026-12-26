@@ -61,11 +61,11 @@ Entra siempre que el agente trata datos personales. En Brasil, esa ley es la LGP
 - **Artículo 37:** el controlador y el operador deben mantener un registro de las operaciones de tratamiento. Aquí ayuda el registro de auditoría.
 - **Artículo 46:** la ley pide medidas de seguridad técnicas y administrativas contra accesos no autorizados. Aquí ayuda el acceso por perfil.
 
-Un cuidado de vocabulario: en la LGPD, los "agentes de tratamiento" son el controlador y el operador, es decir, empresas y personas, y no agentes de IA. Este texto no es una opinión jurídica; involucra al encargado de protección de datos (el DPO) y al área legal de tu empresa.
+Una aclaración de vocabulario: en la LGPD, los "agentes de tratamiento" son el controlador y el operador, es decir, empresas y personas, y no agentes de IA. Este texto no es una opinión jurídica; involucra al encargado de protección de datos (el DPO) y al área legal de tu empresa.
 
 ## ¿Cómo construye Nocodeia agentes con control desde el primer día?
 
-Construimos [sistemas internos y agentes a la medida](/es/#servicos), programados en código, con la gobernanza diseñada junto con ellos y no después. En la práctica, cada agente nace con:
+Construimos [sistemas internos y agentes a medida](/es/#servicos), programados en código, con la gobernanza diseñada junto con ellos y no después. En la práctica, cada agente nace con:
 
 1. **Nivel de autonomía definido en el alcance:** qué lee, qué sugiere y qué ejecuta.
 2. **Reglas de negocio explícitas** sobre lo que puede y lo que no puede hacer.

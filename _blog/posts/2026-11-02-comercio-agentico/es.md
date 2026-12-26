@@ -17,7 +17,7 @@ La autonomía cambia según la compra: en artículos recurrentes, como comida pa
 
 En Brasil, según O Tempo, Visa y el banco brasileño Banco do Brasil concluyeron en marzo de 2026 una compra en nombre del consumidor, descrita como la primera de ese tipo en el país en un entorno de producción controlado. En septiembre, Amazon anunció Alexa para Compras en beta. ChatGPT y Gemini ayudan a investigar y comparar, pero no tienen acceso al checkout (el paso de pago) de las tiendas ni pagan por el usuario.
 
-El [informe de PYMNTS Intelligence con Visa Acceptance Solutions](https://www.visaacceptance.com/content/dam/documents/campaign/shopping-index/2026-global-digital-shopping-index-agentic-edition.pdf) (en inglés), de julio de 2026, encuestó a 5.241 consumidores de Estados Unidos, Brasil y Emiratos Árabes Unidos, en conjunto. Entre los compradores en línea, el 48% usó IA para investigar su compra más reciente: el 30% usó ChatGPT u otra herramienta de OpenAI, y el 19%, Gemini.
+El [informe de PYMNTS Intelligence con Visa Acceptance Solutions](https://www.visaacceptance.com/content/dam/documents/campaign/shopping-index/2026-global-digital-shopping-index-agentic-edition.pdf) (en inglés), de julio de 2026, encuestó a 5,241 consumidores de Estados Unidos, Brasil y Emiratos Árabes Unidos, en conjunto. Entre los compradores en línea, el 48% usó IA para investigar su compra más reciente: el 30% usó ChatGPT u otra herramienta de OpenAI, y el 19%, Gemini.
 
 En la práctica, hoy el agente investiga y compara más de lo que paga. En nuestra opinión, la tienda que queda fuera de la comparación pierde al cliente antes del clic.
 
@@ -29,7 +29,7 @@ El agente lee los datos de cada producto, del nombre a la política de cambios. 
 |---|---|
 | Nombre con la variante | "Vestido midi azul marino, M" |
 | Descripción factual | "Viscosa, 110 cm, con forro" |
-| Precio y promoción | "Antes US$ 229,90, ahora US$ 189,90" |
+| Precio y promoción | "Antes US$ 229.90, ahora US$ 189.90" |
 | Inventario | "S, M y L; XL agotado" |
 | Envío y plazo | "3 días hábiles a Ciudad de México" |
 | Cambios y devoluciones | Enlace a la página de cambios |
@@ -43,14 +43,14 @@ Una salvedad: OpenAI advierte que ese envío "currently targets the US" (por aho
 
 Porque el agente compara datos, no vitrinas. En E-Commerce Brasil, Marcella Calfi, gerente de marketing de Zoop, escribe que las "descripciones ambiguas, la información incompleta y los catálogos desactualizados" pueden reducir la visibilidad de la tienda en las compras hechas por agentes.
 
-En el informe de PYMNTS, entre 1.185 comerciantes de los tres países encuestados en marzo de 2026, solo el 15% tenía datos estructurados listos para agentes de IA, y el 23% lograba separar el tráfico que llega desde la IA del tráfico humano.
+En el informe de PYMNTS, entre 1,185 comerciantes de los tres países encuestados en marzo de 2026, solo el 15% tenía datos estructurados listos para agentes de IA, y el 23% lograba separar el tráfico que llega desde la IA del tráfico humano.
 
 Los datos estructurados son etiquetas en el código de la página que le dicen al robot "esto es el precio, esto es el inventario".
 
 Ejemplo ilustrativo (tienda ficticia):
 
 - **Antes:** "¡Vestido azul precioso, míralo!"
-- **Después:** "Vestido midi azul marino, viscosa, tallas S a XL, busto de 88 a 104 cm, US$ 189,90, entrega en 3 días hábiles a Ciudad de México."
+- **Después:** "Vestido midi azul marino, viscosa, tallas S a XL, busto de 88 a 104 cm, US$ 189.90, entrega en 3 días hábiles a Ciudad de México."
 
 En nuestra opinión, ahí está la oportunidad de la tienda pequeña, ya que la mayoría de los comerciantes encuestados todavía no tenía esos datos listos. El informe habla de una "clear opportunity" (oportunidad clara) para quien se adelante.
 

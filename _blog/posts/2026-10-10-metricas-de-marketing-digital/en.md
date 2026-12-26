@@ -12,7 +12,7 @@ In the report's words: "Return on investment was the top metric, with 60% indica
 
 In Brazil, where Nocodeia is based, a different survey points the same way. The [Digital Maturity Indicator 2025, from Sebrae and ABDI](https://sebraepr.com.br/impulsiona/pequenos-negocios-avancam-em-maturidade-digital-em-2025/) (in Portuguese), two Brazilian organizations that support small businesses and industry, assessed over 7,000 Brazilian micro and small businesses between May and June 2025. The indicator, on a scale of 0 to 80 points, rose from 35 to 37. According to Sebrae, "collaborative innovation and the use of data are still the main challenges" (our translation).
 
-In our assessment, a business that doesn't measure can't tell which channel pays off. It ends up cutting what worked or sticking with what brings in no one.
+In our view, a business that doesn't measure can't tell which channel pays off. It ends up cutting what worked or sticking with what brings in no one.
 
 ## Why should everything point to your company's website?
 
@@ -22,11 +22,11 @@ In practice, the Instagram post, the LinkedIn profile and the Facebook page take
 
 Many businesses do the opposite. According to the [ICT Enterprises 2024 survey from Cetic.br](https://cetic.br/media/docs/publicacoes/2/20250512121759/tic_empresas_2024_resumo_executivo.pdf) (in Portuguese), a Brazilian research center on internet use, 53% of Brazilian companies with more than ten people employed had a website in 2024, down from 54% in 2019. For these companies, social media is the main form of online presence. The data was collected between March and November 2024.
 
-In our assessment, a social media profile is rented land: the platform decides what you see of your own numbers. The website is land you own.
+In our view, a social media profile is rented land: the platform decides what you see of your own numbers. The website is land you own.
 
 ## Which digital marketing metrics should a small business track?
 
-Five numbers a month cover most of a small business's decisions. It's the report we use in the Nocodeia method, with five lines at most:
+Four numbers and one recommendation a month cover most of a small business's decisions. It's the report we use in the Nocodeia method, with five lines at most:
 
 | Number | What it answers | Where to see it |
 |---|---|---|
@@ -56,7 +56,7 @@ You can start on your own: Search Console and Google Analytics are free. Install
 
 If the tool is installed without the consent setup, it stores cookies before the visitor answers the cookie notice. In Brazil, in our assessment, that may conflict with the LGPD, the country's data protection law. The same tool installed twice can count visits double. And, as Google itself warns, a link tagged "Meta" and another tagged "meta" become two different sources in the report.
 
-None of this shows an error on screen: the dashboard keeps showing numbers, just wrong ones. We ran into several of these issues while setting up Nocodeia's own website: even the team's computer was blocking Google Analytics, and tests run from it showed zero visits. In our assessment, deciding with wrong data is worse than having no data.
+None of this shows an error on screen: the dashboard keeps showing numbers, just wrong ones. We ran into several of these issues while setting up Nocodeia's own website: even the team's computer was blocking Google Analytics, and tests run from it showed zero visits. In our view, deciding with wrong data is worse than having no data.
 
 ## What is Nocodeia's MTAM method?
 
@@ -84,7 +84,7 @@ It's still too early to show results, and we'd rather not make any up. In tests 
 The numbers show a trend, not the exact count of every customer. The blind spots:
 
 - **People who decline cookies.** A cookie is a small file the website stores in the browser to recognize the visit. According to the [Google Analytics help page on consent mode](https://support.google.com/analytics/answer/9976101?hl=en), it depends on how the cookie notice was installed. In one setup, the site sends Google only a minimal signal, with no cookie, and GA4 fills the gaps with estimates. In the other, the tool stays blocked and "no data is collected."
-- **Links forwarded on WhatsApp.** For Google, "Direct" is anyone who arrives "via a saved link or by entering your URL." In our assessment, a link copied and sent in a chat usually lands there, because it arrives without a tag.
+- **Links forwarded on WhatsApp.** For Google, "Direct" is anyone who arrives "via a saved link or by entering your URL." In our view, a link copied and sent in a chat usually lands there, because it arrives without a tag.
 - **People who see the brand in an AI answer and don't click.** No click, no visit, and nothing shows up on the website.
 - **Reach on social media.** How many people saw the post stays in the Instagram, Facebook and LinkedIn dashboards, not in GA4.
 - **Sales closed on WhatsApp.** The website records the click on the button; the sale happens in the chat, outside the site.
@@ -112,4 +112,4 @@ It's a tag added to the end of a link that tells GA4 where the visit came from, 
 
 ## Where should you start?
 
-Start with month zero: knowing how many people see, visit and contact your business today. If you want reliable numbers from the first month, without finding the mistakes later, Nocodeia can help. In the [45-minute consultation](/en/#como-funciona), we look at this with you and show what's missing for your website to tell where each lead comes from. That's the work of our [A website Google and AI recommend](/en/#servicos) service, with a monthly report. [Book your free consultation](/en/#vaga).
+Start with month zero: knowing how many people see, visit and contact your business today. If you want reliable numbers from the first month, without finding the mistakes later, Nocodeia can help. In the [45-minute assessment](/en/#como-funciona), we look at this with you and show what's missing for your website to tell where each lead comes from. That's what we do in our [website design](/en/#servicos) service, with a monthly report. [Book your free assessment](/en/#vaga).

@@ -23,9 +23,9 @@ Vienen de la base abierta del CNPJ, que la Receita Federal publica en el [Portal
 - **Tamaño, capital social y naturaleza jurídica:** ayudan a separar al pequeño comercio de la industria.
 - **Fecha de apertura:** muestra si la empresa es nueva o tiene trayectoria.
 - **Dirección, teléfono y correo registrados.**
-- **Socios:** nombre y calificación de quienes forman parte de la sociedad.
+- **Socios:** nombre y cargo de quienes forman parte de la sociedad.
 
-Cuando alguien busca una lista de empresas brasileñas por CNAE, está pidiendo justamente un recorte de esta base. El dato es gratuito, pero viene en archivos comprimidos enormes, y tanto el portal como los archivos están en portugués. Quien no tiene equipo técnico suele usar una herramienta que ya descarga, organiza y actualiza todo.
+Cuando alguien busca una lista de empresas brasileñas por CNAE, está pidiendo justamente una parte de esta base. El dato es gratuito, pero viene en archivos comprimidos enormes, y tanto el portal como los archivos están en portugués. Quien no tiene equipo técnico suele usar una herramienta que ya descarga, organiza y actualiza todo.
 
 ## ¿Cómo elige la IA las empresas correctas para contactar?
 
@@ -37,13 +37,13 @@ La IA mira qué tienen en común tus mejores clientes, como actividad, tamaño y
 | Quién elige | El vendedor, por intuición | La IA sugiere y explica; el vendedor decide |
 | Cuántas a la vez | Cientos de nombres de una vez | Una fila corta, con las mejores primero |
 | Cómo mejora | No mejora sola | Aprende con cada aceptación y rechazo |
-| Quién aprueba el contacto | Nadie, sale disparado | Una persona aprueba antes de cualquier contacto |
+| Quién aprueba el contacto | Nadie: se envía en masa | Una persona aprueba antes de cualquier contacto |
 
 La búsqueda incluye también actividades cercanas a la tuya. Un proveedor de empaques que vende bien a panaderías, por ejemplo, recibe también pastelerías y fábricas de galletas de la región. Paso a paso:
 
 1. **Indicas tu cartera** o el sector que quieres atender.
 2. **La IA la cruza con la base del CNPJ** y separa las empresas parecidas.
-3. **Cada empresa recibe una nota** y su motivo: misma actividad, mismo tamaño, misma región.
+3. **Cada empresa recibe una puntuación** y su motivo: misma actividad, mismo tamaño, misma región.
 4. **La IA muestra quién decide:** socios, dirección o gerencia.
 5. **Aceptas o rechazas**, y la siguiente tanda llega más afinada.
 
@@ -85,14 +85,14 @@ SDR es la persona que hace el primer contacto y agenda la reunión para el vende
 
 [Proacta CRM](https://proactacrm.com) (en portugués) es el CRM de ventas que Nocodeia construyó con una idea simple, la de su lema "O CRM que sai procurando cliente por você" ("el CRM que sale a buscar clientes por ti"). Proacta CRM está en portugués, y el registro exige un CNPJ brasileño. Es una herramienta para el equipo, la filial o el socio que ya tienes en Brasil, y para ellos el portugués es una ventaja.
 
-Viene con 28 millones de empresas activas de la base abierta del CNPJ, incluidos MEI y filiales, actualizada cada mes. En la práctica, reúne todo lo que explica esta guía:
+Viene con 28 millones de empresas activas de la base abierta del CNPJ, incluidos los MEI y las sucursales, actualizada cada mes. En la práctica, reúne todo lo que explica esta guía:
 
-- **Motor de prospección:** sugiere empresas parecidas a tu cartera, mirando estado, tamaño y actividades cercanas, le da una nota a cada una y aprende con tu aceptación y tu rechazo.
+- **Motor de prospección:** sugiere empresas parecidas a tu cartera, mirando estado, tamaño y actividades cercanas, le da una puntuación a cada una y aprende con tu aceptación y tu rechazo.
 - **Quién decide:** muestra socios, dirección y gerencia de las empresas sugeridas, dentro de la cuota de contactos de tu plan.
 - **LinkedIn con freno (un adicional):** la IA escribe la invitación de conexión, pero solo sale con tu aprobación y con un límite diario.
 - **CRM completo:** embudo en columnas, varios embudos, tareas, paneles y permisos por rol (administrador, vendedor y SDR).
 
-La prueba dura 14 días y no pide tarjeta. Construir Proacta nos dejó una lección que vale para cualquier herramienta: la IA sugiere, la persona aprueba. Es el mismo principio que defendemos al hablar de [cuánta autonomía darle a un agente de IA](/es/blog/gobernanza-de-agentes-de-ia/).
+La prueba dura 14 días y no pide tarjeta. Construir Proacta CRM nos dejó una lección que vale para cualquier herramienta: la IA sugiere, la persona aprueba. Es el mismo principio que defendemos al hablar de [cuánta autonomía darle a un agente de IA](/es/blog/gobernanza-de-agentes-de-ia/).
 
 ## ¿Qué exige la LGPD de Brasil al prospectar empresas?
 
@@ -108,17 +108,17 @@ Eso pide transparencia y derecho de oposición. La [LGPD](https://www.planalto.g
 4. **Ofrece un canal fácil** para que la persona se oponga, se dé de baja y pida la eliminación de sus datos, como pide el checklist de la guía de la ANPD. El derecho de oposición está en el art. 18, párrafo 2.
 5. **Mantén una lista de bloqueo** para que quien pidió salir nunca vuelva a recibir contacto.
 
-Cuidado con el MEI: el nombre de la empresa suele llevar el nombre del dueño, así que ese dato es personal. En Proacta, la parte que le toca a la herramienta ya viene lista: base legal declarada, derecho de oposición (incluso de socios), lista de bloqueo, eliminación, política de privacidad, términos y contrato de tratamiento de datos publicados.
+Cuidado con el MEI: el nombre de la empresa suele llevar el nombre del dueño, así que ese dato es personal. En Proacta CRM, la parte que le toca a la herramienta ya viene lista: base legal declarada, derecho de oposición (incluso de socios), lista de bloqueo, eliminación, política de privacidad, términos y contrato de tratamiento de datos publicados.
 
 ## ¿Cuándo vale la pena un agente de prospección a medida?
 
-Cuando tu proceso de ventas tiene pasos propios que una herramienta lista no cubre. Algunos ejemplos:
+Cuando tu proceso de ventas tiene pasos propios que una herramienta ya hecha no cubre. Algunos ejemplos:
 
 - cruzar la lista con tu sistema de pedidos o con el ERP;
 - calificar empresas según las reglas de tu sector, como licencia, certificación o flota;
 - preparar el seguimiento (el mensaje después del primer contacto) para que el vendedor solo lo revise y lo apruebe.
 
-En esos casos, Nocodeia construye un [agente de prospección y seguimiento a medida](/es/#servicos): un asistente que hace esas tareas por ti. Si tu caso es encontrar empresas parecidas y ordenar el embudo, una herramienta lista basta, y es mejor empezar por ella. Si todavía estás decidiendo por dónde llevar la IA a ventas, lee [por dónde empezar con IA en una pyme](/es/blog/ia-para-pymes/).
+En esos casos, Nocodeia construye un [agente de prospección y seguimiento a medida](/es/#servicos): un asistente que hace esas tareas por ti. Si tu caso es encontrar empresas parecidas y ordenar el embudo, una herramienta ya hecha basta, y es mejor empezar por ella. Si todavía estás decidiendo por dónde llevar la IA a ventas, lee [por dónde empezar con IA en una pyme](/es/blog/ia-para-pymes/).
 
 Para calcular lo que cuesta mantener un agente, mira [cuánto cuesta un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/).
 
@@ -142,8 +142,8 @@ La LGPD protege datos de personas, no de empresas (art. 5, inciso I). La razón 
 
 ### ¿Cuántas empresas activas hay en Brasil?
 
-En la carga del 20 de noviembre de 2026 de la base abierta del CNPJ hecha por Proacta CRM, hay 28,654,371 registros activos, contando MEI y filiales. Es nuestro conteo sobre la base abierta, no un número oficial publicado por la Receita Federal.
+En la carga del 20 de noviembre de 2026 de la base abierta del CNPJ hecha por Proacta CRM, hay 28,654,371 registros activos, contando MEI y sucursales. Es nuestro conteo sobre la base abierta, no un número oficial publicado por la Receita Federal.
 
 ## ¿Por dónde empezar?
 
-Empieza por la pregunta correcta: ¿quiénes son tus tres mejores clientes en Brasil y qué tienen en común? Con esa respuesta, la IA ya sabe qué buscar. Si quieres planear la prospección de tu equipo en Brasil con nosotros, o evaluar si tu proceso pide un agente a medida, agenda el [diagnóstico gratis de 45 minutos](/es/#vaga). Nocodeia trabaja de forma remota con empresas en Brasil y en el exterior. Sales con el camino, el precio y el plazo definidos.
+Empieza por la pregunta correcta: ¿quiénes son tus tres mejores clientes en Brasil y qué tienen en común? Con esa respuesta, la IA ya sabe qué buscar. Si quieres planear la prospección de tu equipo en Brasil con nosotros, o evaluar si tu proceso pide un agente a medida, agenda el [diagnóstico gratis de 45 minutos](/es/#vaga). Nocodeia trabaja de forma remota con empresas en Brasil y en el exterior. Sales con precio y plazo cerrados.
