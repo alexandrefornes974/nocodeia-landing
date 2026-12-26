@@ -160,7 +160,7 @@ function paginaPost(p, l) {
         inLanguage: L.html, datePublished: m.date, dateModified: m.updated || m.date,
         image: `${BASE_URL}${imagem}`, url: `${BASE_URL}${canonico}`, mainEntityOfPage: `${BASE_URL}${canonico}`,
         ...(s ? { articleSection: s.nome } : {}),
-        author: { '@type': 'Person', '@id': `${BASE_URL}/#fundador`, name: 'Alexandre Fornes', url: `${BASE_URL}/#sobre` },
+        author: { '@type': 'Person', '@id': `${BASE_URL}/#fundador`, name: 'Alexandre Fornes', url: `${BASE_URL}/sobre/` },
         publisher: { '@type': 'Organization', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', sameAs: empresa().redes.map(r => r.url), logo: { '@type': 'ImageObject', url: `${BASE_URL}/assets/icon.png` } },
         isPartOf: { '@type': 'Blog', '@id': `${BASE_URL}${urlBlog(l)}#blog`, name: L.blogTitulo }
       },
@@ -184,7 +184,7 @@ ${m.image ? `<figure class="capa"><img src="${imagem}" alt="${esc(v.image_alt ||
 ${html}
 </div>
 ${chamada(l, m.service, 'blog')}
-<div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${L.autor}</strong><br>${L.autorBio}</p></div>
+<div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${l === 'pt' ? `<a href="/sobre/">${L.autor}</a>` : L.autor}</strong><br>${L.autorBio}</p></div>
 </article></div>`;
   return {
     html: pagina({ l, titulo: `${v.title} | Nocodeia`, descricao: v.description, canonico, alternativos, idiomas: seletorIdiomas(alternativos), imagem, tipoOg: 'article', ld, corpo, atual: 'blog' }),
@@ -238,7 +238,7 @@ ${cartoes}
 // ---------- sitemap e llms.txt ----------
 // Páginas estáticas escritas à mão: [caminho, data da última alteração]. Atualize a data quando a página mudar.
 // A calculadora e a 404 são geradas por _paginas/build.mjs (a 404 não entra no sitemap).
-const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/sistema-sob-medida/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-24'], ['/en/seo-geo-agency/', '2026-12-24'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
+const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/sistema-sob-medida/', '2026-12-26'], ['/sobre/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-24'], ['/en/seo-geo-agency/', '2026-12-24'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
 
 function sitemap(posts) {
   const hoje = new Date().toISOString().slice(0, 10);

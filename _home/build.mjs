@@ -6,20 +6,20 @@
 //   node _home/build.mjs --saida <pasta> grava em outra pasta (o deploy usa a cópia limpa do site)
 //   node _home/build.mjs --check         só confere; não grava nada
 //
-// Falha (exit 1) se faltar campo, sobrar marcador {…}, houver mais de um <h1> ou o HTML passar de 120 KB.
+// Falha (exit 1) se faltar campo, sobrar marcador {…}, houver mais de um <h1> ou o HTML passar de 125 KB.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { avisoCookies } from '../_blog/aviso-cookies.mjs';
-import { topo, rodape, zapFlutuante, gtmAdiado, gtmNoscript, pular, cssArquivo } from './casca.mjs';
+import { gruposSolucoes, topo, rodape, zapFlutuante, gtmAdiado, gtmNoscript, pular, cssArquivo } from './casca.mjs';
 import { MODELOS } from './modelos.mjs';
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const SITE = join(AQUI, '..');
 const BASE_URL = 'https://nocodeiaww.com';
-const LIMITE_KB = 120;
+const LIMITE_KB = 125; // nosso teto de peso do HTML; subiu de 120 em 26/12/2026 com o menu de todas as soluções
 
 const args = process.argv.slice(2);
 const SO_CONFERIR = args.includes('--check');
@@ -363,7 +363,9 @@ ${hreflang}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>`;
   return readFileSync(join(AQUI, 'nova', `${l}.html`), 'utf8')
-    .replace('<!--CABECA-->', () => cabeca).replaceAll('<!--ZAP-->', () => emp.whatsapp);
+    .replace('<!--CABECA-->', () => cabeca).replace('<!--SOLUCOES-->', () => gruposSolucoes(true)).replaceAll('<!--ZAP-->', () => emp.whatsapp)
+    // CSS sem comentários nem espaços à toa, para a página caber no limite
+    .replace(/<style[\s\S]*?<\/style>/g, b => b.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/;}/g, '}').replace(/, (?=[.#a-z(\d])/g, ','));
 }
 
 // ---------- execução ----------

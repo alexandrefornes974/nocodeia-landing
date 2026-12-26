@@ -204,6 +204,28 @@ for (const l of LS) {
   }));
 }
 
+// ---------- sobre (só em português, sem foto: decisão do Alexandre em 26/12/2026) ----------
+{
+  const url = '/sobre/', l = 'pt';
+  const titulo = 'Alexandre Fornes, fundador da Nocodeia | Sobre';
+  const descricao = 'Alexandre Fornes fundou a Nocodeia, empresa de IA de Campinas (SP). Tem mais de 25 anos em tecnologia, com passagens por IBM, Xerox, DHL e Bosch.';
+  const msg = 'Olá! Vim pela página Sobre e quero agendar o diagnóstico grátis.';
+  const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'ProfilePage', '@id': `${BASE_URL}${url}#pagina`, url: `${BASE_URL}${url}`, name: titulo, description: descricao, inLanguage: IDIOMAS[l].html, isPartOf: { '@id': `${BASE_URL}/#site` }, mainEntity: { '@id': `${BASE_URL}/#fundador` } },
+    { '@type': 'Person', '@id': `${BASE_URL}/#fundador`, name: 'Alexandre Fornes', url: `${BASE_URL}${url}`, jobTitle: 'Fundador da Nocodeia', description: descricao,
+      worksFor: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` },
+      alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Hult International Business School' }, { '@type': 'CollegeOrUniversity', name: 'Fundação Getulio Vargas (FGV)' }],
+      knowsAbout: ['Inteligência artificial para empresas', 'SEO', 'GEO (Generative Engine Optimization)', 'CRM', 'Automação de processos', 'Business Analytics'], knowsLanguage: ['pt-BR', 'en', 'es'] },
+    breadcrumb(l, 'Sobre', url),
+  ] };
+  gravar('sobre/index.html', pagina({
+    l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
+    imagem: '/assets/og-image.png', tipoOg: 'profile', ld, atual: 'sobre', cssExtra: cssAg + '.so .txt{display:grid;gap:1rem;color:#D3D6E0;font-size:1.1rem}.so .txt a,.so .ver-pn a{color:#B9A6FF}.so h1{max-width:18ch}',
+    corpo: frag('sobre', l).replace('{{ZAP_TOPO}}', zap('sobre-topo')).replace('{{ZAP_FIM}}', zap('sobre-fim')),
+  }));
+}
+
 // ---------- 404 ----------
 const E404 = {
   pt: { titulo: 'Página não encontrada | Nocodeia', h1: 'Página não encontrada', texto: 'O endereço que você abriu não existe ou mudou de lugar. Estes caminhos levam ao que a maioria procura:', inicio: 'Ir para o início', blog: 'Ver o blog', casos: 'Ver os casos', calc: 'Calculadora de WhatsApp', blogUrl: '/blog/', calcUrl: CALC.pt.url },
