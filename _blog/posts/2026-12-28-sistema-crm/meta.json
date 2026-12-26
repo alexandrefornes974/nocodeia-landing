@@ -18,19 +18,22 @@
       "nome": "CRM",
       "titulo": "Um lugar só para as suas vendas, com aviso na hora de retomar cada orçamento",
       "prazo": "",
-      "url": "/#crm"
+      "url": "/#crm",
+      "frase": "ajuda para escolher um CRM"
     },
     "en": {
       "nome": "CRM",
       "titulo": "One place for all your sales, with a reminder when it's time to follow up on each quote",
       "prazo": "",
-      "url": "/en/#crm"
+      "url": "/en/#crm",
+      "frase": "help choosing a CRM"
     },
     "es": {
       "nome": "CRM",
       "titulo": "Un solo lugar para tus ventas, con aviso cuando toca retomar cada cotización",
       "prazo": "",
-      "url": "/es/#crm"
+      "url": "/es/#crm",
+      "frase": "ayuda para elegir un CRM"
     }
   },
   "en": {
