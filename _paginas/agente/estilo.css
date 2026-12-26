@@ -1,0 +1,16 @@
+/* Conversas de exemplo da página de agente de IA. */
+.cv{display:grid;gap:.6rem;font-size:.95rem}
+.cv p{max-width:88%;padding:.65rem .85rem;border-radius:14px}
+.cv b{display:block;font-size:.75rem;margin-bottom:.1rem}
+.cv .ct{justify-self:start;background:#fff;border:1px solid #E4E7EC;border-bottom-left-radius:4px}
+.cv .ct b{color:#475467}
+.cv .ai{justify-self:end;background:#DDE3FF;border-bottom-right-radius:4px}
+.cv .ai b{color:#1F3BFF}
+.qm{background:#fff;border:1px solid #E4E7EC;border-radius:12px;padding:.7rem .9rem;color:#344054}
+.qm b{color:#0F766E}
+.exs{display:grid;gap:1.25rem}
+.exs [hidden]{display:none}
+.abas{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.abas[hidden]{display:none}
+.abas button{min-height:44px;padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:#fff;font:600 1rem var(--body,inherit);cursor:pointer}
+.abas button[aria-pressed=true]{background:#fff;color:#101828;border-color:#fff}
