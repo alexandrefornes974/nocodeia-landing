@@ -71,13 +71,13 @@ Steps 1 and 2 are what we do in the [Automation X-ray](/en/#servicos): a map of 
 
 ChatGPT Work handles office tasks for one person or one team well: summaries, spreadsheets, slides, dashboards, scheduled tasks included. For a department's core process, the math changes.
 
-In our assessment, a different path makes sense when the process always follows the same rule and can't vary from one run to the next, when the department's system is old and has no connector, or when the department needs its own tool, with role-based permissions and a record of who changed what. That's where process automation or an internal system comes in. The task map shows which case is which.
+In our view, a different path makes sense when the process always follows the same rule and can't vary from one run to the next, when the department's system is old and has no connector, or when the department needs its own tool, with role-based permissions and a record of who changed what. That's where process automation or an internal system comes in. The task map shows which case is which.
 
 ## FAQ
 
 ### Is ChatGPT Work free?
 
-According to the launch coverage, ChatGPT Work is available on every plan, including the free one, through the desktop app. Usage draws on the plan's allowance, and long tasks use more. For company use, the admin controls are on the Enterprise plan.
+According to the launch coverage, ChatGPT Work is available on every plan, including the free one, through the desktop app. Usage draws on the plan's allowance, and long tasks use more. For company use, the admin controls are on the Enterprise and Edu plans.
 
 ### Is there a ChatGPT Work download?
 
@@ -93,4 +93,4 @@ Start with a map of the repetitive tasks and the hours they take. Run a small pi
 
 ## Where should your department start?
 
-Before requesting licenses for everyone, find out which tasks in your department are worth a pilot. See [how the 45-minute consultation works](/en/#como-funciona) and [book your free consultation](/en/#vaga): you walk away with a fixed price and timeline for the Automation X-ray.
+Before requesting licenses for everyone, find out which tasks in your department are worth a pilot. See [how the 45-minute assessment works](/en/#como-funciona) and [book your free assessment](/en/#vaga): you walk away with a fixed price and timeline for the Automation X-ray.

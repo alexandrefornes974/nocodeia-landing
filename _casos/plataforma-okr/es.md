@@ -1,26 +1,26 @@
-El área de Operaciones de una consultora multinacional de tecnología, parte de un grupo con más de 20 mil empleados, seguía sus OKR en una planilla rehecha desde cero cada mes, y cualquier persona veía y editaba todo. Nocodeia creó una plataforma propia de OKR: la estructura de metas se arma una vez por ciclo, cada persona registra el avance de lo suyo y la dirección ve dónde actuar. El nombre del cliente se reserva a pedido suyo.
+El área de Operaciones de una consultora multinacional de tecnología, parte de un grupo con más de 20 mil empleados, seguía sus OKR en una hoja de cálculo rehecha desde cero cada mes, y cualquier persona veía y editaba todo. Nocodeia creó una plataforma propia de OKR: la estructura de metas se arma una vez por ciclo, cada persona registra el avance de lo suyo y la dirección ve dónde actuar. El nombre del cliente se reserva a pedido suyo.
 
 <div class="numeros">
 <div><strong>210+</strong><span>colaboradores con metas claras y escritas</span></div>
-<div><strong>Cero</strong><span>planillas rehechas cada mes: la estructura queda guardada</span></div>
+<div><strong>Cero</strong><span>hojas de cálculo rehechas cada mes: la estructura queda guardada</span></div>
 <div><strong>4 vistas</strong><span>colaborador, gestor, líder de área y dirección, cada uno ve solo lo suyo</span></div>
-<div><strong>1 versión</strong><span>oficial de los números, en lugar de planillas paralelas</span></div>
+<div><strong>1 versión</strong><span>oficial de los números, en lugar de hojas de cálculo paralelas</span></div>
 </div>
 
 ## ¿Cuál era el problema?
 
 El área había crecido, pero la gestión de metas seguía igual que cuando era pequeña:
 
-- **Retrabajo todos los meses.** La planilla de OKR se rehacía desde cero cada mes, aunque los objetivos y las metas no cambiaran. No había historial de avance.
+- **Retrabajo todos los meses.** La hoja de cálculo de OKR se rehacía desde cero cada mes, aunque los objetivos y las metas no cambiaran. No había historial de avance.
 - **Todos veían y editaban todo.** No había control por área, equipo o persona, ni forma de saber quién cambió qué.
-- **Varias versiones de la verdad.** Circulaban copias de la planilla, y cada líder llegaba a la reunión con sus propios números.
+- **Varias versiones de la verdad.** Circulaban copias de la hoja de cálculo, y cada líder llegaba a la reunión con sus propios números.
 - **Responsabilidad diluida.** No había registro de que la persona conocía y aceptaba su propia meta. Cuando algo se atrasaba, nadie sabía decir dónde había fallado.
-- **Sumar gente nueva costaba.** Ubicar a un empleado en la estructura dependía de la memoria de quien cuidaba la planilla.
+- **Sumar gente nueva costaba.** Ubicar a un empleado en la estructura dependía de la memoria de quien cuidaba la hoja de cálculo.
 - **Tiempo perdido en reportes.** Los líderes pasaban horas pidiendo el estado por correo y armando informes.
 
-La regla práctica del mercado es que una planilla de OKR empieza a fallar por encima de unas 20 personas. Esta área tenía más de 200.
+La regla práctica del mercado es que una hoja de cálculo de OKR empieza a fallar por encima de unas 20 personas. Esta área tenía más de 200.
 
-## ¿Por qué no usar una herramienta lista?
+## ¿Por qué no usar una herramienta ya hecha?
 
 Reestructurar el SharePoint de la empresa requería permisos de administrador y pasar por la fila del equipo de TI. Una herramienta de OKR por suscripción requería un presupuesto todavía no aprobado. El área quería empezar sin depender de otro equipo, así que Nocodeia hizo una aplicación propia, con base de datos e inicio de sesión, preparada para migrar después a la nube de la propia empresa sin rehacer las pantallas.
 
@@ -39,7 +39,7 @@ La estructura de objetivos se arma una vez por ciclo. Después, el trabajo de ca
 1. **Objetivos en cascada:** empresa, área y equipo, con el objetivo superior visible en cada nivel.
 2. **Check-in mensual** en pocos clics: valor actual y comentario. Nada se sobrescribe, y cada mes queda en el historial.
 3. **Estado automático:** el sistema compara el avance con el tiempo transcurrido del ciclo y marca la meta como en curso, en riesgo, atrasada o cumplida.
-4. **Aceptación de la meta:** la persona confirma "leí y estoy de acuerdo con esta meta para el ciclo". El registro guarda la versión exacta aceptada y no se puede borrar, ni siquiera un administrador.
+4. **Aceptación de la meta:** la persona confirma "leí y estoy de acuerdo con esta meta para el ciclo". El registro guarda la versión exacta aceptada y nadie puede borrarlo, ni siquiera un administrador.
 5. **Metas de doble vía:** el colaborador puede proponer un cambio o una meta adicional, y el gestor aprueba o rechaza con justificación. Nadie aprueba su propia propuesta.
 6. **Ciclo nuevo en un clic,** copiando la estructura del anterior.
 
@@ -57,7 +57,7 @@ Pruebas automáticas verifican, rol por rol, que un equipo no lea ni modifique d
 ## ¿Cuáles fueron los resultados?
 
 - **Fin del retrabajo:** la estructura se arma una vez por ciclo; el mes siguiente, solo el check-in.
-- **Una única versión de la verdad** en las reuniones de dirección, en lugar de planillas que compiten entre sí.
+- **Una única versión de la verdad** en las reuniones de dirección, en lugar de hojas de cálculo que compiten entre sí.
 - **Responsabilidad clara:** cada meta tiene responsable, aceptación registrada e historial mes a mes.
 - **Estado sin pedirlo por correo:** el panel muestra avance y atrasos sin que nadie arme un informe.
 - **Gente nueva en minutos:** registro y vínculo al equipo, con los permisos aplicados solos.
@@ -69,18 +69,18 @@ La plataforma se hizo con React y TypeScript, Supabase (PostgreSQL, inicio de se
 
 ## Preguntas frecuentes
 
-### ¿Vale la pena cambiar la planilla de OKR por un sistema?
+### ¿Vale la pena cambiar la hoja de cálculo de OKR por un sistema?
 
-Cuando el área supera unas 20 personas, sí: la planilla empieza a generar copias paralelas, retrabajo y falta de control de acceso. En este caso, el área tenía más de 200 personas y rehacía la planilla cada mes.
+Cuando el área supera unas 20 personas, sí: la hoja de cálculo empieza a generar copias paralelas, retrabajo y falta de control de acceso. En este caso, el área tenía más de 200 personas y rehacía la hoja de cálculo cada mes.
 
-### ¿Sistema de OKR a medida o herramienta lista?
+### ¿Sistema de OKR a medida o herramienta ya hecha?
 
-La herramienta lista resuelve rápido cuando hay presupuesto y el proceso cabe en ella. El sistema a medida vale la pena cuando la empresa necesita reglas propias, como aceptación formal de metas, vistas por rol y datos dentro de su propia infraestructura.
+La herramienta ya hecha funciona rápido cuando hay presupuesto y el proceso cabe en ella. El sistema a medida vale la pena cuando la empresa necesita reglas propias, como aceptación formal de metas, vistas por rol y datos dentro de su propia infraestructura.
 
 ### ¿Cuánto tiempo lleva armar una plataforma de OKR?
 
 Depende de la cantidad de roles, de las reglas de aprobación y de las integraciones. El plazo y el precio salen cerrados después del diagnóstico gratis. Los sistemas internos como este suelen llevar de 1 a 3 meses.
 
-## ¿Tu gestión de metas todavía vive en una planilla?
+## ¿Tu gestión de metas todavía vive en una hoja de cálculo?
 
 En el diagnóstico gratis de 45 minutos, revisamos cómo tu empresa sigue sus metas hoy y te decimos con franqueza si vale la pena tener un sistema propio. Conoce nuestros [sistemas internos a medida](/es/#servicos) y [agenda tu diagnóstico gratis](/es/#vaga).

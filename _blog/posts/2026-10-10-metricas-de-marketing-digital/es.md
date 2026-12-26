@@ -18,7 +18,7 @@ En nuestra evaluación, quien no mide no sabe qué canal da retorno. Y termina c
 
 ## ¿Por qué todo tiene que apuntar al sitio web de tu empresa?
 
-Porque el sitio es el lugar donde se puede seguir el camino del cliente de principio a fin. La regla que usamos en Nocodeia es esta: todo converge en el sitio, porque ahí podemos medir el camino completo del cliente. Lo que pasa en las redes y en las IAs lo medimos en cada plataforma y lo juntamos en un solo panel.
+Porque el sitio es el lugar donde se puede seguir el camino del cliente de principio a fin. La regla que usamos en Nocodeia es esta: todo converge en el sitio, porque ahí podemos medir el camino completo del cliente. Lo que pasa en las redes y en las IA lo medimos en cada plataforma y lo juntamos en un solo panel.
 
 En la práctica, la publicación de Instagram, el perfil de LinkedIn y la página de Facebook llevan a la persona al sitio. Ahí lee, compara y hace clic en WhatsApp o envía el formulario. Casi cada paso de ese camino se puede contar.
 
@@ -28,7 +28,7 @@ En nuestra evaluación, el perfil en una red social es terreno alquilado: la pla
 
 ## ¿Qué métricas de marketing digital debe seguir una pequeña empresa?
 
-Cinco números al mes resuelven la mayor parte de las decisiones de una pequeña empresa. Es el informe que usamos en el método de Nocodeia, con cinco líneas como máximo:
+Cuatro números y una recomendación al mes resuelven la mayor parte de las decisiones de una pequeña empresa. Es el informe que usamos en el método de Nocodeia, con cinco líneas como máximo:
 
 | Número | Qué responde | Dónde verlo |
 |---|---|---|
@@ -66,12 +66,12 @@ MTAM es el método de Nocodeia para medir el marketing de una pequeña empresa e
 
 | Etapa | Qué hacemos | Pregunta que responde |
 |---|---|---|
-| **M**edir el punto de partida | Levantamos el "mes cero": cuántos ven, visitan y escriben hoy | ¿Dónde estamos? |
+| **M**edir el punto de partida | Registramos el "mes cero": cuántos ven, visitan y escriben hoy | ¿Dónde estamos? |
 | **T**razar el origen | Ponemos UTM en los enlaces de las redes, convertimos WhatsApp y el formulario en eventos y revisamos el canal de IA en GA4 | ¿De dónde viene cada contacto? |
-| **A**brir puertas | Hacemos que las redes, Google y las IAs apunten al sitio, con SEO (ajustes para aparecer en Google) y GEO (ajustes para que las IAs lean y citen el sitio) | ¿Por dónde puede llegar más gente? |
-| **M**edir resultados y decidir | Entregamos el informe mensual de cinco números y una recomendación: qué tipo de publicación hacer, qué ajustar en el SEO o en el GEO | ¿Qué hacer el próximo mes? |
+| **A**brir puertas | Hacemos que las redes, Google y las IA apunten al sitio, con SEO (ajustes para aparecer en Google) y GEO (ajustes para que las IA lean y citen el sitio) | ¿Por dónde puede llegar más gente? |
+| **M**edir resultados y decidir | Entregamos el informe mensual de cuatro números y una recomendación: qué tipo de publicación hacer, qué ajustar en el SEO o en el GEO | ¿Qué hacer el próximo mes? |
 
-Después de la última etapa, el ciclo vuelve al principio: el resultado del mes se convierte en el nuevo punto de partida. Para la parte de ser citado por las IAs, mira la guía [cómo hacer que mi empresa aparezca en ChatGPT](/es/blog/como-hacer-que-mi-empresa-aparezca-en-chatgpt/).
+Después de la última etapa, el ciclo vuelve al principio: el resultado del mes se convierte en el nuevo punto de partida. Para la parte de ser citado por las IA, mira la guía [cómo hacer que mi empresa aparezca en ChatGPT](/es/blog/como-hacer-que-mi-empresa-aparezca-en-chatgpt/).
 
 Dos reglas prácticas acompañan el método. Seguimos una lista de verificación de analítica en cada sitio, para no olvidar ninguna etiqueta. Y las cuentas de GA4 y de Search Console quedan en la cuenta de Google del cliente, no en la nuestra: si algún día cambias de proveedor, el historial sigue siendo tuyo. La recomendación del mes sale del análisis de los números; la herramienta que va a agilizar esa parte todavía está en construcción.
 

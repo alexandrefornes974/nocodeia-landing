@@ -26,7 +26,7 @@ Na nossa avaliação, perfil em rede social é terreno alugado: a plataforma dec
 
 ## Quais métricas de marketing digital uma pequena empresa deve acompanhar?
 
-Cinco números por mês resolvem a maior parte das decisões de uma pequena empresa. É o relatório que usamos no método da Nocodeia, com no máximo cinco linhas:
+Quatro números e uma recomendação por mês resolvem a maior parte das decisões de uma pequena empresa. É o relatório que usamos no método da Nocodeia, com no máximo cinco linhas:
 
 | Número | O que ele responde | Onde ver |
 |---|---|---|
@@ -67,7 +67,7 @@ MTAM é o método da Nocodeia para medir o marketing de uma pequena empresa em q
 | **M**edir o ponto de partida | Levantamos o "mês zero": quantos veem, visitam e chamam hoje | Onde estamos? |
 | **T**rocar as etiquetas | Colocamos UTM nos links das redes, transformamos WhatsApp e formulário em eventos e conferimos o canal de IA no GA4 | De onde vem cada contato? |
 | **A**brir portas | Fazemos as redes, o Google e as IAs apontarem para o site, com SEO (ajustes para aparecer no Google) e GEO (ajustes para ser lido e citado por IAs) | Por onde mais gente pode chegar? |
-| **M**ensurar e decidir | Entregamos o relatório mensal de cinco números e uma recomendação: que tipo de post fazer, o que ajustar no SEO ou no GEO | O que fazer no próximo mês? |
+| **M**ensurar e decidir | Entregamos o relatório mensal de quatro números e uma recomendação: que tipo de post fazer, o que ajustar no SEO ou no GEO | O que fazer no próximo mês? |
 
 Depois da última etapa, o ciclo volta para o começo: o resultado do mês vira o novo ponto de partida. Para a parte de ser citado pelas IAs, veja o guia [como fazer minha empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
 

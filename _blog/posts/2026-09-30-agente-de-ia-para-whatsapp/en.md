@@ -19,13 +19,13 @@ Anyone who has used a menu chatbot knows the problem: if the customer types anyt
 
 ## Does WhatsApp Business's own AI work for your business?
 
-For most businesses, it does little. On February 24, 2026, Meta launched in Brazil an AI inside WhatsApp Business that answers customers 24 hours a day and recommends catalog items, according to [Forbes Brasil](https://forbes.com.br/forbes-tech/2026/02/whatsapp-business-lanca-ia-agentica-para-pmes/) (in Portuguese). When needed, it hands the conversation over to a human agent, as [Canaltech](https://canaltech.com.br/apps/whatsapp-business-ganha-agente-de-ia-para-responder-mensagens-de-clientes/) (in Portuguese) reports.
+For most businesses, it does little. On February 24, 2026, Meta launched an AI in Brazil, inside WhatsApp Business, that answers customers 24 hours a day and recommends catalog items, according to [Forbes Brasil](https://forbes.com.br/forbes-tech/2026/02/whatsapp-business-lanca-ia-agentica-para-pmes/) (in Portuguese). When needed, it hands the conversation over to a human agent, as [Canaltech](https://canaltech.com.br/apps/whatsapp-business-ganha-agente-de-ia-para-responder-mensagens-de-clientes/) (in Portuguese) reports.
 
 In that Brazilian launch, the app has to be set to Portuguese and the business needs at least one item in its catalog. You turn it on in the Tools menu, under the option "IA para empresas" (AI for businesses), also according to [Canaltech](https://canaltech.com.br/apps/whatsapp-business-ganha-agente-de-ia-para-responder-mensagens-de-clientes/). The sources we checked don't say whether the feature is free or paid, so check in your own app.
 
 The same sources say you can customize it with your language and business information. But they say nothing about it checking your calendar, your inventory or your systems, logging orders or remembering each customer's history.
 
-In our assessment, it works like a front-counter clerk who knows the catalog and whatever you entered: helpful, but not enough for a business whose customer service depends on other systems.
+In our view, it works like a front-counter clerk who knows the catalog and whatever you entered: helpful, but not enough for a business whose customer service depends on other systems.
 
 ## What are the 3 ways to get an AI agent on WhatsApp?
 
@@ -76,7 +76,7 @@ You can build it in five steps, as the [Exame guide](https://exame.com/inteligen
 4. **Give it actions.** Checking the calendar, logging the order in the spreadsheet, alerting the salesperson.
 5. **Test before going live.** Talk to the agent like a difficult customer would. Try to confuse it.
 
-At Nocodeia, we build custom-coded agents, and the process starts before step 1: a [free 45-minute consultation](/en/#como-funciona) to understand your customer service, then a scope with a fixed price and timeline, and delivery usually takes 2 to 4 weeks.
+At Nocodeia, we build custom-coded agents, and the process starts before step 1: a [free 45-minute assessment](/en/#como-funciona) to understand your customer service, then a scope with a fixed price and timeline, and delivery usually takes 2 to 4 weeks.
 
 We've built agents like Proacta CRM's LinkedIn prospecting agent and Amore Totale's content agents (see the [projects we've delivered](/en/#casos)), and the mistakes we see most are always the same:
 
@@ -120,4 +120,4 @@ Yes, and it's a good way to start. n8n is a visual automation tool where you con
 
 ## Want a complete agent handling your WhatsApp?
 
-In the free 45-minute consultation, we look at your customer service, show you which of the three options makes sense for your business, and you walk away with a fixed price and timeline. [Book your free consultation](/en/#vaga).
+In the free 45-minute assessment, we look at your customer service, show you which of the three options makes sense for your business, and you walk away with a fixed price and timeline. [Book your free assessment](/en/#vaga).

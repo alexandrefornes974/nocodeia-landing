@@ -76,7 +76,7 @@ Start with your best sellers, in this order:
 7. **Brand and barcode** on each variant.
 8. **Product structured data** on the page.
 
-These same fixes help Google and the customer who shops on a phone. If you'd rather not do it yourself, that's the work of our [A website Google and AI recommend](/en/#servicos) service, which for online stores includes product structured data and Google Merchant Center setup.
+These same fixes help Google and the customer who shops on a phone. If you'd rather not do it yourself, that's what we do in our [website design](/en/#servicos) service, which for online stores includes product structured data and Google Merchant Center setup.
 
 ## What does an agent that checks the catalog from the inside look like?
 
@@ -116,4 +116,4 @@ It's the Google dashboard where a store uploads its catalog through a feed, incl
 
 ## Where should you start?
 
-Run the four checks today on your best-selling products. If you'd like help, [book your free 45-minute consultation](/en/#vaga): we look at one of your store's product pages with you, and you walk away with a fixed price and timeline.
+Run the four checks today on your best-selling products. If you'd like help, [book your free 45-minute assessment](/en/#vaga): we look at one of your store's product pages with you, and you walk away with a fixed price and timeline.

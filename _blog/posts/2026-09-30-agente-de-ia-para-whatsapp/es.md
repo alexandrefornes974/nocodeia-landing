@@ -1,6 +1,6 @@
 # Agente de IA para WhatsApp: los 3 caminos y cuál elegir
 
-Un agente de IA para WhatsApp es un asistente que conversa con el cliente en lenguaje natural y realiza tareas, como resolver dudas, agendar citas o registrar pedidos. Hay tres caminos: la IA nativa de WhatsApp Business, bastante limitada; las herramientas no-code (armadas arrastrando bloques), un punto intermedio; y el agente programado a la medida, el más completo.
+Un agente de IA para WhatsApp es un asistente que conversa con el cliente en lenguaje natural y realiza tareas, como resolver dudas, agendar citas o registrar pedidos. Hay tres caminos: la IA nativa de WhatsApp Business, bastante limitada; las herramientas no-code (armadas arrastrando bloques), un punto intermedio; y el agente programado a medida, el más completo.
 
 Si el WhatsApp de tu empresa se volvió una fila de "¿lo tienen disponible?", "¿a qué hora abren?" y "¿cuánto cuesta?", y alguien de tu equipo pasa el día respondiendo lo mismo, este texto es para ti. A continuación: qué hace un agente, hasta dónde llega cada camino, cuánto cuesta por partes y cómo elegir.
 
@@ -23,15 +23,15 @@ Para la mayoría de las empresas, sirve de poco. El 24 de febrero de 2026, Meta 
 
 En ese lanzamiento en Brasil, la app debe estar en portugués y la empresa necesita tener al menos un producto en el catálogo. Se activa en el menú Herramientas, en la opción "IA para empresas", también según [Canaltech](https://canaltech.com.br/apps/whatsapp-business-ganha-agente-de-ia-para-responder-mensagens-de-clientes/). Las fuentes consultadas no dicen si la función es gratuita o de pago, así que revísalo en tu app.
 
-Las mismas fuentes dicen que se puede personalizar con el idioma y la información de la empresa. Pero nada dicen sobre que consulte tu agenda, tu inventario o tu sistema, registre pedidos o recuerde el historial de cada cliente.
+Las mismas fuentes dicen que se puede personalizar con el idioma y la información de la empresa. Pero no dicen si consulta tu agenda, tu inventario o tu sistema, ni si registra pedidos o recuerda el historial de cada cliente.
 
 En nuestra evaluación, funciona como un empleado de mostrador que conoce el catálogo y lo que registraste: ayuda, pero no resuelve la atención de una empresa que depende de otros sistemas.
 
 ## ¿Cuáles son los 3 caminos para tener un agente de IA en WhatsApp?
 
-Son la IA nativa de WhatsApp Business, las herramientas no-code y el agente programado a la medida. La diferencia es hasta dónde llega cada uno. La tabla combina lo que describen las fuentes con nuestra evaluación:
+Son la IA nativa de WhatsApp Business, las herramientas no-code y el agente programado a medida. La diferencia es hasta dónde llega cada uno. La tabla combina lo que describen las fuentes con nuestra evaluación:
 
-| | IA nativa de WhatsApp Business | Herramientas no-code | Agente programado a la medida |
+| | IA nativa de WhatsApp Business | Herramientas no-code | Agente programado a medida |
 |---|---|---|---|
 | Qué hace | Resuelve dudas y muestra el catálogo | Responde y realiza las tareas que la herramienta permite | Responde y realiza las tareas que tú definas, conectado a tus sistemas |
 | Se conecta con tus sistemas (agenda, inventario, CRM, el sistema de clientes y ventas) | No aparece en las fuentes | Con los que la herramienta ya sabe conectar (conector listo) | Con cualquier sistema que tenga una forma de integración |
@@ -41,7 +41,7 @@ Son la IA nativa de WhatsApp Business, las herramientas no-code y el agente prog
 
 **Las herramientas no-code**, como n8n (herramienta de automatización visual), son un buen comienzo: puedes armar un agente que responde y registra pedidos en una hoja de cálculo sin escribir código. El límite aparece cuando las reglas se complican, cuando hay que conectar muchos sistemas o cuando crece el volumen de conversaciones y, en los planes que cobran por ejecución, el costo sube junto.
 
-**El agente programado a la medida** se escribe en código para tu negocio. Se conecta con cualquier sistema que tenga una forma de integración, sigue tus reglas, incluidas las excepciones, guarda el historial de cada cliente y deja los datos bajo el control de tu empresa. Hace todo lo que hacen los otros dos y va más allá, y es lo que hace Nocodeia: [agentes de IA a la medida](/es/#servicos), entregados en semanas.
+**El agente programado a medida** se escribe en código para tu negocio. Se conecta con cualquier sistema que tenga una forma de integración, sigue tus reglas, incluidas las excepciones, guarda el historial de cada cliente y deja los datos bajo el control de tu empresa. Hace todo lo que hacen los otros dos y va más allá, y es lo que hace Nocodeia: [agentes de IA a medida](/es/#servicos), entregados en semanas.
 
 ## ¿Qué tareas de atención puedes delegar a un agente de IA?
 
@@ -60,11 +60,11 @@ Según las fuentes, la IA nativa cubre las dos primeras; de las demás, no hay m
 
 El costo tiene tres partes, y cada empresa las combina a su manera. Por eso, desconfía de quien te da un precio cerrado sin entender tu atención.
 
-1. **Los mensajes.** Si el agente usa la plataforma oficial de WhatsApp (la llamada API, la puerta de entrada para que los sistemas hablen con WhatsApp), Meta cobra por mensaje entregado, con un valor que varía por país y por tipo de mensaje. Desde el 1 de octubre de 2026, la respuesta al cliente dentro de la ventana de 24 horas (mensaje de servicio) se cobra a partir del 1,001.º del mes, por número: en Brasil, R$ 0.035 (US$ 0.0068) cada uno. Los mensajes de utilidad, como la confirmación de pedido, también se cobran, según la [documentación de precios de WhatsApp](https://developers.facebook.com/docs/whatsapp/pricing).
+1. **Los mensajes.** Si el agente usa la plataforma oficial de WhatsApp (la llamada API, la puerta de entrada para que los sistemas hablen con WhatsApp), Meta cobra por mensaje entregado, con un valor que varía por país y por tipo de mensaje. Desde el 1 de octubre de 2026, la respuesta al cliente dentro de la ventana de 24 horas (mensaje de atención) se cobra a partir del mensaje 1,001 del mes, por número: en Brasil, R$ 0.035 (US$ 0.0068) cada uno. Los mensajes de utilidad, como la confirmación de pedido, también se cobran, según la [documentación de precios de WhatsApp](https://developers.facebook.com/docs/whatsapp/pricing).
 2. **La herramienta o la infraestructura.** En el no-code, es la suscripción de la plataforma, que suele subir con el volumen de ejecuciones. En el agente programado, es el servidor y el modelo de IA que usa.
 3. **El armado.** En la IA nativa, la configuras tú. En el no-code, la armas tú o alguien más. En el agente programado, un equipo lo desarrolla, lo prueba y lo ajusta contigo.
 
-Para estimar la primera parte, haz la cuenta con tus números: mensajes de marketing y de utilidad por la tarifa de cada categoría, más los mensajes de servicio que pasen de 1,000 en el mes. Si tu WhatsApp es casi solo atención y con poco volumen, esa parte suele ser pequeña. La [calculadora de costo de WhatsApp](/es/calculadora-whatsapp/) hace esa cuenta. Para la segunda parte, mira [cómo estimar el costo por conversación de un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/). Y si tu negocio no puede vender por WhatsApp, mira [el caso de Amore Totale, que atiende con IA en su sitio](/es/casos/amore-totale/).
+Para estimar la primera parte, haz la cuenta con tus números: mensajes de marketing y de utilidad por la tarifa de cada categoría, más los mensajes de atención que pasen de 1,000 en el mes. Si tu WhatsApp es casi solo atención y con poco volumen, esa parte suele ser pequeña. La [calculadora de costo de WhatsApp](/es/calculadora-whatsapp/) hace esa cuenta. Para la segunda parte, mira [cómo estimar el costo por conversación de un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/). Y si tu negocio no puede vender por WhatsApp, mira [el caso de Amore Totale, que atiende con IA en su sitio](/es/casos/amore-totale/).
 
 ## ¿Cómo armar tu primer agente, paso a paso?
 
@@ -76,21 +76,21 @@ Se puede armar en cinco pasos, como muestra la [guía de Exame](https://exame.co
 4. **Dale acciones.** Consultar la agenda, registrar el pedido en la hoja de cálculo, avisar al vendedor.
 5. **Pruébalo antes de lanzarlo.** Conversa con el agente como si fueras un cliente difícil. Intenta confundirlo.
 
-En Nocodeia construimos agentes programados a la medida, y el camino empieza antes del paso 1: un [diagnóstico gratis de 45 minutos](/es/#como-funciona) para entender tu atención, después un alcance con precio y plazo cerrados, y la entrega suele tomar de 2 a 4 semanas.
+En Nocodeia construimos agentes programados a medida, y el camino empieza antes del paso 1: un [diagnóstico gratis de 45 minutos](/es/#como-funciona) para entender tu atención al cliente, después un alcance con precio y plazo cerrados, y la entrega suele tomar de 2 a 4 semanas.
 
 Construimos agentes como el de prospección en LinkedIn de Proacta CRM y los agentes de contenido de Amore Totale (mira los [proyectos que ya entregamos](/es/#casos)), y los errores que más vemos son siempre los mismos:
 
 - **Base de información desactualizada.** El precio cambió y nadie le avisó al agente.
 - **Ninguna regla sobre cuándo llamar a una persona.** El agente insiste en una conversación que no puede resolver, y el cliente se rinde.
 
-## ¿Qué cuidados tomar con los datos de los clientes?
+## ¿Qué precauciones tomar con los datos de los clientes?
 
 El agente conversa con personas y guarda lo que escriben, así que la ley de protección de datos lo alcanza igual que al resto de la empresa (en Brasil, es la LGPD, Ley General de Protección de Datos). Los cuidados básicos:
 
 - **Recoge solo lo necesario.** Si para agendar basta con el nombre y la hora, no pidas un número de identificación.
 - **Sé transparente.** Dile al cliente que está hablando con una IA.
 - **Saca a la IA de los temas delicados.** Salud, datos financieros y quejas serias van a una persona.
-- **Sabe dónde se guardan las conversaciones** y quién accede a ellas. En el agente programado a la medida, esa decisión es de tu empresa.
+- **Ten claro dónde se guardan las conversaciones** y quién accede a ellas. En el agente programado a medida, esa decisión es de tu empresa.
 
 En Brasil, la referencia oficial sobre el tema es la [Autoridad Nacional de Protección de Datos (ANPD)](https://www.gov.br/anpd/pt-br) (en portugués).
 
@@ -108,7 +108,7 @@ Sí, pero limitada. Desde febrero de 2026, WhatsApp Business en Brasil ofrece un
 
 ### ¿Un agente de IA para WhatsApp es gratis?
 
-Depende de la parte. En la plataforma oficial de WhatsApp, los primeros 1,000 mensajes de servicio del mes, por número, no se cobran; a partir del 1,001.º, Meta cobra R$ 0.035 (US$ 0.0068) por mensaje en Brasil, desde el 1 de octubre de 2026. La herramienta o la infraestructura que ejecuta el agente y el armado también tienen costo. Las fuentes consultadas no dicen si la IA nativa de WhatsApp Business es de pago; revísalo en tu app.
+Depende de la parte. En la plataforma oficial de WhatsApp, los primeros 1,000 mensajes de atención del mes, por número, no se cobran; a partir del 1,001.º, Meta cobra R$ 0.035 (US$ 0.0068) por mensaje en Brasil, desde el 1 de octubre de 2026. La herramienta o la infraestructura que ejecuta el agente y el armado también tienen costo. Las fuentes consultadas no dicen si la IA nativa de WhatsApp Business es de pago; revísalo en tu app.
 
 ### ¿Cómo activar el agente de IA en WhatsApp Business?
 
@@ -116,8 +116,8 @@ En la app de WhatsApp Business, abre el menú Herramientas y busca la opción "I
 
 ### ¿Se puede crear un agente de IA para WhatsApp con n8n?
 
-Sí, y es un buen camino para empezar. n8n es una herramienta de automatización visual: conectas WhatsApp con un modelo de IA, hojas de cálculo y agendas arrastrando bloques. Cuando las reglas se complican o el volumen crece, el agente programado a la medida llega más lejos.
+Sí, y es un buen camino para empezar. n8n es una herramienta de automatización visual: conectas WhatsApp con un modelo de IA, hojas de cálculo y agendas arrastrando bloques. Cuando las reglas se complican o el volumen crece, el agente programado a medida llega más lejos.
 
-## ¿Quieres un agente completo atendiendo tu WhatsApp?
+## ¿Quieres un agente completo que atienda tu WhatsApp?
 
-En el diagnóstico gratis de 45 minutos, revisamos tu atención, te mostramos cuál de los tres caminos tiene sentido para tu empresa y sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).
+En el diagnóstico gratis de 45 minutos, revisamos tu atención al cliente, te mostramos cuál de los tres caminos tiene sentido para tu empresa y sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).

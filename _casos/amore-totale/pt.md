@@ -59,7 +59,7 @@ Nos primeiros meses de operação:
 - **Atendimento 24 horas** no site, no Instagram e no Facebook.
 - **WhatsApp fora da operação de vendas**, sem expor o número da loja à política do app.
 
-Como fizemos a conta do retorno: dividimos o valor da montagem pela economia mensal, que é o custo do atendente menos a mensalidade da operação. Com os encargos trabalhistas estimados para o Simples Nacional, o investimento se paga em pouco mais de 2 meses. Considerando só o salário, em cerca de 4. Os valores em reais não são divulgados. Se a economia se mantiver, a projeção é de um retorno de cerca de 60% a 130% sobre o investimento no primeiro ano.
+Como fizemos a conta do retorno: dividimos o valor da montagem pela economia mensal, que é o custo do atendente menos a mensalidade da operação. Com os encargos trabalhistas estimados para o Simples Nacional, o investimento se paga em pouco mais de 2 meses. Considerando só o salário, em cerca de 4. Os valores em reais não são divulgados. Se a economia se mantiver, a projeção para o primeiro ano é de um retorno de cerca de 60% a 130% sobre tudo o que foi investido: a montagem mais as 12 mensalidades.
 
 Quer fazer a mesma conta para o seu caso? Veja [quanto custa um agente de IA por conversa](/blog/quanto-custa-um-agente-de-ia/).
 

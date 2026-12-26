@@ -1,6 +1,6 @@
 # Crear un agente de IA para WhatsApp: empieza por tu web
 
-Crear un agente de IA para WhatsApp es armar un asistente que conversa con el cliente y ejecuta tareas. El camino más seguro es empezar con un chat en tu sitio web y conectar la API oficial después. En Brasil, Meta cobra R$ 0.035 (US$ 0.0068) por mensaje de atención, a partir del 1,001.º del mes.
+Crear un agente de IA para WhatsApp es armar un asistente que conversa con el cliente y ejecuta tareas. El camino más seguro es empezar con un chat en tu sitio web y conectar la API oficial después. En Brasil, Meta cobra R$ 0.035 (US$ 0.0068) por mensaje de atención, a partir del mensaje 1,001 del mes.
 
 Si quieres poner un agente a atender en WhatsApp, pero aún no sabes cuántas conversaciones tendrás ni qué preguntas llegan, esta guía es para ti. Mostramos los precios oficiales de Meta (la tabla de Brasil), un ejemplo de cuenta y el orden que seguimos en los proyectos de Nocodeia.
 
@@ -23,7 +23,7 @@ La API es el paso siguiente al chat del sitio web, y no una alternativa. El agen
 | | Chat del sitio web | API oficial de WhatsApp |
 |---|---|---|
 | Dónde funciona | En tu sitio web | En WhatsApp, por la plataforma de Meta |
-| Qué pagas | Modelo de IA y hosting; ninguna tarifa de mensaje de WhatsApp | Tarifa de Meta por mensaje entregado, más el proveedor (varía, consulta) |
+| Qué pagas | Modelo de IA y hosting; ninguna tarifa de mensaje de WhatsApp | Tarifa de Meta por mensaje entregado, más el proveedor (varía; consúltalo) |
 | Para qué sirve | Entrenar, ver las preguntas reales y ajustar | Atender al cliente donde ya está |
 
 ## ¿Cuánto cuesta cada mensaje en la API de WhatsApp?
@@ -35,11 +35,11 @@ Meta cobra por mensaje entregado, y el valor depende del tipo. No cobra por el m
 | Marketing | Cada plantilla de marketing entregada (promoción, novedad, reactivación) | R$ 0.3217 (US$ 0.0625) |
 | Utilidad | Cada plantilla de utilidad entregada (confirmación de pedido, aviso de entrega) | R$ 0.035 (US$ 0.0068) |
 | Autenticación | Cada código de verificación entregado | R$ 0.035 (US$ 0.0068) |
-| Atención | Cada respuesta libre dentro de la ventana de 24 horas, a partir del 1,001.º del mes, por número | R$ 0.035 (US$ 0.0068) |
+| Atención | Cada respuesta libre dentro de la ventana de 24 horas, a partir del mensaje 1,001 del mes, por número | R$ 0.035 (US$ 0.0068) |
 
 Mensaje de atención es la respuesta libre que el agente envía dentro de la ventana de 24 horas, que se abre cuando el cliente escribe. Ahí es donde trabaja el agente de IA. Meta no cobra los primeros 1,000 mensajes de atención de cada mes, por número. El de marketing cuesta cerca de 9 veces más que el de atención.
 
-Veamos una cuenta de ejemplo. Es hipotética: cambia los datos por los tuyos. Son 3,000 conversaciones al mes, con 6 mensajes del agente en cada una, y 2,000 mensajes de marketing más.
+Veamos una cuenta de ejemplo. Es hipotética: cambia los datos por los tuyos. Son 3,000 conversaciones al mes, con 6 mensajes del agente en cada una, más 2,000 mensajes de marketing.
 
 - Atención: 3,000 × 6 = 18,000 mensajes. Quitando los 1,000 sin cobro por número, quedan 17,000 × R$ 0.035 = R$ 595.00.
 - Marketing: 2,000 × R$ 0.3217 = R$ 643.40.
@@ -61,7 +61,7 @@ Arma el agente con un alcance pequeño y claro. Agente de IA, aquí, es un asist
 4. **Paso a una persona:** decide cuándo el agente llama al equipo y cómo entrega el resumen de la conversación.
 5. **Posición del chat:** pon el chat donde aparece la duda, como la página de producto o la de precios.
 
-Si prefieres no armarlo por tu cuenta, Nocodeia construye [agentes de IA a la medida](/es/#servicos), programados para tu caso. Los costos de un proyecto así se dividen en armado, modelo de IA, hosting y mantenimiento. En Nocodeia, el precio y el plazo salen cerrados del diagnóstico gratis de 45 minutos.
+Si prefieres no armarlo por tu cuenta, Nocodeia construye [agentes de IA a medida](/es/#servicos), programados para tu caso. Los costos de un proyecto así se dividen en armado, modelo de IA, hosting y mantenimiento. En Nocodeia, el precio y el plazo salen cerrados del diagnóstico gratis de 45 minutos.
 
 ## ¿Cómo entrenar al agente en el chat del sitio web antes de abrir WhatsApp?
 
@@ -73,7 +73,7 @@ Entrena en ciclos cortos, con conversaciones de verdad. Cada ronda tiene cinco m
 4. **Corrige la base y las reglas:** ajusta la información y el límite del agente, y no solo la frase que falló.
 5. **Define tu "listo":** por ejemplo, responder bien las 10 preguntas más comunes y pasar a una persona cuando no sepa. Sin prometer un porcentaje de aciertos.
 
-Entrenar directo en WhatsApp costaría poco en tarifas. Con 500 conversaciones de prueba y 6 respuestas en cada una, son 3,000 mensajes: (3,000 − 1,000) × R$ 0.035 = R$ 70.00, sin contar la franquicia que ya usaron los clientes reales en el mes.
+Entrenar directo en WhatsApp costaría poco en tarifas. Con 500 conversaciones de prueba y 6 respuestas en cada una, son 3,000 mensajes: (3,000 − 1,000) × R$ 0.035 = R$ 70.00, sin contar la cuota gratuita que ya usaron los clientes reales en el mes.
 
 La ventaja del chat del sitio web es otra: aprendes antes de abrir el canal y no expones al cliente a un agente todavía sin pulir. La cuenta del modelo de IA, que existe en el chat del sitio web y en WhatsApp, es otro rubro del costo y no entra en estas tarifas.
 
@@ -94,7 +94,7 @@ En ese caso, el chat del sitio web deja de ser una etapa y se vuelve el canal pr
 
 Nocodeia ya aplicó este camino con clientes de nichos que WhatsApp no acepta en la API oficial. Un ejemplo es Amore Totale, una tienda en línea en la que WhatsApp quedó fuera de las ventas por la política de WhatsApp Business. Amora, el agente de atención de la tienda, atiende en el sitio web las 24 horas y en Instagram y Facebook, en una central de conversaciones (Chatwoot).
 
-Cuando la conversación pide una persona, el equipo recibe una alerta en Telegram con un resumen de la conversación.
+Cuando la conversación requiere a una persona, el equipo recibe una alerta en Telegram con un resumen de la conversación.
 
 En los primeros meses, el 80% de las conversaciones fueron resueltas por Amora sin humano. Es una medición de Nocodeia, con un número autorizado por el cliente. Mira [el caso de Amore Totale](/es/casos/amore-totale/) completo.
 
@@ -108,7 +108,7 @@ Lo mismo vale si tu negocio vive solo en WhatsApp. Se puede entrenar con un grup
 
 ### ¿Cómo crear un agente de IA para WhatsApp gratis?
 
-Se puede empezar sin pagar mensajes de WhatsApp, entrenando al agente en el chat de tu sitio web. El modelo de IA y el hosting tienen costo, y la API oficial cobra por mensaje de atención a partir del 1,001.º del mes. Por eso, toma "gratis" como "sin tarifa de mensaje de WhatsApp durante el entrenamiento".
+Se puede empezar sin pagar mensajes de WhatsApp, entrenando al agente en el chat de tu sitio web. El modelo de IA y el hosting tienen costo, y la API oficial cobra por mensaje de atención a partir del mensaje 1,001 del mes. Por eso, toma "gratis" como "sin tarifa de mensaje de WhatsApp durante el entrenamiento".
 
 ### ¿Cuánto cuesta cada mensaje en la API de WhatsApp?
 

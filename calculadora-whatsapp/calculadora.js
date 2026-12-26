@@ -52,16 +52,16 @@
       corrija: 'Fix the highlighted fields to see the result.'
     },
     es: {
-      milhar: '.', decimal: ',',
+      milhar: ',', decimal: '.',
       nomes: { conversas: 'conversaciones', mensagens: 'mensajes por conversación', marketing: 'mensajes de marketing', utilidade: 'mensajes de utilidad', autenticacao: 'mensajes de autenticación', numeros: 'números de teléfono' },
-      soInteiros: 'Escribe solo números enteros, sin comas, signos ni letras.',
+      soInteiros: 'Escribe solo números enteros, sin decimales, signos ni letras.',
       limite: function (n, nome) { return 'El límite es ' + n + ' ' + nome + '. Escribe un valor menor.'; },
       atendMes: 'Mensajes de atención del mes', conversas: ' conversaciones × ', mensagens: ' mensajes',
-      franquia: 'Dentro de la franquicia (sin cobro)', porNumero: ' por número × ', numero: ' número', numeros: ' números',
+      franquia: 'Dentro de la cuota gratuita', porNumero: ' por número × ', numero: ' número', numeros: ' números',
       cobradas: 'Mensajes de atención cobrados', custo: 'Costo de atención',
       marketing: 'Marketing', utilidade: 'Utilidad', autenticacao: 'Autenticación',
       totalMes: 'Total por mes en la API oficial', totalAno: 'Total por año (× 12): ', resumoAno: 'Total por año: ',
-      chat: 'En el chat del sitio, la tarifa de mensaje de WhatsApp es <strong>R$ 0,00</strong> (el modelo de IA y el hosting existen en los dos canales).',
+      chat: 'En el chat del sitio, la tarifa de mensaje de WhatsApp es <strong>R$ 0.00</strong> (el modelo de IA y el hosting existen en los dos canales).',
       corrija: 'Corrige los campos marcados para ver el cálculo.'
     }
   };
@@ -82,7 +82,7 @@
   function lerCampo(texto, campo, l) {
     var s = String(texto == null ? '' : texto).trim();
     if (s === '') return { valor: 0 };
-    var sep = T(l).milhar === '.' ? '\\.' : ',';
+    var sep = l === 'es' ? '[.,]' : T(l).milhar === '.' ? '\\.' : ','; // em espanhol valem os dois: 3,000 (México) e 3.000 (Argentina)
     if (new RegExp('^\\d{1,3}(' + sep + '\\d{3})+$').test(s)) s = s.replace(new RegExp(sep, 'g'), '');
     if (!/^\d+$/.test(s)) return { erro: T(l).soInteiros };
     var v = Number(s);
