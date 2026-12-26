@@ -88,7 +88,7 @@ Porque os dois dependem da mesma resposta: quais buscas trazem cliente para voc�
 | Páginas em que a pessoa desiste | Para onde não mandar o clique | Qual página corrigir |
 | Buscas em que você já aparece sem pagar | Onde testar reduzir a verba | Quais posições proteger |
 
-Para cruzar tudo isso, os dados precisam estar no mesmo lugar. Esse é o papel do data lake, um repositório único que guarda, com histórico, os dados do seu site, dos anúncios, dos contatos, das vendas e do mercado. O histórico faz diferença: é ele que permite comparar um mês com o outro e saber se a mudança funcionou.
+Para cruzar tudo isso, os dados precisam estar no mesmo lugar. Por isso, juntamos tudo em um repositório único, que guarda, com histórico, os dados do seu site, dos anúncios, dos contatos, das vendas e do mercado. O histórico faz diferença: é ele que permite comparar um mês com o outro e saber se a mudança funcionou.
 
 Quem lê esses dados é o BI (business intelligence, ou inteligência de negócio). Ele compara as buscas pagas com as gratuitas e indica onde vale pagar pelo clique e onde vale criar uma página.
 

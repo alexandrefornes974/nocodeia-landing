@@ -93,6 +93,9 @@ function lerPosts() {
       if (v.description && (v.description.length < 110 || v.description.length > 165)) avisos.push(`${pasta}/${l}: descrição com ${v.description.length} caracteres (ideal 120–160)`);
       if (meta.image && !v.image_alt) avisos.push(`${pasta}/${l}: falta image_alt`);
       versoes[l] = { ...v, md: readFileSync(md, 'utf8') };
+      // Regra do Alexandre (26/12/2026): todo artigo para PME mostra dados internos + externos e a análise (BI). O termo "data lake" não é obrigatório: o leitor não conhece.
+      if (meta.audience === 'pme' && (meta.date || '') >= '2026-12-26') for (const [nome, re] of [['BI', /\bBI\b/]])
+        if (!re.test(versoes[l].md)) erros.push(`${pasta}/${l}: o texto não fala de ${nome} (diferencial obrigatório)`);
     }
     if (!Object.keys(versoes).length) { erros.push(`${pasta}: nenhum idioma completo`); continue; }
     lista.push({ pasta, dir, meta, versoes });
@@ -185,7 +188,7 @@ ${m.image ? `<figure class="capa"><img src="${imagem}" alt="${esc(v.image_alt ||
 <div class="conteudo">
 ${html}
 </div>
-${chamada(l, m.service, 'blog')}
+${chamada(l, m.service, 'blog', m.chamada?.[l])}
 <div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${l === 'pt' ? `<a href="/sobre/">${L.autor}</a>` : L.autor}</strong><br>${L.autorBio}</p></div>
 </article></div>`;
   return {

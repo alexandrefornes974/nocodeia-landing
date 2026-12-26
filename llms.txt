@@ -17,7 +17,7 @@ Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e 
 - **[Automação de agenda e lembretes](https://nocodeiaww.com/#agenda)**: o cliente confirma ou remarca na conversa.
 - **[Automação de processos e integração de sistemas](https://nocodeiaww.com/automacao-de-processos/)**: pedido, cobrança, aviso e relatório sem copiar e colar.
 - **[Sistema sob medida](https://nocodeiaww.com/sistema-sob-medida/)**: sistema interno, portal do cliente ou produto próprio, no lugar da planilha.
-- **[Business Intelligence (BI) e data lake](https://nocodeiaww.com/#bi)**: dados do site, do Google, dos anúncios, do atendimento e das vendas em um só lugar.
+- **[Business Intelligence (BI)](https://nocodeiaww.com/#bi)**: dados do site, do Google, dos anúncios, do atendimento e das vendas em um só lugar.
 - **[Blog automatizado para SEO](https://nocodeiaww.com/#blog)**, **[carrossel automatizado](https://nocodeiaww.com/#carrossel)** e **[vídeos e clones com IA](https://nocodeiaww.com/#video)**: a IA prepara e o cliente aprova antes de publicar.
 
 ## Projetos entregues
@@ -50,6 +50,7 @@ Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e 
 - [Criação de site: o que definir antes para trazer clientes](https://nocodeiaww.com/blog/criacao-de-site-o-que-definir-antes/): Criação de site sem medição vira cartão de visita. Veja o que definir antes, como cruzar dados da empresa e do mercado e o que perguntar à agência.
 - [Como fazer minha empresa aparecer no Google em 7 passos](https://nocodeiaww.com/blog/como-fazer-minha-empresa-aparecer-no-google/): Sua empresa não aparece no Google? Veja os 7 passos para entrar no mapa e na busca, o que é gratuito, quanto tempo leva e por que o concorrente aparece.
 - [Quanto custa anunciar no Google e como gastar menos](https://nocodeiaww.com/blog/quanto-custa-anunciar-no-google/): Quanto custa anunciar no Google em 2027: lances de 8 serviços, o novo ajuste de 2,9%, a conta para saber se vale a pena e como gastar menos na busca.
+- [Google Ads sem medir é jogar dinheiro fora: como ter retorno](https://nocodeiaww.com/blog/google-ads-sem-medir/): Antes do anúncio, junte os dados do site, do Instagram, do Facebook e do mercado. Veja como uma agência capacitada pode ajudar no retorno do investimento.
 - [SEO e GEO: qual a diferença e por onde começar](https://nocodeiaww.com/blog/seo-e-geo-qual-a-diferenca/): SEO faz seu site aparecer no Google. GEO faz sua empresa ser citada pela IA. Veja a diferença na prática e por onde uma pequena empresa deve começar.
 - [Importância de ter um site: por que o Instagram não basta](https://nocodeiaww.com/blog/importancia-de-ter-um-site/): A importância de ter um site vai além da imagem: ele reúne tudo da empresa, mostra o anúncio de novo a quem visitou e aparece no Google e nas IAs.
 - [Como criar um agente de IA para WhatsApp: comece pelo site](https://nocodeiaww.com/blog/como-criar-um-agente-de-ia-para-whatsapp/): Comece pelo chat do seu site, treine o agente com conversas reais e só depois ligue a API do WhatsApp. Veja os valores oficiais da Meta e o passo a passo.

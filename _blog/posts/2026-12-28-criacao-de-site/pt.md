@@ -63,7 +63,7 @@ Só pelas visitas, ela teria investido no serviço que dá menos lucro.
 
 ## Onde guardar os dados para decidir sem palpite?
 
-Em um lugar só. O nome técnico é data lake: um grande repositório digital que recebe os dados de dentro e de fora e guarda o histórico. Sem isso, cada ferramenta mostra um pedaço, e o detalhe se perde com o tempo: o Google Analytics gratuito guarda os dados detalhados por [no máximo 14 meses](https://support.google.com/analytics/answer/7667196?hl=pt-BR).
+Em um lugar só. Pense em um grande repositório digital, que recebe os dados de dentro e de fora e guarda o histórico. Sem isso, cada ferramenta mostra um pedaço, e o detalhe se perde com o tempo: o Google Analytics gratuito guarda os dados detalhados por [no máximo 14 meses](https://support.google.com/analytics/answer/7667196?hl=pt-BR).
 
 Guardar é metade do trabalho. A outra metade é o BI (business intelligence, ou inteligência de negócio): o painel que lê esse repositório e responde ao que interessa ao dono:
 
@@ -129,15 +129,15 @@ Começamos pelos dados, não pela cor. O caminho é este:
 
 O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.
 
-Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora vão para o data lake, com acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
+Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora vão para esse repositório, com acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
 
 Veja o serviço de [criação de sites](/#site) ou navegue pelos [modelos de site](/modelos/) para ter uma ideia.
 
 ## Perguntas frequentes
 
-### O que é um data lake, e uma pequena empresa precisa de um?
+### Uma pequena empresa precisa juntar os dados em um só lugar?
 
-É um repositório que junta e guarda os dados de várias fontes: site, anúncios, atendimento, vendas e mercado. Vale a pena quando você já tem site, anúncios e atendimento em ferramentas separadas e quer saber qual traz cliente. Se está começando, uma planilha bem preenchida resolve.
+Nem sempre. Vale a pena quando você já tem site, anúncios e atendimento em ferramentas separadas e quer saber qual traz cliente. Se está começando, uma planilha bem preenchida resolve.
 
 ### Quanto custa a criação de um site?
 
