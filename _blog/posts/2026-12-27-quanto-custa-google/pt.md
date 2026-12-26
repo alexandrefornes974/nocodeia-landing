@@ -61,7 +61,7 @@ Agora mude uma linha: se 10 em cada 100 chamarem, em vez de 5, o custo por clien
 
 Corte o clique que não vira contato antes de cortar a verba. Nesta ordem:
 
-1. **Meça os contatos.** Registre ligação, formulário e WhatsApp que vieram do anúncio. Sem isso, qualquer corte é no escuro.
+1. **Meça os contatos.** Registre ligação, formulário e WhatsApp que vieram do anúncio. Sem isso, qualquer corte é no escuro. Veja [o que medir no Google Ads](/blog/google-ads-sem-medir/).
 2. **Leia as buscas que geraram cliques.** O relatório de termos de pesquisa mostra o que as pessoas digitaram de verdade.
 3. **Bloqueie as buscas erradas.** São as [palavras-chave negativas](https://support.google.com/google-ads/answer/2453972?hl=pt-BR). O eletricista pode excluir "curso", "vaga" e "salário", porque quem busca isso não quer contratar. Inclua também o plural, como "cursos" e "vagas".
 4. **Limite a região e o horário.** Mostre o anúncio só onde você atende e quando há alguém para responder.

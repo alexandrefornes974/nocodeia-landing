@@ -183,7 +183,7 @@ export const servicosDaHome = l => textos(l).servicos.itens.map((s, i) => ({ id:
 export function chamada(l, chave, origem, destaque) {
   const c = textos(l), b = servico(l, chave), s = b && { ...b, ...destaque }, base = IDIOMAS[l].base, K = c.chamada;
   // mesma frase da opção marcada no diagnóstico da home (as opções seguem a ordem das abas)
-  const frase = s && c.diagnostico.opcoes[s.ordem]?.frase;
+  const frase = s && (destaque?.frase ?? c.diagnostico.opcoes[s.ordem]?.frase); // o post pode dizer a própria frase (meta.json, chamada.<idioma>.frase)
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;
   return `<aside class="chamada" aria-labelledby="chamada-titulo">
 ${s ? `<a class="tag" href="${s.url}">${esc(s.nome)}</a>` : ''}

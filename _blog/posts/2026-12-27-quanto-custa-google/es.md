@@ -61,7 +61,7 @@ Ahora cambia una línea: si escriben 10 de cada 100, en vez de 5, el costo por c
 
 Corta el clic que no se convierte en contacto antes de cortar el presupuesto. En este orden:
 
-1. **Mide los contactos.** Registra las llamadas, los formularios y los mensajes de WhatsApp que llegaron por el anuncio. Sin eso, cualquier recorte es a ciegas.
+1. **Mide los contactos.** Registra las llamadas, los formularios y los mensajes de WhatsApp que llegaron por el anuncio. Sin eso, cualquier recorte es a ciegas. Mira [qué medir en Google Ads](/es/blog/google-ads-sin-medir/).
 2. **Lee las búsquedas que generaron clics.** El informe de términos de búsqueda muestra lo que la gente escribió de verdad.
 3. **Bloquea las búsquedas equivocadas.** Son las [palabras clave negativas](https://support.google.com/google-ads/answer/2453972?hl=es-419). El electricista puede excluir "curso", "empleo" y "sueldo", porque quien busca eso no quiere contratar. Incluye también el plural, como "cursos" y "empleos".
 4. **Limita la zona y el horario.** Muestra el anuncio solo donde atiendes y cuando hay alguien para responder.
