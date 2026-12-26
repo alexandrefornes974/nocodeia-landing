@@ -109,4 +109,4 @@ Há ferramentas com planos gratuitos limitados, bons para testar. Um agente em p
 
 ## Quer saber quanto vai custar o agente da sua startup?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e o volume de conversas e diz com franqueza se vale ter um agente. Você sai com preço e prazo fechados para o seu [agente de IA sob medida](/#ia-no-atendimento). [Marque seu diagnóstico grátis de 45 minutos](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e o volume de conversas e diz com franqueza se vale ter um agente. Você sai com preço e prazo fechados para o seu [agente de IA sob medida](/agente-de-ia/). [Marque seu diagnóstico grátis de 45 minutos](/#vaga).

@@ -186,6 +186,9 @@ for (const l of LS) {
 const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
 const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
 const SERVICOS = [
+  { pasta: 'agente', url: '/agente-de-ia/', nome: 'Agente de IA para empresas', titulo: 'Agente de IA para empresas: atendimento 24 horas | Nocodeia', css: 'estilo.css',
+    descricao: 'Agente de IA que atende no WhatsApp, no site e no Instagram, tira dúvidas, agenda e chama a sua equipe quando precisa. Diagnóstico grátis de 45 minutos.',
+    outros: ['Agente de IA para WhatsApp', 'Atendente com IA', 'Chatbot com IA'], tipo: 'Criação de agente de IA para atendimento e vendas', script: 'exemplos.js' },
   { pasta: 'sistema', url: '/sistema-sob-medida/', nome: 'Sistema sob medida', titulo: 'Sistema e software sob medida para empresas | Nocodeia',
     descricao: 'Criamos o sistema sob medida que tira a sua empresa da planilha: pedidos, metas, ordens de serviço ou portal do cliente. Diagnóstico grátis.',
     outros: ['Software sob medida', 'Software personalizado'], tipo: 'Desenvolvimento de software sob medida' },
@@ -207,7 +210,7 @@ for (const S of SERVICOS) {
   ] };
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
-    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + cssServico,
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + cssServico + (S.css ? readFileSync(join(AQUI, pasta, S.css), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '') : ''),
     corpo: frag(pasta, l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
       .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
     scriptExtra: S.script ? `\n<script>${readFileSync(join(AQUI, pasta, S.script), 'utf8').trim()}</script>` : '',
