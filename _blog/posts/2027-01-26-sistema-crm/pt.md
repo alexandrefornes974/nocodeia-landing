@@ -73,7 +73,7 @@ Muitos sistemas começam vazios. O Proacta CRM já traz uma base com mais de 28 
 
 ### 2. O motor de prospecção escolhe por onde começar
 
-Você mostra quem já é cliente ou indica até cinco empresas que gostaria de atender. O motor procura outras parecidas e dá uma nota de 0 a 100 a cada uma e explica o porquê. A nota considera atividade, setor, porte, região e tempo de empresa.
+Você mostra quem já é cliente ou indica até cinco empresas que gostaria de atender. O motor procura outras parecidas, dá uma nota de 0 a 100 a cada uma e explica o porquê. A nota considera atividade, setor, porte, região e tempo de empresa.
 
 O vendedor responde "Quero prospectar" ou "Não serve". Quando recusa, diz o motivo, e isso ajuda a ajustar as próximas listas.
 
