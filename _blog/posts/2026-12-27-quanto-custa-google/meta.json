@@ -24,5 +24,28 @@
     "title": "Cuánto cuesta anunciarse en Google y cómo gastar menos",
     "description": "Cuánto cuesta anunciarse en Google: ofertas por clic en 8 servicios, cargos que suman algunos países, la cuenta para saber si vale la pena y cómo ahorrar.",
     "image_alt": "Ilustración de barras con el presupuesto en anuncios que baja mientras sube la línea de visitas sin anuncios"
+  },
+  "chamada": {
+    "pt": {
+      "nome": "Google Ads",
+      "titulo": "Anúncios com as palavras certas e a verba no que traz clientes",
+      "prazo": "",
+      "url": "/#anuncios",
+      "frase": "ajuda com os meus anúncios no Google"
+    },
+    "en": {
+      "nome": "Google Ads",
+      "titulo": "Ads with the right keywords and a budget focused on what brings in customers",
+      "prazo": "",
+      "url": "/en/#anuncios",
+      "frase": "help with my Google Ads"
+    },
+    "es": {
+      "nome": "Google Ads",
+      "titulo": "Anuncios con las palabras clave correctas y el presupuesto enfocado en lo que trae clientes",
+      "prazo": "",
+      "url": "/es/#anuncios",
+      "frase": "ayuda con mis anuncios en Google"
+    }
   }
 }

@@ -25,7 +25,7 @@ hero:
   subtitulo: Start with what your business needs today, like a website that shows up on Google and ChatGPT, and grow with the same team into AI customer service, automated processes and your own software.
   botao_principal: Book a free 45-min assessment
   botao_whatsapp: Chat on WhatsApp
-  mensagem_whatsapp: Hi, I found Nocodeia through the website.
+  mensagem_whatsapp: Hi, I found you through the Nocodeia website.
   rotulo_provas: Real results
   provas:
     - numero: 80%
@@ -218,7 +218,7 @@ diagnostico:
     - rotulo: Not sure yet
       frase: help deciding where to start
   botao: Send on WhatsApp
-  mensagem_inicio: Hi! I found Nocodeia through the website
+  mensagem_inicio: Hi! I found you through the Nocodeia website
   mensagem_precisa: and I need
   mensagem_fim: I'd like to book the free assessment.
   sem_itens: "Nothing selected: you can also just say hello."

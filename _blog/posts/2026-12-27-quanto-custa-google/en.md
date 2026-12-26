@@ -61,7 +61,7 @@ Now change one line: if 10 in 100 get in touch instead of 5, the cost per custom
 
 Cut the clicks that don't become leads before you cut the budget. In this order:
 
-1. **Measure your leads.** Record the calls, forms and messages that came from the ad. Without that, any cut is a guess.
+1. **Measure your leads.** Record the calls, forms and messages that came from the ad. Without that, any cut is a guess. See [what to track in Google Ads](/en/blog/google-ads-without-tracking/).
 2. **Read the searches that led to clicks.** The search terms report shows what people actually typed.
 3. **Block the wrong searches.** These are called [negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en). The electrician can exclude "course", "job" and "salary", because people searching for those don't want to hire anyone. Add the plurals too, such as "courses" and "jobs".
 4. **Limit the area and the hours.** Show the ad only where you work and when someone can answer.
