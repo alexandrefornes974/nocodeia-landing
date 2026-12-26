@@ -14,11 +14,11 @@ The area had grown, but goal management still worked the way it did when it was 
 - **Rework every month.** The OKR spreadsheet was rebuilt from scratch each month, even when objectives and key results had not changed. There was no progress history.
 - **Everyone saw and edited everything.** There was no control by area, team or person, and no way to know who changed what.
 - **Several versions of the truth.** Copies of the spreadsheet circulated, and each lead came to meetings with their own numbers.
-- **Diluted accountability.** There was no record that a person knew and agreed with their own goal. When something slipped, nobody could say where it had failed.
+- **Blurred accountability.** There was no record that a person knew and agreed with their own goal. When something slipped, nobody could say where it had failed.
 - **New hires were a hassle.** Placing an employee in the structure depended on the memory of whoever maintained the spreadsheet.
 - **Time lost on reporting.** Leads spent hours asking for status by email and putting reports together.
 
-The market rule of thumb is that OKR spreadsheets start to break above about 20 people. This area had more than 200.
+A common rule of thumb is that OKR spreadsheets start to break above about 20 people. This area had more than 200.
 
 ## Why not use an off-the-shelf tool?
 
@@ -71,7 +71,7 @@ The platform is built with React and TypeScript, Supabase (PostgreSQL, login and
 
 ### Is it worth replacing an OKR spreadsheet with a system?
 
-Once a team grows past about 20 people, yes: the spreadsheet starts producing parallel copies, rework and no access control. In this case, the area had more than 200 people and rebuilt the spreadsheet every month.
+Once a team grows past about 20 people, yes: the spreadsheet starts producing parallel copies and rework, with no access control. In this case, the area had more than 200 people and rebuilt the spreadsheet every month.
 
 ### Custom OKR system or off-the-shelf tool?
 
@@ -79,8 +79,8 @@ An off-the-shelf tool is fast when there is budget and the process fits it. A cu
 
 ### How long does it take to build an OKR platform?
 
-It depends on the number of roles, the approval rules and the integrations. You get a fixed timeline and price after the free consultation. Internal systems like this one usually take 1 to 3 months.
+It depends on the number of roles, the approval rules and the integrations. You get a fixed timeline and price after the free assessment. Internal systems like this one usually take 1 to 3 months.
 
 ## Do your goals still live in a spreadsheet?
 
-In the free 45-minute consultation, we look at how your company tracks goals today and tell you honestly whether a system of your own is worth it. Explore our [custom internal systems](/en/#servicos) and [book your free consultation](/en/#vaga).
+In the free 45-minute assessment, we look at how your company tracks goals today and tell you honestly whether a system of your own is worth it. Explore our [custom internal systems](/en/#servicos) and [book your free assessment](/en/#vaga).

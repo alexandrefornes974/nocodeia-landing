@@ -17,7 +17,7 @@ The obvious move would be an AI agent on WhatsApp. But that road was closed.
 
 Because WhatsApp Business rules prohibit using the app to sell adult products, and businesses that break them can lose their account. The [WhatsApp Business Commerce Policy](https://www.whatsappbusiness.com/policy) (checked in October 2026) lists "adult products and services" among the items that cannot be bought, sold, or promoted through the app.
 
-For Amore Totale, automating WhatsApp would mean betting the store's number. So Nocodeia didn't adapt the standard setup: it took sales off WhatsApp and moved them to the store's own website, where the store sets the rules, and kept Instagram and Facebook only for answering questions and pointing customers onward. To see the common approaches, read our guide on [AI agents for WhatsApp](/en/blog/ai-agent-for-whatsapp/).
+For Amore Totale, automating WhatsApp would mean putting the store's number at risk. So Nocodeia didn't adapt the standard setup: it took sales off WhatsApp and moved them to the store's own website, where the store sets the rules, and kept Instagram and Facebook only for answering questions and pointing customers onward. To see the common approaches, read our guide on [AI agents for WhatsApp](/en/blog/ai-agent-for-whatsapp/).
 
 ## How does Amora handle support and sales?
 
@@ -28,7 +28,7 @@ Amora is an AI chatbot for the store's website. It talks in natural language and
 3. **Calculate shipping** to the customer's ZIP code.
 4. **Search the store's blog posts**, for questions about use and choosing products.
 
-Amora answers 24/7 on all three channels. The website is the main one: there, she takes the customer to the product. On Instagram and Facebook, messages arrive in the same support inbox, and Amora answers questions and sends the customer to the website, where the purchase happens.
+Amora answers 24/7 on all three channels. The website is the main one: there, it takes the customer to the product. On Instagram and Facebook, messages arrive in the same support inbox, and Amora answers questions and sends the customer to the website, where the purchase happens.
 
 <div class="fluxo" aria-label="How support works">
 <span>Customer on the website, Instagram, or Facebook</span><b aria-hidden="true">→</b>
@@ -54,16 +54,16 @@ Under the hood, the system runs on an n8n workflow (an automation tool) connecte
 
 In the first months of operation:
 
-- **80% of conversations resolved by Amora**, without passing to a person, according to Nocodeia's measurement in the support inbox.
+- **80% of conversations resolved by Amora**, without being passed to a person, according to Nocodeia's measurement in the support inbox.
 - **An investment that pays for itself in 2 to 4 months**, based on the math below. The support position dedicated to WhatsApp no longer exists, and the team now steps in only when Amora calls.
 - **24/7 support** on the website, Instagram, and Facebook.
 - **WhatsApp out of the sales operation**, so the store's number isn't exposed to the app's policy.
 
-How we did the payback math: we divided the setup cost by the monthly savings, which is the cost of the support employee minus the monthly operating fee. Including estimated payroll taxes under Simples Nacional (Brazil's simplified tax regime for small businesses), the investment pays for itself in just over 2 months. Counting salary only, in about 4. The amounts in Brazilian reais are not disclosed. If the savings hold, the projection is a return of about 60% to 130% on the investment in the first year.
+How we did the payback math: we divided the setup cost by the monthly savings, which is the cost of the support employee minus the monthly operating fee. Including estimated payroll taxes under Simples Nacional (Brazil's simplified tax regime for small businesses), the investment pays for itself in just over 2 months. Counting salary only, in about 4. The amounts in Brazilian reais are not disclosed. If the savings hold, the projection for the first year is a return of about 60% to 130% on everything invested: the setup plus 12 monthly fees.
 
 Want to run the same math for your business? See [how much an AI agent costs per conversation](/en/blog/how-much-does-an-ai-agent-cost/).
 
-## What comes in the next measurement?
+## What will we measure next?
 
 The next numbers for this case: time to first response, conversation volume by channel, and sales that started in a conversation with Amora. We'll update this page when they're in.
 
@@ -81,8 +81,8 @@ It replaces the repetitive part. At Amore Totale, Amora resolved 80% of conversa
 
 ### How much does an AI agent like Amora cost?
 
-It depends on the channels, the integrations, and the conversation volume. You get a fixed price after the free consultation, and our guide shows [how to estimate the cost per conversation](/en/blog/how-much-does-an-ai-agent-cost/).
+It depends on the channels, the integrations, and the conversation volume. You get a fixed price after the free assessment, and our guide shows [how to estimate the cost per conversation](/en/blog/how-much-does-an-ai-agent-cost/).
 
 ## Is your main channel restricted too?
 
-If your store can't, or doesn't want to, depend on WhatsApp, you can set up AI support on your website and on the channels you control. In the free 45-minute consultation, we look at your support and tell you honestly whether an agent is worth it. Explore our [custom AI agents](/en/#servicos) and [book your free consultation](/en/#vaga).
+If your store can't, or doesn't want to, depend on WhatsApp, you can set up AI support on your website and on the channels you control. In the free 45-minute assessment, we look at your support and tell you honestly whether an agent is worth it. Explore our [custom AI agents](/en/#servicos) and [book your free assessment](/en/#vaga).

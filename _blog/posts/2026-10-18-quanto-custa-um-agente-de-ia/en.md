@@ -1,6 +1,6 @@
 # How Much Does an AI Agent Cost? Real Cost per Conversation
 
-An AI agent's cost is the sum of four parts: the AI model, billed per token (a chunk of text); the channel, like WhatsApp; a server or platform; and the build. On Zendesk, a ready-made platform, resolutions above the allowance cost from R$9.50 in Brazil, plus the license. With your own agent, you can estimate cost per conversation.
+An AI agent's cost is the sum of five parts: the AI model, billed per token (a chunk of text); the channel, like WhatsApp; a server or platform; the build; and your team's time on the cases the agent hands off. On Zendesk, a ready-made platform, resolutions above the allowance cost from R$9.50 in Brazil, plus the license. With your own agent, you can estimate cost per conversation.
 
 You want to put an AI agent on your product's support, and your cofounder or investor keeps asking the same question: how much will this cost when volume grows? The answer no longer fits on a single license line. This guide shows how to run the numbers before the agent goes live, without guessing.
 
@@ -14,19 +14,19 @@ In practice, this changes two things for your startup. Cost rises with the numbe
 
 ## What are the cost components of an AI customer support agent?
 
-There are five: the AI model, the channel, the server or platform, the build and the time of the backup human on the cases the agent hands off. The first four are the ones from the answer above.
+There are five: the AI model, the channel, the server or platform, the build and the time of the backup human on the cases the agent hands off. 
 
 | Component | How it's billed | Reference |
 |---|---|---|
 | AI model | Per input token (what the model reads) and output token (what it writes) | Claude Sonnet 5.5: $2 per million input tokens and $10 per million output tokens, on the [Claude pricing page](https://claude.com/pricing), checked in October 2026 |
 | Channel | On WhatsApp, Meta charges per delivered message, priced by category | Since October 1, 2026, replies inside the 24-hour window opened by the customer cost R$ 0.035 (US$ 0.0068) in Brazil from the 1,001st message of the month, per number, according to the [WhatsApp pricing documentation](https://developers.facebook.com/docs/whatsapp/pricing) |
 | Server or platform | Hosting, database or a tool subscription | Depends on how the agent is built |
-| Build and adjustments | A project with a defined scope | Fixed price after the consultation |
+| Build and adjustments | A project with a defined scope | Fixed price after the assessment |
 | Backup human | Team time on the cases the agent hands off | Depends on the handoff rule |
 
 A template message is the pre-approved text a business uses to start a conversation or notify the customer outside the window. The details of [what WhatsApp messages cost for an agent](/en/blog/ai-agent-for-whatsapp/) are in our guide on the topic.
 
-Notice that only the first row grows with every message exchanged. In our assessment, that's where most billing surprises come from.
+Notice that the first two rows grow with the messages exchanged. In our view, that's where most billing surprises come from.
 
 ## How do you estimate the cost per conversation before the agent goes live?
 
@@ -55,7 +55,7 @@ It depends on your volume and on how long your conversations run. Compare the co
 
 Per-resolution billing is predictable per unit and skips the build. The flip side: the price is the same for a short or a long conversation. Bessemer itself uses Fin as an example: "If Fin resolves a ticket in three messages or thirty, the customer pays the same." And each vendor defines what counts as a resolution. At Intercom, the definition includes, for example, a conversation in which the customer stops asking for help.
 
-Your own agent requires an upfront investment in the build. In our assessment, it makes more sense when volume is high and the agent needs to talk to your startup's systems, such as your CRM (customer management system), database and billing. The rule of thumb: run the numbers and compare at your real volume, not the volume on the pitch deck slide.
+Your own agent requires an upfront investment in the build. In our view, it makes more sense when volume is high and the agent needs to talk to your startup's systems, such as your CRM (customer relationship management system), database and billing. The rule of thumb: run the numbers and compare at your real volume, not the volume on the pitch deck slide.
 
 ## What makes the cost of an AI agent spike?
 
@@ -73,8 +73,8 @@ A warning against optimistic math: Claude offers a 50% discount on batch process
 
 By building the controls into the project from the start, not after the first bill. We build custom-coded agents, like the prospecting agent for Proacta CRM and [Amora, Amore Totale's customer service agent](/en/cases/amore-totale/). The path is always the same:
 
-1. **A free 45-minute consultation** to understand your support and your conversation volume.
-2. **A scope with fixed price and timeline**, already taking into account the conversation volume from the consultation.
+1. **A free 45-minute assessment** to understand your support and your conversation volume.
+2. **A scope with fixed price and timeline**, already taking into account the conversation volume from the assessment.
 3. **Delivery, usually in 2 to 4 weeks**, with four controls built in: a smaller model for triage, cached instructions, a cap on exchanges with handoff to a human and a spending alert.
 
 They add to the [control rules for each agent](/en/blog/ai-agent-governance/) we've already described, such as human approval for risky actions and an audit trail.
@@ -89,7 +89,7 @@ For us, in those cases the build doesn't pay for itself, and a well-trained huma
 
 ### How much does it cost to build an AI agent?
 
-The build is a cost separate from operation, and it depends on the scope: channels, integrations and rules. That's why we set the price after the consultation, not with a generic number.
+The build is a cost separate from operation, and it depends on the scope: channels, integrations and rules. That's why we set the price after the assessment, not with a generic number.
 
 ### How much does an AI chatbot cost?
 
@@ -109,4 +109,4 @@ There are tools with limited free plans, good for testing. An agent in productio
 
 ## Want to know what your startup's agent will cost?
 
-In the free 45-minute consultation, we look at your support and your conversation volume and tell you honestly whether an agent is worth it. You walk away with a fixed price and timeline for [custom AI agents](/en/#servicos). [Book your free 45-minute consultation](/en/#vaga).
+In the free 45-minute assessment, we look at your support and your conversation volume and tell you honestly whether an agent is worth it. You walk away with a fixed price and timeline for [custom AI agents](/en/#servicos). [Book your free 45-minute assessment](/en/#vaga).

@@ -35,7 +35,7 @@ Las que se repiten cada semana y siguen el mismo guion. Automatizar, aquí, es s
 - **Borradores de publicaciones y correos.** La IA escribe la primera versión y una persona la revisa antes de publicarla.
 - **Resumen de reuniones.** Después de la reunión con el cliente, el sistema genera los próximos pasos y crea las tareas.
 
-Fíjate que ninguna de estas tareas saca al vendedor de la conversación. Lo sacan de la hoja de cálculo.
+Fíjate en que automatizar estas tareas no saca al vendedor de la conversación: lo saca de la hoja de cálculo.
 
 ## ¿Cómo elegir la primera automatización en 4 pasos?
 
@@ -46,7 +46,7 @@ Elige la tarea que más horas le consume al equipo y que tiene una regla clara. 
 3. **Elige la tarea con regla clara y error barato.** "Enviar la lista de precios a quien pidió cotización" tiene una regla clara. "Negociar un descuento con un cliente grande" no la tiene.
 4. **Haz una prueba piloto y compara.** Automatiza solo esa tarea, déjala funcionando de 1 a 3 semanas y compara el antes y el después: horas dedicadas, cotizaciones respondidas, propuestas con respuesta.
 
-Con esa lógica construimos el motor de prospección B2B (venta a otras empresas) con IA y Proacta CRM (están entre los [proyectos que ya entregamos](/es/#casos)), un CRM de ventas a la medida con un agente de prospección en LinkedIn: primero la tarea que más pesaba, después el resto.
+Con esa lógica construimos el motor de prospección B2B (venta a otras empresas) con IA y Proacta CRM (están entre los [proyectos que ya entregamos](/es/#casos)), un CRM de ventas a medida con un agente de prospección en LinkedIn: primero la tarea que más pesaba, después el resto.
 
 ## ¿Qué suele salir mal cuando la pyme empieza por la herramienta?
 

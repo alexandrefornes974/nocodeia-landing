@@ -56,12 +56,12 @@ Want to run your own numbers? Use our [WhatsApp cost calculator](/en/whatsapp-co
 Build the agent with a small, clear scope. An AI agent, here, is an assistant that answers and also carries out tasks, like checking the catalog or alerting a person. Five steps cover the first version:
 
 1. **Scope:** list the 10 questions that reach your support most often.
-2. **Information base:** write prices, deadlines, return policy and opening hours in plain language, in one place.
+2. **Knowledge base:** write prices, deadlines, return policy and opening hours in plain language, in one place.
 3. **Actions:** define what the agent does besides answering, like checking stock, booking an appointment or logging an order.
 4. **Handoff to a person:** decide when the agent calls your team and how it passes along a summary of the conversation.
 5. **Chat position:** put the chat where the question comes up, like the product page or the pricing page.
 
-If you would rather not build it yourself, Nocodeia builds [custom AI agents](/en/#servicos), programmed for your case. The costs of a project like this split into build, AI model, hosting and maintenance. At Nocodeia, price and deadline come out fixed from the free 45-minute assessment.
+If you would rather not build it yourself, Nocodeia builds [custom AI agents](/en/#servicos), programmed for your case. The costs of a project like this split into build, AI model, hosting and maintenance. At Nocodeia, you leave the free 45-minute assessment with a fixed price and timeline.
 
 ## How do you train the agent in the website chat before opening WhatsApp?
 
@@ -75,7 +75,7 @@ Train in short cycles, with real conversations. Each round has five moves:
 
 Training directly on WhatsApp would cost little in fees. With 500 test conversations and 6 replies in each, that is 3,000 messages: (3,000 − 1,000) × R$ 0.035 = R$ 70.00, not counting the free allowance already used by real customers that month.
 
-The gain of the website chat is different: you learn before opening the channel and you do not expose the customer to a still-raw agent. The AI model bill, which exists in the website chat and on WhatsApp, is a separate cost item and is not part of these fees.
+The benefit of the website chat is different: you learn before opening the channel and you don't expose customers to an agent that isn't ready. The AI model bill, which exists in the website chat and on WhatsApp, is a separate cost item and is not part of these fees.
 
 ## When and how do you connect the WhatsApp API?
 
@@ -86,7 +86,7 @@ Connect the API when the agent already answers well by your standard and there i
 3. **The handoff to a person**, now inside WhatsApp.
 4. **Volume control**, watching the month's bill against the price table.
 
-To compare the options before choosing, see [the 3 paths to having an agent on WhatsApp](/en/blog/ai-agent-for-whatsapp/).
+To compare the options before choosing, see [the 3 options to having an agent on WhatsApp](/en/blog/ai-agent-for-whatsapp/).
 
 ## What if your niche cannot use the official WhatsApp API?
 
@@ -102,7 +102,7 @@ In the first months, 80% of conversations were resolved by Amora without a human
 
 When your site gets almost no visits. Without real conversations, training has no material. In that case, use the old questions from your WhatsApp support as a base and test the agent in a test environment, with a few people.
 
-The same goes if your business lives only on WhatsApp. You can train with a small group of customers who have been warned, before opening to everyone. The point is the same: make mistakes with a few before getting it right with many.
+The same goes if your business lives only on WhatsApp. You can train with a small group of customers who know it's a test, before opening to everyone. The point is the same: make mistakes with a few before getting it right with many.
 
 ## FAQ
 
@@ -120,7 +120,7 @@ It depends on the path. On the official API, Meta charges per message, with 1,00
 
 ### How do you train an AI agent?
 
-Run real conversations, test hard questions and log every mistake. Fix the information base and the agent's rules, not just the sentence that failed. Repeat until it meets the definition of "ready" you set.
+Run real conversations, test hard questions and log every mistake. Fix the knowledge base and the agent's rules, not just the sentence that failed. Repeat until it meets the definition of "ready" you set.
 
 ## Next step
 

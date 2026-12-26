@@ -351,6 +351,7 @@ function traduzirNova(html, l) {
   const iguais = new Set(T.iguais), falta = new Set();
   const tr = x => {
     const k = x.trim();
+    if (/^\d{1,3}\.\d{3}$/.test(k)) return x.replace('.', ','); // 1.240 vira 1,240 em inglês e espanhol
     if (!k || !/[A-Za-zÀ-ú]/.test(k) || iguais.has(k)) return x;
     if (!(k in t.textos)) { falta.add(k); return x; }
     return x.replace(k, () => esc(t.textos[k]).replace(/&quot;/g, '"'));

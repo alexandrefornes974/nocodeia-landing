@@ -1,6 +1,6 @@
 # Quanto custa um agente de IA? O custo real por conversa
 
-O custo de um agente de IA é a soma de quatro partes: modelo de IA, cobrado por token (pedaço de texto); canal, como o WhatsApp; servidor ou plataforma; e montagem. Na Zendesk, plataforma pronta, a resolução acima da franquia custa a partir de R$ 9,50, além da licença. No agente próprio, dá para estimar o custo por conversa.
+O custo de um agente de IA é a soma de cinco partes: modelo de IA, cobrado por token (pedaço de texto); canal, como o WhatsApp; servidor ou plataforma; montagem; e o tempo da equipe nos casos que o agente passa adiante. Na Zendesk, plataforma pronta, a resolução acima da franquia custa a partir de R$ 9,50, além da licença. No agente próprio, dá para estimar o custo por conversa.
 
 Você quer colocar um agente de IA no atendimento do seu produto, e o sócio ou o investidor faz sempre a mesma pergunta: quanto isso vai custar quando o volume crescer? A resposta não cabe mais numa linha de licença. Este guia mostra como montar essa conta antes de o agente ir ao ar, sem chute.
 
@@ -14,7 +14,7 @@ Na prática, isso muda duas coisas para a sua startup. O custo sobe junto com o 
 
 ## Quais são as partes do custo de um agente de IA de atendimento?
 
-São cinco: modelo de IA, canal, servidor ou plataforma, montagem e o tempo do humano de retaguarda nos casos que o agente passa adiante. As quatro primeiras são as da resposta acima.
+São cinco: modelo de IA, canal, servidor ou plataforma, montagem e o tempo do humano de retaguarda nos casos que o agente passa adiante.
 
 | Parte | Como é cobrada | Referência |
 |---|---|---|
@@ -26,7 +26,7 @@ São cinco: modelo de IA, canal, servidor ou plataforma, montagem e o tempo do h
 
 Mensagem de modelo é o texto pré-aprovado que a empresa usa para puxar conversa ou avisar o cliente fora da janela. O detalhe de [quanto custam as mensagens do WhatsApp para um agente](/blog/agente-de-ia-para-whatsapp/) está no nosso guia sobre o tema.
 
-Repare que só a primeira linha cresce a cada mensagem trocada. Na nossa avaliação, é nela que mora a maior parte das surpresas na fatura.
+Repare que as duas primeiras linhas crescem com as mensagens trocadas. Na nossa avaliação, é nelas que mora a maior parte das surpresas na fatura.
 
 ## Como estimar o custo por conversa antes de colocar o agente no ar?
 
