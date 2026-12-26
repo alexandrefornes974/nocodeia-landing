@@ -68,13 +68,13 @@ export const gtmNoscript = () => '';
 // Tudo o que a Nocodeia faz, em 3 grupos (menu da home e das páginas internas, só em português).
 // Serviço que ganhar página própria troca a âncora da home pelo endereço dela aqui, e o menu todo acompanha.
 export const SOLUCOES = [
-  ['Ser encontrado', 'SEO, anúncios, site, blog, carrossel e vídeos', [
+  ['Ser encontrado', 'SEO, anúncios, site, blog, posts e vídeos', [
     ['Agência de SEO e GEO', '/agencia-de-seo-e-geo/'], ['Google Ads e Meta Ads', '/#anuncios'], ['Criação de sites', '/#site'],
     ['Blog com IA', '/#blog'], ['Carrossel com IA', '/#carrossel'], ['Vídeos e clones com IA', '/#video']]],
   ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
     ['Agente de IA para WhatsApp', '/#ia-no-atendimento'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
   ['Reduzir custos', 'Automação, sistemas e dados', [
-    ['Automação de processos', '/#automacao'], ['Sistema sob medida', '/sistema-sob-medida/'], ['BI e data lake', '/#bi']]],
+    ['Automação de processos', '/#automacao'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
 ];
 /** Grupos de soluções; naHome tira a barra das âncoras para não recarregar a página. */
 export const gruposSolucoes = (naHome = false) => SOLUCOES.map(([g, r, itens]) =>
