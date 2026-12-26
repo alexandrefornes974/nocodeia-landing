@@ -2,7 +2,7 @@
 
 Anunciar no Google não tem preço fixo nem mensalidade: você define a verba e, na busca, costuma pagar por clique. Em serviços comuns no Brasil, o lance para aparecer no topo vai de cerca de R$ 2 a R$ 78. O que decide se sai caro é quantos cliques viram cliente.
 
-Desde 1º de janeiro de 2027, a conta também ficou um pouco maior: o Google passou a cobrar um ajuste de 2,9% no Brasil. Este guia mostra os valores, faz a conta com um exemplo e explica como usar dados para gastar menos sem sumir da busca.
+A partir de 1º de janeiro de 2027, a conta também fica um pouco maior: o Google cobra um ajuste de 2,9% no Brasil. Este guia mostra os valores, faz a conta com um exemplo e explica como usar dados para gastar menos sem sumir da busca.
 
 ## Quanto custa um clique no Google Ads?
 
@@ -27,13 +27,13 @@ O lance também não é o preço final. Segundo a [Ajuda do Google Ads](https://
 
 A página de custos do Google não fala em gasto mínimo. Você escolhe um orçamento médio por dia, e o Google garante um teto: no mês, você não paga mais do que 30,4 vezes esse valor.
 
-Com R$ 30 por dia, o teto é de R$ 912 por mês em anúncios, ou cerca de R$ 938 com o ajuste de 2,9%, que explicamos a seguir. Em um dia movimentado, o gasto pode chegar ao dobro, ou seja, R$ 60, mas o teto do mês continua valendo.
+Com R$ 30 por dia, o teto é de R$ 912 por mês em anúncios, ou cerca de R$ 938 com o ajuste de 2,9% de janeiro, que explicamos a seguir. Em um dia movimentado, o gasto pode chegar ao dobro, ou seja, R$ 60, mas o teto do mês continua valendo.
 
 Na nossa avaliação, a pergunta melhor é outra: quantos cliques a sua verba compra? Se forem três por dia, vai demorar para você descobrir o que funciona.
 
-## O que mudou no preço do Google Ads em 2027?
+## O que muda no preço do Google Ads em 2027?
 
-O Google passou a somar 2,9% ao custo dos anúncios das contas faturadas no Brasil, em reais. É o [Ajuste Local de Preços de Anúncios](https://support.google.com/google-ads/answer/18857390?hl=pt-BR), que vale desde 1º de janeiro de 2027.
+A partir de 1º de janeiro de 2027, o Google soma 2,9% ao custo dos anúncios das contas faturadas no Brasil, em reais. É o [Ajuste Local de Preços de Anúncios](https://support.google.com/google-ads/answer/18857390?hl=pt-BR).
 
 - **Quem paga depois** vê o ajuste em uma linha separada da fatura. Cada R$ 100 em anúncios vira R$ 102,90.
 - **Quem coloca saldo antes** tem o valor descontado desse saldo.
