@@ -37,7 +37,7 @@ In some countries, Google adds a charge on top of the cost of your ads. On the [
 
 - **United Kingdom:** 2%.
 - **Spain:** 3%.
-- **France and Italy:** 3% starting January 1, 2027.
+- **France and Italy:** 3% starting January 1, 2027 (until then, 2% in France and 2.5% in Italy).
 
 Brazil works differently: starting January 1, 2027, accounts billed there in Brazilian reais will pay a [2.9% price adjustment](https://support.google.com/google-ads/answer/18857390?hl=en). Local taxes are separate. Check Google's page before you set your budget, because these rates change.
 
@@ -67,13 +67,13 @@ Cut the clicks that don't become leads before you cut the budget. In this order:
 4. **Limit the area and the hours.** Show the ad only where you work and when someone can answer.
 5. **Send the click to the right page.** Someone searching for "replace light fixture" should land on the page for that service, with a price or time frame and a contact button.
 6. **Improve the ad and the page.** Google says [higher quality ads often lead to lower costs per click](https://support.google.com/google-ads/answer/1722122?hl=en).
-7. **Win the searches that already work without paying per click.** If "replace light fixture" brings customers through the ad, create a good page so you also appear in the regular results.
+7. **Show up without paying per click for the searches that already work.** If "replace light fixture" brings customers through the ad, create a good page so you also appear in the regular results.
 
 ## Can SEO replace ads?
 
 Not all at once. Ads bring visits quickly, but the visits stop when the budget runs out. SEO, the work of appearing in the unpaid results, takes longer but doesn't charge per click.
 
-The path we recommend is using one to feed the other. The ad shows within a few weeks which searches bring customers. SEO works on those same searches. As they gain position, you test lowering the budget, one search at a time, and watch whether leads hold steady. If they drop, go back.
+The path we recommend is using one to feed the other. The ad shows within a few weeks which searches bring customers. SEO works on those same searches. As your pages move up for those searches, test lowering the budget, one search at a time, and watch whether leads hold steady. If they drop, go back.
 
 To start with the free part, see [how to get my business on Google](/en/blog/how-to-get-my-business-on-google/).
 
