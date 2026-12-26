@@ -27,7 +27,7 @@ La oferta tampoco es el precio final. Según la [Ayuda de Google Ads](https://su
 
 La página de costos de Google no menciona un gasto mínimo. Eliges un presupuesto diario promedio, y Google garantiza un tope: en el mes, no pagas más de 30.4 veces ese valor.
 
-Con US$30 por día, el tope es de US$912 al mes. En un día de mucho movimiento, el gasto puede llegar al doble, es decir, US$60, pero el tope del mes sigue valiendo.
+Con US$30 por día, el tope es de US$912 al mes en anuncios, sin contar los cargos que explicamos a continuación. En un día de mucho movimiento, el gasto puede llegar al doble, es decir, US$60, pero el tope del mes sigue valiendo.
 
 En nuestra opinión, hay una pregunta mejor: ¿cuántos clics compra tu presupuesto? Si son tres por día, vas a tardar en descubrir qué funciona.
 
@@ -37,7 +37,7 @@ En algunos países, Google suma un cargo al costo de los anuncios. En la [págin
 
 - **España:** 3%.
 - **Reino Unido:** 2%.
-- **Francia e Italia:** 3% a partir del 1 de enero de 2027.
+- **Francia e Italia:** 3% a partir del 1 de enero de 2027 (hasta entonces, 2% en Francia y 2.5% en Italia).
 
 En nuestra consulta del 24/12/2026, México, Argentina, Colombia y Chile no aparecían en esa lista. Brasil funciona de otra forma: a partir del 1 de enero de 2027, las cuentas facturadas allí en reales pagarán un [ajuste de precios del 2.9%](https://support.google.com/google-ads/answer/18857390?hl=es-419). Los impuestos locales van aparte. Revisa la página de Google antes de definir tu presupuesto, porque estos porcentajes cambian.
 

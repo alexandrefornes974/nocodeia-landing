@@ -12,7 +12,7 @@ Junte o que a sua empresa já sabe e o que o mercado mostra. Boa parte já exist
 |---|---|---|
 | **De dentro** | Site | Quais páginas atraem, de onde as pessoas vêm e onde desistem |
 | **De dentro** | Instagram e Facebook | Quais assuntos geram conversa, quem segue você e quais dúvidas se repetem |
-| **De dentro** | WhatsApp e atendimento | As palavras que o cliente usa e o que faz ele travar |
+| **De dentro** | WhatsApp e atendimento | As palavras que o cliente usa e o que o faz travar |
 | **De dentro** | Vendas | Quem compra, o que compra e quanto deixa de lucro |
 | **De fora** | Buscas no Google | O que as pessoas procuram e o que está crescendo |
 | **De fora** | Concorrentes no Google e nas IAs | Quem aparece no seu lugar e onde há espaço |
@@ -76,7 +76,7 @@ Uma palavra com muitas buscas não é, por si só, uma boa palavra. Boa é a que
 
 Nós fazemos o trabalho que vem antes do anúncio, cuidamos da campanha e medimos o que ela trouxe. A diferença está na ordem: os dados vêm primeiro.
 
-1. **Diagnóstico.** Olhamos o seu site, as suas redes, o Google e os seus concorrentes. Saímos dele com o ponto de partida e a meta.
+1. **Diagnóstico.** Olhamos o seu site, as suas redes, o Google e os seus concorrentes. Saímos do diagnóstico com o ponto de partida e a meta.
 2. **Medição.** Conectamos o seu site, o Instagram e o Facebook às ferramentas que registram visitas e contatos, como o Google Analytics (GA4) e o pixel da Meta. Também combinamos com a sua equipe como anotar cada venda. As contas ficam no nome da sua empresa.
 3. **Tudo em um só lugar.** Reunimos os dados de dentro e de fora, com histórico. É a memória da empresa: ela continua ali quando alguém sai ou quando a campanha muda.
 4. **Análise.** A nossa inteligência de negócio (BI) cruza esses dados e mostra onde vale a pena agir. Com isso, definimos com você o cliente ideal, as palavras que merecem verba e as páginas a melhorar.

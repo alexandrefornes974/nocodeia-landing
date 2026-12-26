@@ -79,9 +79,9 @@ La respuesta de la IA cambia de una vez a otra. Por eso, mira la tendencia de al
 
 ## ¿Dónde entra la inteligencia de negocios (BI)?
 
-El BI, sigla de business intelligence, entra cuando la hoja de cálculo ya no es suficiente. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. El BI reúne todo eso en un solo lugar para decidir qué hacer primero. Esos datos se guardan en un repositorio único que conserva el historial de tu sitio y del mercado.
+El BI, sigla de business intelligence, entra cuando la hoja de cálculo ya no es suficiente. Con el tiempo, los datos se dispersan: búsquedas en Google, visitas del sitio, contactos por WhatsApp, competidores y respuestas de las IA. El BI cruza todo eso para decidir qué hacer primero. Para lograrlo, los datos se guardan en un solo lugar, con el historial de tu sitio y del mercado.
 
-Un ejemplo: una página recibe muchas visitas y casi ningún contacto. Otra recibe pocas visitas, pero casi todas se convierten en conversación. Si miras solo las visitas, invertirías en la primera. Al cruzar los datos, ves que la segunda merece más atención.
+Un ejemplo: una página recibe muchas visitas y casi ningún contacto. Otra recibe pocas visitas, pero casi todas se convierten en conversación. Si miraras solo las visitas, invertirías en la primera. Al cruzar los datos, ves que la segunda merece más atención.
 
 Así trabajamos en Nocodeia: el diagnóstico muestra el punto de partida, el BI señala la prioridad y el cliente sigue el resultado en su propio panel.
 
