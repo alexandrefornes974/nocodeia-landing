@@ -1,0 +1,10 @@
+[
+ ["¿Qué es la automatización de procesos?", "Es dejar que un sistema haga solo una tarea que sigue siempre los mismos pasos, como registrar un pedido, enviar un cobro o armar un reporte. La persona se ocupa solo de lo que se sale de la regla."],
+ ["¿Cuánto cuesta automatizar un proceso?", "Depende de cuántos pasos y sistemas involucra. El diagnóstico es gratis, y sales de él con el precio definido: lo que se paga una vez va separado de lo que es mensual."],
+ ["¿Cuánto tiempo tarda?", "La mayoría de las automatizaciones está lista en 1 a 3 semanas. Empezamos por una sola tarea, para que la veas funcionando antes de pasar a la siguiente."],
+ ["¿Tengo que cambiar el sistema que ya uso?", "La mayoría de las veces, no. En el diagnóstico, antes de definir el precio, revisamos si la automatización se puede conectar a lo que ya usas, como tu sistema contable o de ventas, hojas de cálculo o correo."],
+ ["¿Cuál es la diferencia entre la automatización con IA y sin IA?", "Sin IA, la automatización sigue una regla fija: llegó el pedido, regístralo en el sistema. Con IA, también entiende texto, como el mensaje de un cliente, y prepara una respuesta. Usamos IA solo donde la regla fija no alcanza."],
+ ["¿Automatización de procesos es lo mismo que RPA?", "RPA es una de las formas de automatizar: un robot repite en la pantalla los clics que haría una persona. Cuando los sistemas lo permiten, los conectamos directamente entre sí, porque así fallan menos."],
+ ["¿La automatización va a reemplazar a mi equipo?", "El objetivo es quitarle al equipo el trabajo de copiar y pegar. El tiempo que queda libre se usa para vender, atender mejor y resolver lo que necesita a una persona."],
+ ["¿Y si la automatización se equivoca?", "Avisa. Cada automatización registra lo que hizo y llama a tu equipo cuando encuentra algo fuera de lo acordado. Lo que involucra dinero o clientes puede esperar la aprobación de una persona."]
+]

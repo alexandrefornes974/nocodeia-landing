@@ -114,7 +114,7 @@ When your sales process has its own steps that an off-the-shelf tool doesn't cov
 - qualifying companies by the rules of your sector, such as licenses, certifications or fleet;
 - drafting the follow-up (the message after the first contact) for the salesperson to review and approve.
 
-In those cases, Nocodeia builds a [custom AI prospecting and follow-up agent](/en/#servicos): an assistant that carries out those tasks for you. If your case is finding similar companies and organizing the pipeline, a ready-made tool is enough, and it is better to start there. If you are still deciding where to bring AI into sales, read [where to start with AI in a small business](/en/blog/ai-for-small-business/).
+In those cases, Nocodeia builds a [custom AI prospecting and follow-up agent](/en/ai-agents-for-business/): an assistant that carries out those tasks for you. If your case is finding similar companies and organizing the pipeline, a ready-made tool is enough, and it is better to start there. If you are still deciding where to bring AI into sales, read [where to start with AI in a small business](/en/blog/ai-for-small-business/).
 
 To plan the running cost of an agent, see [how much an AI agent costs](/en/blog/how-much-does-an-ai-agent-cost/).
 

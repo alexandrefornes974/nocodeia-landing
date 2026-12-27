@@ -187,4 +187,4 @@ It's not required, because Google Ads has its own conversion tracking. But Googl
 
 ## Find out where your budget is going
 
-In the free 45-minute assessment, we look at your business on Google and in AI tools with you, talk about your social media and ads, and show you the first step. See how our [SEO and GEO agency](/en/seo-geo-agency/) works; it also manages Google Ads and Meta Ads. [Book your assessment](/en/#diagnostico).
+In the free 45-minute assessment, we look at your business on Google and in AI tools with you, talk about your social media and ads, and show you the first step. See how our [Google Ads management](/en/google-ads-management/) works. We also manage Instagram and Facebook ads. [Book your assessment](/en/#diagnostico).

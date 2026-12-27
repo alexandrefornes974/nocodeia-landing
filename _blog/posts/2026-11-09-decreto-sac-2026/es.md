@@ -2,7 +2,7 @@
 
 El decreto del SAC de Brasil 2026 (Decreto n.º 13.135, de Serviço de Atendimento ao Consumidor) permite atender con inteligencia artificial, siempre que el cliente pueda optar por hablar con una persona en tiempo real. Alcanza a proveedores regulados por el Ejecutivo federal y a servicios financieros digitales. En el comercio común, confirma con tu equipo jurídico.
 
-Si tu atención está llena de preguntas repetidas y ya pensaste en poner un agente de IA para responderlas, esta es la buena noticia de la semana: la norma prevé ese camino. Este texto muestra qué dice el [decreto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) (en portugués), a quién alcanza y cómo un [agente de IA a medida](/es/#servicos) resuelve lo simple y llama a una persona en el momento justo. Las citas del decreto que aparecen abajo son traducción nuestra del texto en portugués.
+Si tu atención está llena de preguntas repetidas y ya pensaste en poner un agente de IA para responderlas, esta es la buena noticia de la semana: la norma prevé ese camino. Este texto muestra qué dice el [decreto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) (en portugués), a quién alcanza y cómo un [agente de IA a medida](/es/agente-de-ia-para-empresas/) resuelve lo simple y llama a una persona en el momento justo. Las citas del decreto que aparecen abajo son traducción nuestra del texto en portugués.
 
 ## ¿Qué dice el decreto del SAC de Brasil 2026 sobre atender con inteligencia artificial?
 

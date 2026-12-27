@@ -181,7 +181,7 @@ for (const l of LS) {
   }));
 }
 
-// ---------- páginas de serviço (em português; a de sites também em inglês e espanhol, em "trad") ----------
+// ---------- páginas de serviço (nas 3 línguas; EN e ES em "trad") ----------
 // Cada serviço tem uma pasta em _paginas/ com pt.html e faq.json; o estilo comum fica em sistema/estilo.css.
 const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
 const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
@@ -201,16 +201,48 @@ const SERVICOS = [
     } },
   { pasta: 'ads', url: '/gestao-de-google-ads/', nome: 'Gestão de Google Ads', titulo: 'Gestão de Google Ads para pequenas empresas | Nocodeia', css: 'estilo.css',
     descricao: 'Agência de Google Ads em Campinas que mede antes de gastar: entendemos o seu cliente ideal, rodamos a campanha e melhoramos com dados. Diagnóstico grátis.',
-    outros: ['Agência de Google Ads', 'Gestão de campanhas no Google Ads', 'Gestão de tráfego pago'], tipo: 'Gestão de Google Ads e Meta Ads', script: 'calc.js', zap: 'Olá! Vim pela página de gestão de Google Ads e quero agendar o diagnóstico grátis.' },
+    outros: ['Agência de Google Ads', 'Gestão de campanhas no Google Ads', 'Gestão de tráfego pago'], tipo: 'Gestão de Google Ads e Meta Ads', script: 'calc.js', zap: 'Olá! Vim pela página de gestão de Google Ads e quero agendar o diagnóstico grátis.',
+    trad: {
+      en: { url: "/en/google-ads-management/", nome: "Google Ads management", titulo: "Google Ads Management for Small Businesses | Nocodeia",
+        descricao: "A Google Ads agency that tracks before it spends: we learn who your ideal customer is, run the campaign and improve it with data. Free assessment.",
+        outros: ["Google Ads agency", "PPC management"], tipo: "Google Ads and Meta Ads management", zap: "Hi! I saw your Google Ads management page and I'd like to book the free assessment." },
+      es: { url: "/es/gestion-de-google-ads/", nome: "Gestión de Google Ads", titulo: "Gestión de Google Ads para pymes | Nocodeia",
+        descricao: "Agencia de Google Ads que mide antes de gastar: entendemos quién es tu cliente ideal, activamos la campaña y la mejoramos con datos. Diagnóstico gratis.",
+        outros: ["Agencia de Google Ads", "Gestión de campañas de Google Ads"], tipo: "Gestión de Google Ads y Meta Ads", zap: "¡Hola! Los contacto desde la página de gestión de Google Ads y quiero agendar el diagnóstico gratis." },
+    } },
   { pasta: 'agente', url: '/agente-de-ia/', nome: 'Agente de IA para empresas', titulo: 'Agente de IA para empresas: atendimento 24 horas | Nocodeia', css: 'estilo.css',
     descricao: 'Agente de IA que atende no WhatsApp, no site e no Instagram, tira dúvidas, agenda e chama a sua equipe quando precisa. Diagnóstico grátis de 45 minutos.',
-    outros: ['Agente de IA para WhatsApp', 'Atendente com IA', 'Chatbot com IA'], tipo: 'Criação de agente de IA para atendimento e vendas', script: 'exemplos.js' },
+    outros: ['Agente de IA para WhatsApp', 'Atendente com IA', 'Chatbot com IA'], tipo: 'Criação de agente de IA para atendimento e vendas', script: 'exemplos.js',
+    trad: {
+      en: { url: "/en/ai-agents-for-business/", nome: "AI agents for business", titulo: "AI Agents for Business: 24/7 Customer Service | Nocodeia",
+        descricao: "An AI agent that answers customers on WhatsApp, your website and Instagram, books appointments and alerts your team when needed. Free 45-min assessment.",
+        outros: ["AI agent for WhatsApp", "AI customer service agent", "AI chatbot"], tipo: "AI agent development for customer service and sales", zap: "Hi! I saw your AI agents page and I'd like to book the free assessment." },
+      es: { url: "/es/agente-de-ia-para-empresas/", nome: "Agente de IA para empresas", titulo: "Agente de IA para empresas: atención 24 horas | Nocodeia",
+        descricao: "Agente de IA que atiende en WhatsApp, en tu sitio y en Instagram, resuelve dudas, agenda y llama a tu equipo cuando hace falta. Diagnóstico gratis.",
+        outros: ["Agente de IA para WhatsApp", "Asistente con IA", "Chatbot con IA"], tipo: "Creación de agentes de IA para atención y ventas", zap: "¡Hola! Los contacto desde la página de agente de IA y quiero agendar el diagnóstico gratis." },
+    } },
   { pasta: 'sistema', url: '/sistema-sob-medida/', nome: 'Sistema sob medida', titulo: 'Sistema e software sob medida para empresas | Nocodeia',
     descricao: 'Criamos o sistema sob medida que tira a sua empresa da planilha: pedidos, metas, ordens de serviço ou portal do cliente. Diagnóstico grátis.',
-    outros: ['Software sob medida', 'Software personalizado'], tipo: 'Desenvolvimento de software sob medida' },
+    outros: ['Software sob medida', 'Software personalizado'], tipo: 'Desenvolvimento de software sob medida',
+    trad: {
+      en: { url: "/en/custom-software-development/", nome: "Custom software development", titulo: "Custom Software for Small Businesses | Nocodeia",
+        descricao: "We build the custom software that gets your company out of spreadsheets: orders, goals, work orders or a client portal. Free 45-min assessment.",
+        outros: ["Bespoke software", "Custom business software"], tipo: "Custom software development", zap: "Hi! I saw your custom software page and I'd like to book the free assessment." },
+      es: { url: "/es/software-a-la-medida/", nome: "Software a la medida", titulo: "Software a la medida para pymes | Nocodeia",
+        descricao: "Creamos el software a la medida que saca a tu empresa de la hoja de cálculo: pedidos, metas, órdenes de servicio o portal del cliente. Diagnóstico gratis.",
+        outros: ["Sistema a medida", "Software personalizado"], tipo: "Desarrollo de software a la medida", zap: "¡Hola! Los contacto desde la página de software a la medida y quiero agendar el diagnóstico gratis." },
+    } },
   { pasta: 'automacao', url: '/automacao-de-processos/', nome: 'Automação de processos', titulo: 'Automação de processos para PMEs: menos custo | Nocodeia',
     descricao: 'Pedido, cobrança e relatório sem copiar e colar. Automatizamos os processos da sua empresa em 1 a 3 semanas, com preço fechado. Diagnóstico grátis.',
-    outros: ['Automação empresarial', 'Integração de sistemas'], tipo: 'Automação de processos e integração de sistemas', script: 'calc.js' },
+    outros: ['Automação empresarial', 'Integração de sistemas'], tipo: 'Automação de processos e integração de sistemas', script: 'calc.js',
+    trad: {
+      en: { url: "/en/business-process-automation/", nome: "Business process automation", titulo: "Business Process Automation for Small Businesses | Nocodeia",
+        descricao: "Orders, billing and reports with no copying and pasting. We automate your company's processes in 1 to 3 weeks, at a fixed price. Free assessment.",
+        outros: ["Workflow automation", "Systems integration"], tipo: "Business process automation and systems integration", zap: "Hi! I saw your process automation page and I'd like to book the free assessment." },
+      es: { url: "/es/automatizacion-de-procesos/", nome: "Automatización de procesos", titulo: "Automatización de procesos para pymes | Nocodeia",
+        descricao: "Pedidos, cobros y reportes sin copiar y pegar. Automatizamos los procesos de tu empresa en 1 a 3 semanas, con precio definido. Diagnóstico gratis.",
+        outros: ["Automatización empresarial", "Integración de sistemas"], tipo: "Automatización de procesos e integración de sistemas", zap: "¡Hola! Los contacto desde la página de automatización de procesos y quiero agendar el diagnóstico gratis." },
+    } },
 ];
 for (const B of SERVICOS) for (const l of ['pt', ...Object.keys(B.trad || {})]) {
   const S = l === 'pt' ? B : { ...B, ...B.trad[l] }, { url, nome, titulo, descricao, pasta } = S;

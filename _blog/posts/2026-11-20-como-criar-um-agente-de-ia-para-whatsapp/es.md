@@ -61,7 +61,7 @@ Arma el agente con un alcance pequeño y claro. Agente de IA, aquí, es un asist
 4. **Paso a una persona:** decide cuándo el agente llama al equipo y cómo entrega el resumen de la conversación.
 5. **Posición del chat:** pon el chat donde aparece la duda, como la página de producto o la de precios.
 
-Si prefieres no armarlo por tu cuenta, Nocodeia construye [agentes de IA a medida](/es/#servicos), programados para tu caso. Los costos de un proyecto así se dividen en armado, modelo de IA, hosting y mantenimiento. En Nocodeia, el precio y el plazo salen cerrados del diagnóstico gratis de 45 minutos.
+Si prefieres no armarlo por tu cuenta, Nocodeia construye [agentes de IA a medida](/es/agente-de-ia-para-empresas/), programados para tu caso. Los costos de un proyecto así se dividen en armado, modelo de IA, hosting y mantenimiento. En Nocodeia, el precio y el plazo salen cerrados del diagnóstico gratis de 45 minutos.
 
 ## ¿Cómo entrenar al agente en el chat del sitio web antes de abrir WhatsApp?
 

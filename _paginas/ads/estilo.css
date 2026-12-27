@@ -9,4 +9,3 @@
 @media (max-width:760px){.camadas{grid-template-columns:minmax(0,1fr)}}
 .camadas .larga{grid-column:1/-1}
 @media (max-width:760px){.camadas .larga{grid-column:auto}}
-.calc label b{white-space:nowrap}

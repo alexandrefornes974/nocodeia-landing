@@ -1,0 +1,11 @@
+[
+ ["¿Cuánto cuesta un agente de IA para mi empresa?", "Depende de los canales, de los sistemas conectados y del volumen de conversaciones. El diagnóstico es gratis, y sales de él con el precio definido: lo que se paga una vez va separado de lo que es mensual."],
+ ["¿En cuánto tiempo está listo el agente?", "En la mayoría de los casos, en 2 a 4 semanas. Empezamos por un canal y por las preguntas que más se repiten, para que lo veas funcionando pronto."],
+ ["¿El agente de IA funciona en el número de WhatsApp que ya uso?", "La mayoría de las veces, sí, con la API oficial de WhatsApp. En el diagnóstico revisamos tu número y tu rubro, porque Meta tiene reglas para algunos productos. Si no se puede, el agente atiende en el sitio y en Instagram."],
+ ["¿Cuál es la diferencia entre un chatbot y un agente de IA?", "El chatbot común sigue botones y un guion fijo. El agente de IA entiende lo que escribe el cliente, consulta la información de la empresa y hace tareas, como agendar o registrar un pedido."],
+ ["¿Y si la IA responde mal?", "Ninguna IA acierta siempre. Por eso, el agente se configura para usar solo lo que aprobaste y llamar a una persona cuando no encuentra la respuesta. También lo probamos antes de publicarlo, guardamos las conversaciones y corregimos lo que aparezca."],
+ ["¿El cliente sabe que está hablando con una IA?", "Debe saberlo. Recomendamos que el agente se presente como IA al inicio de la conversación y que deje siempre a la vista la forma de hablar con una persona."],
+ ["¿El agente de IA reemplaza a mi equipo?", "Reemplaza la parte repetitiva del trabajo. Las personas se ocupan de lo que pide conversación, como negociaciones, reclamos y casos fuera de lo común."],
+ ["¿Cómo se manejan los datos de mis clientes?", "El agente pide solo lo que necesita para atender. En el proyecto definimos dónde se guardan las conversaciones, por cuánto tiempo y quién puede verlas. Las cuentas y los datos son de tu empresa."],
+ ["¿Se conecta al sistema que ya uso?", "La mayoría de las veces, sí. Antes de definir el precio, revisamos si el agente se puede conectar a tu agenda, a tu CRM, al inventario o a la hoja de cálculo."]
+]

@@ -63,7 +63,7 @@ Aplicamos en nuestro sitio la misma lista. Lo que está en línea:
 6. **Google Search Console y Bing Webmaster Tools** configurados el 3 de octubre de 2026, con el sitemap enviado.
 7. **Blog semanal en portugués, inglés y español**, escrito con agentes de IA y aprobado por una persona antes de publicarse.
 
-Todavía es pronto para medir cuántas citas trae esto; lo que hicimos fue quitar los obstáculos del camino del robot. Es el trabajo del servicio [Un sitio que Google y la IA recomiendan](/es/#servicos): renovación del sitio, SEO, GEO (ajustes para que el sitio sea leído y citado por IA como ChatGPT y Gemini) y blog automatizado, en 2 a 4 semanas, más el blog mensual. Mira también los [proyectos que ya pasaron del papel a la realidad](/es/#casos).
+Todavía es pronto para medir cuántas citas trae esto; lo que hicimos fue quitar los obstáculos del camino del robot. Es el trabajo del servicio [Un sitio que Google y la IA recomiendan](/es/creacion-de-paginas-web/): renovación del sitio, SEO, GEO (ajustes para que el sitio sea leído y citado por IA como ChatGPT y Gemini) y blog automatizado, en 2 a 4 semanas, más el blog mensual. Mira también los [proyectos que ya pasaron del papel a la realidad](/es/#casos).
 
 ## ¿Se puede pagar para aparecer en ChatGPT?
 

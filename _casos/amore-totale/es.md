@@ -85,4 +85,4 @@ Depende de los canales, las integraciones y el volumen de conversaciones. El pre
 
 ## ¿Tu canal principal también tiene restricciones?
 
-Si tu tienda no puede, o no quiere, depender de WhatsApp, puedes montar la atención con IA en tu sitio web y en los canales que controlas. En el diagnóstico gratis de 45 minutos, revisamos tu atención y te decimos con franqueza si vale la pena tener un agente. Conoce nuestros [agentes de IA a medida](/es/#servicos) y [agenda tu diagnóstico gratis](/es/#vaga).
+Si tu tienda no puede, o no quiere, depender de WhatsApp, puedes montar la atención con IA en tu sitio web y en los canales que controlas. En el diagnóstico gratis de 45 minutos, revisamos tu atención y te decimos con franqueza si vale la pena tener un agente. Conoce nuestros [agentes de IA a medida](/es/agente-de-ia-para-empresas/) y [agenda tu diagnóstico gratis](/es/#vaga).

@@ -118,7 +118,7 @@ Cuando tu proceso de ventas tiene pasos propios que una herramienta ya hecha no 
 - calificar empresas según las reglas de tu sector, como licencia, certificación o flota;
 - preparar el seguimiento (el mensaje después del primer contacto) para que el vendedor solo lo revise y lo apruebe.
 
-En esos casos, Nocodeia construye un [agente de prospección y seguimiento a medida](/es/#servicos): un asistente que hace esas tareas por ti. Si tu caso es encontrar empresas parecidas y ordenar el embudo, una herramienta ya hecha basta, y es mejor empezar por ella. Si todavía estás decidiendo por dónde llevar la IA a ventas, lee [por dónde empezar con IA en una pyme](/es/blog/ia-para-pymes/).
+En esos casos, Nocodeia construye un [agente de prospección y seguimiento a medida](/es/agente-de-ia-para-empresas/): un asistente que hace esas tareas por ti. Si tu caso es encontrar empresas parecidas y ordenar el embudo, una herramienta ya hecha basta, y es mejor empezar por ella. Si todavía estás decidiendo por dónde llevar la IA a ventas, lee [por dónde empezar con IA en una pyme](/es/blog/ia-para-pymes/).
 
 Para calcular lo que cuesta mantener un agente, mira [cuánto cuesta un agente de IA](/es/blog/cuanto-cuesta-un-agente-de-ia/).
 

@@ -2,7 +2,7 @@
 
 Brazil's 2026 customer service decree (Decree No. 13.135, the "SAC decree", from Serviço de Atendimento ao Consumidor) lets companies serve customers with artificial intelligence, as long as the customer can opt to talk to a person in real time. It covers suppliers regulated by the federal executive branch and digital financial services. For ordinary retail, check with your legal team.
 
-If your support inbox is packed with repeated questions and you have thought about adding an AI agent to answer them, here is the good news of the week: the rule provides for that path. This post shows what the [decree](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) says (in Portuguese), who it reaches and how a [custom AI agent](/en/#servicos) handles the simple requests and calls a person at the right moment. The decree quotes below are our own translation of the Portuguese text.
+If your support inbox is packed with repeated questions and you have thought about adding an AI agent to answer them, here is the good news of the week: the rule provides for that path. This post shows what the [decree](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm) says (in Portuguese), who it reaches and how a [custom AI agent](/en/ai-agents-for-business/) handles the simple requests and calls a person at the right moment. The decree quotes below are our own translation of the Portuguese text.
 
 ## What does Brazil's 2026 SAC decree say about serving customers with artificial intelligence?
 

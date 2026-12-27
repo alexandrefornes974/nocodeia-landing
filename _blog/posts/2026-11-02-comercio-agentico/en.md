@@ -76,7 +76,7 @@ Start with your best sellers, in this order:
 7. **Brand and barcode** on each variant.
 8. **Product structured data** on the page.
 
-These same fixes help Google and the customer who shops on a phone. If you'd rather not do it yourself, that's what we do in our [website design](/en/#servicos) service, which for online stores includes product structured data and Google Merchant Center setup.
+These same fixes help Google and the customer who shops on a phone. If you'd rather not do it yourself, that's what we do in our [website design](/en/website-design/) service, which for online stores includes product structured data and Google Merchant Center setup.
 
 ## What does an agent that checks the catalog from the inside look like?
 

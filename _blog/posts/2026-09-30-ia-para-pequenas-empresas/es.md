@@ -39,7 +39,7 @@ Fíjate en que automatizar estas tareas no saca al vendedor de la conversación:
 
 ## ¿Cómo elegir la primera automatización en 4 pasos?
 
-Elige la tarea que más horas le consume al equipo y que tiene una regla clara. Es el mismo método que usamos en el [diagnóstico de Nocodeia](/es/#como-funciona) antes de cualquier proyecto de [automatización de procesos](/es/#servicos):
+Elige la tarea que más horas le consume al equipo y que tiene una regla clara. Es el mismo método que usamos en el [diagnóstico de Nocodeia](/es/#como-funciona) antes de cualquier proyecto de [automatización de procesos](/es/automatizacion-de-procesos/):
 
 1. **Haz una lista de las tareas repetidas de la semana.** Pide a cada persona del equipo que anote, durante cinco días, lo que hizo más de tres veces.
 2. **Mide el tiempo y haz la cuenta.** Si alguien dedica 2 horas al día a responder cotizaciones, son 2 horas por 20 días hábiles, o 40 horas al mes. Una semana entera de trabajo, cada mes.

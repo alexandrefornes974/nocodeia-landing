@@ -76,7 +76,7 @@ Empieza por los más vendidos, en este orden:
 7. **Marca y código de barras** en cada variante.
 8. **Datos estructurados de producto** en la página.
 
-Estas mismas correcciones ayudan a Google y al cliente que compra desde el celular. Si no quieres hacerlo solo, es el trabajo de nuestro servicio [Un sitio que Google y la IA recomiendan](/es/#servicos), que para tiendas en línea incluye datos estructurados de producto y la configuración de Google Merchant Center.
+Estas mismas correcciones ayudan a Google y al cliente que compra desde el celular. Si no quieres hacerlo solo, es el trabajo de nuestro servicio [Un sitio que Google y la IA recomiendan](/es/creacion-de-paginas-web/), que para tiendas en línea incluye datos estructurados de producto y la configuración de Google Merchant Center.
 
 ## ¿Cómo es un agente que consulta el catálogo por dentro?
 

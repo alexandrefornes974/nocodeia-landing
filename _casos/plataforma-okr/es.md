@@ -83,4 +83,4 @@ Depende de la cantidad de roles, de las reglas de aprobación y de las integraci
 
 ## ¿Tu gestión de metas todavía vive en una hoja de cálculo?
 
-En el diagnóstico gratis de 45 minutos, revisamos cómo tu empresa sigue sus metas hoy y te decimos con franqueza si vale la pena tener un sistema propio. Conoce nuestros [sistemas internos a medida](/es/#servicos) y [agenda tu diagnóstico gratis](/es/#vaga).
+En el diagnóstico gratis de 45 minutos, revisamos cómo tu empresa sigue sus metas hoy y te decimos con franqueza si vale la pena tener un sistema propio. Conoce nuestros [sistemas internos a medida](/es/software-a-la-medida/) y [agenda tu diagnóstico gratis](/es/#vaga).

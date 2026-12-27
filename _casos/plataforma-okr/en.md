@@ -83,4 +83,4 @@ It depends on the number of roles, the approval rules and the integrations. You 
 
 ## Do your goals still live in a spreadsheet?
 
-In the free 45-minute assessment, we look at how your company tracks goals today and tell you honestly whether a system of your own is worth it. Explore our [custom internal systems](/en/#servicos) and [book your free assessment](/en/#vaga).
+In the free 45-minute assessment, we look at how your company tracks goals today and tell you honestly whether a system of your own is worth it. Explore our [custom internal systems](/en/custom-software-development/) and [book your free assessment](/en/#vaga).

@@ -109,4 +109,4 @@ There are tools with limited free plans, good for testing. An agent in productio
 
 ## Want to know what your startup's agent will cost?
 
-In the free 45-minute assessment, we look at your support and your conversation volume and tell you honestly whether an agent is worth it. You walk away with a fixed price and timeline for [custom AI agents](/en/#servicos). [Book your free 45-minute assessment](/en/#vaga).
+In the free 45-minute assessment, we look at your support and your conversation volume and tell you honestly whether an agent is worth it. You walk away with a fixed price and timeline for [custom AI agents](/en/ai-agents-for-business/). [Book your free 45-minute assessment](/en/#vaga).

@@ -65,7 +65,7 @@ A word of caution on vocabulary: in the LGPD, "processing agents" (agentes de tr
 
 ## How does Nocodeia build agents with controls from day one?
 
-We build [custom internal systems and agents](/en/#servicos), written in code, with governance designed alongside them rather than added later. In practice, every agent comes with:
+We build [custom internal systems and agents](/en/custom-software-development/), written in code, with governance designed alongside them rather than added later. In practice, every agent comes with:
 
 1. **Autonomy level defined in the scope:** what it reads, what it suggests and what it carries out.
 2. **Explicit business rules** for what it can and cannot do.

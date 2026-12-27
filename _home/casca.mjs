@@ -82,21 +82,21 @@ export const SOLUCOES = {
   ],
   en: [
     ['Get found', 'SEO, ads, website, blog, posts and videos', [
-      ['SEO and GEO agency', '/en/seo-geo-agency/'], ['Google Ads and Meta Ads', '/en/#anuncios'], ['Website design', '/en/website-design/'],
+      ['SEO and GEO agency', '/en/seo-geo-agency/'], ['Google Ads management', '/en/google-ads-management/'], ['Website design', '/en/website-design/'],
       ['AI blog', '/en/#blog'], ['AI carousels', '/en/#carrossel'], ['AI videos and clones', '/en/#video']]],
     ['Sell and serve', 'AI agent, CRM, prospecting and calendar', [
-      ['AI agent for WhatsApp', '/en/#ai-customer-service'], ['CRM', '/en/#crm'], ['B2B prospecting', '/en/#clientes-novos'], ['Calendar and reminders', '/en/#agenda']]],
+      ['AI agents for business', '/en/ai-agents-for-business/'], ['CRM', '/en/#crm'], ['B2B prospecting', '/en/#clientes-novos'], ['Calendar and reminders', '/en/#agenda']]],
     ['Cut costs', 'Automation, systems and data', [
-      ['Process automation', '/en/#automation'], ['Custom systems', '/en/#systems-and-products'], ['Results dashboard (BI)', '/en/#bi']]],
+      ['Process automation', '/en/business-process-automation/'], ['Custom software', '/en/custom-software-development/'], ['Results dashboard (BI)', '/en/#bi']]],
   ],
   es: [
     ['Que te encuentren', 'SEO, anuncios, sitio, blog, posts y videos', [
-      ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Google Ads y Meta Ads', '/es/#anuncios'], ['Creación de páginas web', '/es/creacion-de-paginas-web/'],
+      ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Gestión de Google Ads', '/es/gestion-de-google-ads/'], ['Creación de páginas web', '/es/creacion-de-paginas-web/'],
       ['Blog con IA', '/es/#blog'], ['Carruseles con IA', '/es/#carrossel'], ['Videos y clones con IA', '/es/#video']]],
     ['Vender y atender', 'Agente de IA, CRM, prospección y agenda', [
-      ['Agente de IA para WhatsApp', '/es/#ia-en-la-atencion'], ['CRM', '/es/#crm'], ['Prospección B2B', '/es/#clientes-novos'], ['Agenda y recordatorios', '/es/#agenda']]],
+      ['Agente de IA para empresas', '/es/agente-de-ia-para-empresas/'], ['CRM', '/es/#crm'], ['Prospección B2B', '/es/#clientes-novos'], ['Agenda y recordatorios', '/es/#agenda']]],
     ['Reducir costos', 'Automatización, sistemas y datos', [
-      ['Automatización de procesos', '/es/#automatizacion'], ['Sistemas a medida', '/es/#sistemas-y-productos'], ['Panel de resultados (BI)', '/es/#bi']]],
+      ['Automatización de procesos', '/es/automatizacion-de-procesos/'], ['Software a la medida', '/es/software-a-la-medida/'], ['Panel de resultados (BI)', '/es/#bi']]],
   ],
 };
 /** Grupos de soluções; naHome tira o caminho das âncoras para não recarregar a página. */
@@ -151,7 +151,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/gestao-de-google-ads/">Gestão de Google Ads</a><a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : l === 'en' ? '<a href="/en/website-design/">Website design</a>' : '<a href="/es/creacion-de-paginas-web/">Creación de páginas web</a>'}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/gestao-de-google-ads/">Gestão de Google Ads</a><a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : l === 'en' ? '<a href="/en/google-ads-management/">Google Ads management</a><a href="/en/website-design/">Website design</a><a href="/en/ai-agents-for-business/">AI agents</a><a href="/en/business-process-automation/">Process automation</a><a href="/en/custom-software-development/">Custom software</a>' : '<a href="/es/gestion-de-google-ads/">Gestión de Google Ads</a><a href="/es/creacion-de-paginas-web/">Creación de páginas web</a><a href="/es/agente-de-ia-para-empresas/">Agente de IA</a><a href="/es/automatizacion-de-procesos/">Automatización de procesos</a><a href="/es/software-a-la-medida/">Software a la medida</a>'}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }

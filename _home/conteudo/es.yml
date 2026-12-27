@@ -57,6 +57,7 @@ servicos:
         link: https://proactacrm.com/
         link_texto: Ver el sitio
     - id: ia-en-la-atencion
+      pagina: /es/agente-de-ia-para-empresas/
       nome: IA en la atención
       titulo: IA que atiende a tus clientes en el sitio, WhatsApp, Instagram o Telegram
       entregas:
@@ -69,6 +70,7 @@ servicos:
         texto: Resuelve el 80% de las conversaciones sin humano en el sitio, Instagram y Facebook, con alerta en Telegram cuando necesita al equipo.
         link: /es/casos/amore-totale/
     - id: automatizacion
+      pagina: /es/automatizacion-de-procesos/
       nome: Automatización
       titulo: Procesos que funcionan solos, sin hojas de cálculo y sin retrabajo
       entregas:
@@ -82,6 +84,7 @@ servicos:
         link: /es/blog/
         link_texto: Ver el blog
     - id: sistemas-y-productos
+      pagina: /es/software-a-la-medida/
       nome: Sistemas y productos
       titulo: Un sistema a medida en lugar de la hoja de cálculo
       entregas:

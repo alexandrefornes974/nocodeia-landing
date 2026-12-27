@@ -63,7 +63,7 @@ We applied the same checklist to our own site. Here's what's live:
 6. **Google Search Console and Bing Webmaster Tools** set up on October 3, 2026, with the sitemap submitted.
 7. **A weekly blog in Portuguese, English and Spanish**, written with AI agents and approved by a person before it goes live.
 
-It's still too early to measure how many citations this brings; what we did was clear the obstacles from the crawler's path. That's what we do in our [website design](/en/#servicos) service: website rebuild, SEO, GEO (adjustments so the site is read and cited by AIs like ChatGPT and Gemini) and an automated blog, in 2 to 4 weeks, plus the monthly blog. See also the [projects we've already launched](/en/#casos).
+It's still too early to measure how many citations this brings; what we did was clear the obstacles from the crawler's path. That's what we do in our [website design](/en/website-design/) service: website rebuild, SEO, GEO (adjustments so the site is read and cited by AIs like ChatGPT and Gemini) and an automated blog, in 2 to 4 weeks, plus the monthly blog. See also the [projects we've already launched](/en/#casos).
 
 ## Can you pay to show up on ChatGPT?
 

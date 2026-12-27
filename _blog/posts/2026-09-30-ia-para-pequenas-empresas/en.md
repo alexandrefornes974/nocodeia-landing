@@ -39,7 +39,7 @@ Notice that none of these tasks takes the salesperson out of the conversation. T
 
 ## How do you pick your first automation in 4 steps?
 
-Pick the task that eats up the most team hours and has a clear rule. It's the same method we use in the [free Nocodeian assessment](/en/#como-funciona) before any [workflow automation](/en/#servicos) project:
+Pick the task that eats up the most team hours and has a clear rule. It's the same method we use in the [free Nocodeia assessment](/en/#como-funciona) before any [workflow automation](/en/business-process-automation/) project:
 
 1. **List the tasks that repeat every week.** Ask everyone on the team to write down, for five days, anything they did more than three times.
 2. **Measure the time and do the math.** If someone spends 2 hours a day answering quote requests, that's 2 hours times 20 working days, or 40 hours a month. A full work week, every month.

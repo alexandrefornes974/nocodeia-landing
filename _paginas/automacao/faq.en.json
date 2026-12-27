@@ -1,0 +1,10 @@
+[
+ ["What is business process automation?", "It means letting a system do a task that always follows the same steps, like entering an order, sending an invoice or putting together a report. People only handle what falls outside the rule."],
+ ["How much does it cost to automate a process?", "It depends on how many steps and systems are involved. The assessment is free, and you leave it with a fixed price: one-time costs are kept separate from monthly ones."],
+ ["How long does it take?", "Most automations are ready in 1 to 3 weeks. We start with a single task, so you can see it working before moving on to the next one."],
+ ["Do I have to replace the system I already use?", "Most of the time, no. In the assessment, before setting the price, we check whether the automation can connect to what you already use, like your accounting or sales system, spreadsheets or email."],
+ ["What's the difference between automation with and without AI?", "Without AI, automation follows a fixed rule: an order comes in, enter it in the system. With AI, it also understands text, like a customer's message, and prepares a reply. We only use AI where a fixed rule isn't enough."],
+ ["Is process automation the same as RPA?", "RPA is one way to automate: a robot repeats on screen the clicks a person would make. When the systems allow it, we connect them directly, because that breaks less often."],
+ ["Will automation replace my team?", "The goal is to take copying and pasting off your team's hands. The time they get back goes into selling, serving customers better and handling what needs a person."],
+ ["What if the automation makes a mistake?", "It lets you know. Each automation records what it did and alerts your team when it finds something out of the ordinary. Anything involving money or customers can wait for a person's approval."]
+]

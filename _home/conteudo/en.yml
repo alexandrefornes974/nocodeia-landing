@@ -57,6 +57,7 @@ servicos:
         link: https://proactacrm.com/
         link_texto: See the website
     - id: ai-customer-service
+      pagina: /en/ai-agents-for-business/
       nome: AI customer service
       titulo: AI that serves your customers on your website, WhatsApp, Instagram or Telegram
       entregas:
@@ -69,6 +70,7 @@ servicos:
         texto: Resolves 80% of conversations without a human on the website, Instagram and Facebook, with a Telegram alert when the team is needed.
         link: /en/cases/amore-totale/
     - id: automation
+      pagina: /en/business-process-automation/
       nome: Automation
       titulo: Processes that run on their own, with no spreadsheets and no rework
       entregas:
@@ -82,6 +84,7 @@ servicos:
         link: /en/blog/
         link_texto: See the blog
     - id: systems-and-products
+      pagina: /en/custom-software-development/
       nome: Software and products
       titulo: A custom system instead of the spreadsheet
       entregas:

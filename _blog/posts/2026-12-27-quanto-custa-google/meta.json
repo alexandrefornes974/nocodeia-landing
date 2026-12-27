@@ -37,14 +37,14 @@
       "nome": "Google Ads",
       "titulo": "Ads with the right keywords and a budget focused on what brings in customers",
       "prazo": "",
-      "url": "/en/#anuncios",
+      "url": "/en/google-ads-management/",
       "frase": "help with my Google Ads"
     },
     "es": {
       "nome": "Google Ads",
       "titulo": "Anuncios con las palabras clave correctas y el presupuesto enfocado en lo que trae clientes",
       "prazo": "",
-      "url": "/es/#anuncios",
+      "url": "/es/gestion-de-google-ads/",
       "frase": "ayuda con mis anuncios en Google"
     }
   }

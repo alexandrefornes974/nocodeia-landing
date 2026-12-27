@@ -1,0 +1,11 @@
+[
+ ["How much does an AI agent cost for my company?", "It depends on the channels, the systems connected to it and how many conversations you have. The assessment is free, and you leave it with a fixed price: one-time costs are kept separate from monthly ones."],
+ ["How long does it take to have the agent ready?", "In most cases, 2 to 4 weeks. We start with one channel and the questions you hear most, so you can see it working soon."],
+ ["Does the AI agent work on the WhatsApp number I already use?", "Most of the time, yes, through the official WhatsApp API. In the assessment, we check your number and your line of business, because Meta has rules for some products. If it isn't possible, the agent works on your website and Instagram."],
+ ["What's the difference between a chatbot and an AI agent?", "A regular chatbot follows buttons and a fixed script. An AI agent understands what the customer writes, looks up your company's information and gets tasks done, like booking an appointment or recording an order."],
+ ["What if the AI gives a wrong answer?", "No AI is right every time. That's why the agent is set up to use only what you approved and to bring in a person when it can't find the answer. We also test it before launch, keep the conversations and fix whatever comes up."],
+ ["Do customers know they're talking to an AI?", "They should. We recommend that the agent introduce itself as an AI at the start of the conversation and always make it easy to reach a person."],
+ ["Does the AI agent replace my team?", "It replaces the repetitive part of the work. People take care of what calls for a conversation, like negotiations, complaints and unusual cases."],
+ ["How is my customers' data handled?", "The agent only asks for what it needs to help. During the project, we define where conversations are stored, for how long and who can see them. The accounts and the data belong to your company."],
+ ["Does it connect to the system I already use?", "Most of the time, yes. Before setting the price, we check whether the agent can connect to your calendar, CRM, inventory system or spreadsheet."]
+]

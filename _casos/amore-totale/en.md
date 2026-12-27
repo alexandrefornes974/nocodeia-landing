@@ -85,4 +85,4 @@ It depends on the channels, the integrations, and the conversation volume. You g
 
 ## Is your main channel restricted too?
 
-If your store can't, or doesn't want to, depend on WhatsApp, you can set up AI support on your website and on the channels you control. In the free 45-minute assessment, we look at your support and tell you honestly whether an agent is worth it. Explore our [custom AI agents](/en/#servicos) and [book your free assessment](/en/#vaga).
+If your store can't, or doesn't want to, depend on WhatsApp, you can set up AI support on your website and on the channels you control. In the free 45-minute assessment, we look at your support and tell you honestly whether an agent is worth it. Explore our [custom AI agents](/en/ai-agents-for-business/) and [book your free assessment](/en/#vaga).

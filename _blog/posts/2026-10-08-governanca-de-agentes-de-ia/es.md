@@ -65,7 +65,7 @@ Una aclaración de vocabulario: en la LGPD, los "agentes de tratamiento" son el 
 
 ## ¿Cómo construye Nocodeia agentes con control desde el primer día?
 
-Construimos [sistemas internos y agentes a medida](/es/#servicos), programados en código, con la gobernanza diseñada junto con ellos y no después. En la práctica, cada agente nace con:
+Construimos [sistemas internos y agentes a medida](/es/software-a-la-medida/), programados en código, con la gobernanza diseñada junto con ellos y no después. En la práctica, cada agente nace con:
 
 1. **Nivel de autonomía definido en el alcance:** qué lee, qué sugiere y qué ejecuta.
 2. **Reglas de negocio explícitas** sobre lo que puede y lo que no puede hacer.

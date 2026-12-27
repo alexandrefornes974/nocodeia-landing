@@ -70,7 +70,7 @@ Fix the cause the test pointed to first. By situation:
 - **Hostinger site created before September 21, 2026:** ask support whether your site already uses server-side rendering.
 - **Text in an image:** rewrite your services, address, phone number, hours and prices as real text. The image stays as support.
 - **Blocked crawlers or a site that isn't on Google:** the step-by-step for robots.txt and Search Console is in the guide on [how to get your business on ChatGPT](/en/blog/how-to-get-my-business-on-chatgpt/).
-- **A builder that won't let you deliver the text ready:** rebuild the main pages (home, services and contact) with the text already in the page's code. That's what our [website design](/en/#servicos) service does.
+- **A builder that won't let you deliver the text ready:** rebuild the main pages (home, services and contact) with the text already in the page's code. That's what our [website design](/en/website-design/) service does.
 
 ## When is an AI builder enough, and when should you call someone?
 
