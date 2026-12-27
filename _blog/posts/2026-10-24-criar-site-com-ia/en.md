@@ -74,7 +74,7 @@ Fix the cause the test pointed to first. By situation:
 
 ## When is an AI builder enough, and when should you call someone?
 
-The builder is enough to get started if the site passed the test, has text that answers customers' questions and is in Search Console. It's worth getting help when the site fails the test, when your business depends on being found (local services or B2B sales) or when you want a blog and tracking.
+The builder is enough to get started if the site passed the test, has text that answers customers' questions and is in Search Console. It's worth getting help when the site fails the test, when your business depends on being found (local services or B2B sales) or when you want a blog and tracking. In that case, see [what to decide before you hire someone to build your website](/en/blog/what-to-decide-before-building-a-website/).
 
 For tracking, see how to [measure where the customers who reach your website come from](/en/blog/digital-marketing-metrics/). In our view, the most expensive mistake is finding out months later that the site was never read. A good-looking website nobody finds doesn't bring in revenue.
 
