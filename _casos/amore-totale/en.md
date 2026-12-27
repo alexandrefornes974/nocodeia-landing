@@ -54,7 +54,7 @@ Under the hood, the system runs on an n8n workflow (an automation tool) connecte
 
 In the first months of operation:
 
-- **80% of conversations resolved by Amora**, without being passed to a person, according to Nocodeia's measurement in the support inbox.
+- **80% of conversations resolved by Amora**, without being passed to a person, according to Nocodeia's measurement in the support inbox. That's more than 90 conversations a month.
 - **An investment that pays for itself in 2 to 4 months**, based on the math below. The support position dedicated to WhatsApp no longer exists, and the team now steps in only when Amora calls.
 - **24/7 support** on the website, Instagram, and Facebook.
 - **WhatsApp out of the sales operation**, so the store's number isn't exposed to the app's policy.

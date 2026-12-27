@@ -105,6 +105,8 @@ export const gruposSolucoes = (naHome = false, l = 'pt') => SOLUCOES[l].map(([g,
 
 const PULAR = { pt: 'Pular para o conteúdo', en: 'Skip to content', es: 'Saltar al contenido' };
 const RODAPE = { pt: 'Rodapé', en: 'Footer', es: 'Pie de página' };
+/** Âncora do botão "Agendar diagnóstico": com assunto, a home já abre a mensagem do WhatsApp sobre ele (lista `as` em _home/nova/pt.html). */
+export const diag = assunto => (assunto ? `diagnostico-${assunto}` : 'diagnostico');
 export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
 
 /**
@@ -112,7 +114,7 @@ export const pular = l => `<a class="pular" href="#conteudo">${PULAR[l]}</a>`;
  * l: idioma; idiomas: { pt, en, es } com o endereço desta página em cada idioma;
  * naHome: true na própria home (links viram âncoras da página); atual: 'casos' | 'modelos' | 'blog' marca o item do menu.
  */
-export function topo(l, { idiomas, naHome = false, atual = null }) {
+export function topo(l, { idiomas, naHome = false, atual = null, assunto = '' }) {
   const c = textos(l), emp = empresa(), base = IDIOMAS[l].base;
   const ancora = id => (naHome ? `#${id}` : `${base}/#${id}`);
   const itens = [
@@ -134,9 +136,9 @@ export function topo(l, { idiomas, naHome = false, atual = null }) {
 <div class="menu">
 <nav aria-label="${esc(c.menu.navegacao || 'Principal')}"><ul>${lista}</ul></nav>
 <div class="idiomas" role="group" aria-label="${esc(c.menu.idioma)}">${seletor}</div>
-<a class="btn btn-main btn-cta" href="${ancora('diagnostico')}">${esc(c.menu.botao)}</a>
+<a class="btn btn-main btn-cta" href="${ancora(diag(assunto))}">${esc(c.menu.botao)}</a>
 <details class="burger"><summary aria-label="${esc(c.menu.abrir_menu)}">${ICONE_MENU}</summary>
-<div class="painel">${painel}<a href="${ancora('diagnostico')}">${esc(c.menu.botao)}</a><div class="idiomas" role="group" aria-label="${esc(c.menu.idioma)}">${seletor}</div></div>
+<div class="painel">${painel}<a href="${ancora(diag(assunto))}">${esc(c.menu.botao)}</a><div class="idiomas" role="group" aria-label="${esc(c.menu.idioma)}">${seletor}</div></div>
 </details>
 </div>
 </div>
@@ -184,13 +186,15 @@ export function chamada(l, chave, origem, destaque) {
   const c = textos(l), b = servico(l, chave), s = b && { ...b, ...destaque }, base = IDIOMAS[l].base, K = c.chamada;
   // mesma frase da opção marcada no diagnóstico da home (as opções seguem a ordem das abas)
   const frase = s && (destaque?.frase ?? c.diagnostico.opcoes[s.ordem]?.frase); // o post pode dizer a própria frase (meta.json, chamada.<idioma>.frase)
+  const u = s?.url || '';
+  const assunto = !s ? '' : u.endsWith('#anuncios') ? 'ads' : u.endsWith('#crm') ? 'crm' : /agenc/.test(u) ? 'seo' : ['site', 'agente', 'automacao', 'sistema'][s.ordem];
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;
   return `<aside class="chamada" aria-labelledby="chamada-titulo">
 ${s ? `<a class="tag" href="${s.url}">${esc(s.nome)}</a>` : ''}
 <h2 id="chamada-titulo">${esc(K.titulo)}</h2>
 <p>${s ? `${esc(s.titulo)}. ${esc(s.prazo)} ` : ''}${esc(K.nota)}</p>
 <div class="acoes">
-<a class="btn btn-claro" href="${base}/#diagnostico">${esc(K.botao)}</a>
+<a class="btn btn-claro" href="${base}/#${diag(assunto)}">${esc(K.botao)}</a>
 <a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${esc(origem)}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(c.hero.botao_whatsapp)}</a>
 ${s ? `<a class="ver" href="${s.url}">${esc(K.ver_servico)} →</a>` : ''}
 </div>
@@ -209,7 +213,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
  * alternativos: { pt, en, es } só com os idiomas em que a página existe (vira hreflang);
  * idiomas: { pt, en, es } para o seletor (idioma sem versão aponta para outra página, como o índice).
  */
-export function pagina({ l, titulo, descricao, canonico, alternativos, idiomas, imagem, tipoOg, ld, corpo, atual, cssExtra = '', scriptExtra = '', preload = '', noindex = false }) {
+export function pagina({ l, titulo, descricao, canonico, alternativos, idiomas, imagem, tipoOg, ld, corpo, atual, assunto = '', cssExtra = '', scriptExtra = '', preload = '', noindex = false }) {
   const I = IDIOMAS[l], emp = empresa();
   // noindex (página 404): sem canonical nem hreflang, porque ela responde em qualquer endereço
   const hreflang = noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${BASE_URL}${canonico}">\n` + Object.entries(alternativos).map(([k, u]) => `<link rel="alternate" hreflang="${IDIOMAS[k].html}" href="${BASE_URL}${u}">`).join('\n')
@@ -243,7 +247,7 @@ ${ld ? `<script type="application/ld+json">\n${JSON.stringify(ld)}\n</script>` :
 <body>
 ${gtmNoscript()}
 ${pular(l)}
-${topo(l, { idiomas, atual })}
+${topo(l, { idiomas, atual, assunto })}
 <main id="conteudo">
 ${corpo}
 </main>

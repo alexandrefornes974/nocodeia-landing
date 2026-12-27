@@ -372,7 +372,7 @@
    "“Já entrou meu primeiro cliente pelo ChatGPT.”": "“I've already landed my first customer through ChatGPT.”",
    "“Já agendaram mais umas cinco pessoas comigo: uma que me achou pelo Copilot, outra pelo Google, outra pelo GPT.”": "“About five more people have already booked with me: one found me through Copilot, another through Google, another through GPT.”",
    ", Almatua. Fez o diagnóstico com a Nocodeia e aplicou as mudanças no site dela.": ", Almatua. She did the assessment with Nocodeia and applied the changes to her website. Translated from Portuguese.",
-   "das conversas a IA resolveu sozinha em uma loja on-line, nos primeiros meses de uso.": "of conversations resolved by AI alone at an online store, in the first months of use.",
+   "das conversas a IA resolveu sozinha nos primeiros meses, em uma loja on-line com mais de 90 conversas por mês.": "of conversations resolved by AI alone in the first few months, at an online store with more than 90 conversations a month.",
    "2 semanas": "2 weeks",
    "da primeira conversa à primeira versão do Proacta CRM, um sistema de vendas.": "from the first conversation to the first version of Proacta CRM, a sales system.",
    "Sites para abrir e testar": "Websites to open and try",
@@ -532,8 +532,36 @@
     "\"I don’t know where to start\""
    ],
    [
+    "'Quero ajuda para aparecer no Google e nas IAs. '",
+    "'I want help showing up on Google and in AI answers. '"
+   ],
+   [
+    "'Quero ajuda com os meus anúncios no Google. '",
+    "'I want help with my Google Ads. '"
+   ],
+   [
+    "'Quero um agente de IA para atender os meus clientes. '",
+    "'I want an AI agent to handle my customer service. '"
+   ],
+   [
+    "'Quero automatizar tarefas da minha empresa. '",
+    "'I want to automate tasks in my business. '"
+   ],
+   [
+    "'Quero um sistema sob medida para a minha empresa. '",
+    "'I want custom software for my business. '"
+   ],
+   [
+    "'Quero um site que traga clientes. '",
+    "'I want a website that brings in customers. '"
+   ],
+   [
+    "'Quero ajuda para escolher um CRM. '",
+    "'I want help choosing a CRM. '"
+   ],
+   [
     "'Olá! Vim pelo site da Nocodeia. '",
-    "'Hi! I found you through your website. '"
+    "'Hi! I found you through the Nocodeia website. '"
    ],
    [
     "'Meu principal problema hoje: '",
@@ -944,7 +972,7 @@
    "“Já entrou meu primeiro cliente pelo ChatGPT.”": "“Ya entró mi primer cliente por ChatGPT.”",
    "“Já agendaram mais umas cinco pessoas comigo: uma que me achou pelo Copilot, outra pelo Google, outra pelo GPT.”": "“Ya agendaron conmigo unas cinco personas más: una me encontró por Copilot, otra por Google, otra por GPT.”",
    ", Almatua. Fez o diagnóstico com a Nocodeia e aplicou as mudanças no site dela.": ", Almatua. Hizo el diagnóstico con Nocodeia y aplicó los cambios en su sitio. Traducido del portugués.",
-   "das conversas a IA resolveu sozinha em uma loja on-line, nos primeiros meses de uso.": "de las conversaciones las resolvió la IA sola en una tienda en línea, en los primeros meses de uso.",
+   "das conversas a IA resolveu sozinha nos primeiros meses, em uma loja on-line com mais de 90 conversas por mês.": "de las conversaciones las resolvió la IA por sí sola en los primeros meses, en una tienda en línea con más de 90 conversaciones al mes.",
    "2 semanas": "2 semanas",
    "da primeira conversa à primeira versão do Proacta CRM, um sistema de vendas.": "de la primera conversación a la primera versión de Proacta CRM, un sistema de ventas.",
    "Sites para abrir e testar": "Sitios para abrir y probar",
@@ -1102,6 +1130,34 @@
    [
     "\"Não sei por onde começar\"",
     "\"No sé por dónde empezar\""
+   ],
+   [
+    "'Quero ajuda para aparecer no Google e nas IAs. '",
+    "'Quiero ayuda para aparecer en Google y en las IA. '"
+   ],
+   [
+    "'Quero ajuda com os meus anúncios no Google. '",
+    "'Quiero ayuda con mis anuncios en Google. '"
+   ],
+   [
+    "'Quero um agente de IA para atender os meus clientes. '",
+    "'Quiero un agente de IA para atender a mis clientes. '"
+   ],
+   [
+    "'Quero automatizar tarefas da minha empresa. '",
+    "'Quiero automatizar tareas de mi empresa. '"
+   ],
+   [
+    "'Quero um sistema sob medida para a minha empresa. '",
+    "'Quiero un sistema a medida para mi empresa. '"
+   ],
+   [
+    "'Quero um site que traga clientes. '",
+    "'Quiero un sitio web que me traiga clientes. '"
+   ],
+   [
+    "'Quero ajuda para escolher um CRM. '",
+    "'Quiero ayuda para elegir un CRM. '"
    ],
    [
     "'Olá! Vim pelo site da Nocodeia. '",

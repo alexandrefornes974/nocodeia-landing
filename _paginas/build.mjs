@@ -176,7 +176,7 @@ for (const l of LS) {
     .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n'));
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo: A.titulo, descricao: A.descricao, canonico: url, alternativos: altAg, idiomas: altAg,
-    imagem: '/assets/og-image.png', tipoOg: 'website', ld, atual: 'agencia', cssExtra: cssAg, corpo,
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, atual: 'agencia', assunto: 'seo', cssExtra: cssAg, corpo,
     scriptExtra: `\n<script>${readFileSync(join(AQUI, 'agencia', 'ciclo.js'), 'utf8')}</script>`,
   }));
 }
@@ -210,7 +210,7 @@ for (const S of SERVICOS) {
   ] };
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
-    imagem: '/assets/og-image.png', tipoOg: 'website', ld, cssExtra: cssAg + cssServico + (S.css ? readFileSync(join(AQUI, pasta, S.css), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '') : ''),
+    imagem: '/assets/og-image.png', tipoOg: 'website', ld, assunto: pasta, cssExtra: cssAg + cssServico + (S.css ? readFileSync(join(AQUI, pasta, S.css), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '') : ''),
     corpo: frag(pasta, l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
       .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
     scriptExtra: S.script ? `\n<script>${readFileSync(join(AQUI, pasta, S.script), 'utf8').trim()}</script>` : '',
