@@ -11,7 +11,6 @@
   var css = d.createElement('link');
   css.rel = 'stylesheet';
   css.href = base + 'silktide-consent-manager.css';
-  d.head.appendChild(css);
 
   var cor = cfg.cor || '#0047FF';
   var estilo = d.createElement('style');
@@ -127,5 +126,12 @@
     if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', iniciar);
     else iniciar();
   };
-  d.head.appendChild(js);
+  // O aviso só é montado depois que o visual (CSS) chegou. Sem isso, em conexão lenta, ele aparecia
+  // sem formatação no topo e empurrava a página (salto de layout de 1,8 no PageSpeed, 27/12/2026).
+  // Se o CSS falhar, monta assim mesmo: o visitante precisa poder escolher.
+  css.onload = css.onerror = function () {
+    css.onload = css.onerror = null;
+    d.head.appendChild(js);
+  };
+  d.head.appendChild(css);
 })(window, document);
