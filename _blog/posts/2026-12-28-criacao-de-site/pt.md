@@ -44,7 +44,7 @@ As que mostram contato, não só visita: clique no WhatsApp, ligação, formulá
 
 A última linha vem do Google Search Console, outra ferramenta gratuita. Para montar isso passo a passo, veja [quais métricas de marketing digital acompanhar no site](/blog/metricas-de-marketing-digital/).
 
-Falta um dado que o site não mostra quando a venda é fechada fora dele: quais contatos viraram clientes. Anote de onde veio cada venda, em uma planilha ou em um [sistema CRM](/#crm). É o que transforma "tive 20 contatos" em "o Google me trouxe 4 clientes".
+Falta um dado que o site não mostra quando a venda é fechada fora dele: quais contatos viraram clientes. Anote de onde veio cada venda, em uma planilha ou em um [sistema CRM](/blog/sistema-crm-o-que-e-como-escolher/). É o que transforma "tive 20 contatos" em "o Google me trouxe 4 clientes".
 
 ## Medir só o próprio site basta para decidir?
 
@@ -131,7 +131,7 @@ O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o si
 
 Para quem quer decidir com dados todo mês, existe o plano mensal Ouro. Nele, os dados de dentro e de fora ficam em um só lugar, com histórico e acesso só seu e da nossa equipe. O BI aponta a prioridade, e uma pessoa decide com você o que fazer e o que não fazer.
 
-Veja o serviço de [criação de sites](/#site) ou navegue pelos [modelos de site](/modelos/) para ter uma ideia.
+Veja o serviço de [criação de sites](/criacao-de-sites/) ou navegue pelos [modelos de site](/modelos/) para ter uma ideia.
 
 ## Perguntas frequentes
 

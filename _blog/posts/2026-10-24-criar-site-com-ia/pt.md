@@ -70,7 +70,7 @@ Resolva primeiro a causa que o teste apontou. Por situação:
 - **Hostinger com site criado antes de 21/09/2026:** pergunte ao suporte se o seu site já usa renderização no servidor.
 - **Texto em imagem:** reescreva como texto de verdade os serviços, o endereço, o telefone, o horário e os preços. A imagem fica de apoio.
 - **Robôs bloqueados ou site fora do Google:** o passo a passo de robots.txt e Search Console está no guia sobre [como fazer a sua empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
-- **Construtor que não deixa entregar o texto pronto:** refaça as páginas principais (início, serviços e contato) com o texto pronto no código. É o tipo de trabalho do nosso serviço de [criação de site com IA](/#site).
+- **Construtor que não deixa entregar o texto pronto:** refaça as páginas principais (início, serviços e contato) com o texto pronto no código. É o tipo de trabalho do nosso serviço de [criação de site com IA](/criacao-de-sites/).
 
 ## Quando o construtor de IA basta e quando vale chamar alguém?
 

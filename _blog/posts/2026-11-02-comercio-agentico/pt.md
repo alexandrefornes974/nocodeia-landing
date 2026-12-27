@@ -76,7 +76,7 @@ Comece pelos mais vendidos, nesta ordem:
 7. **Marca e código de barras** em cada variação.
 8. **Dados estruturados de produto** na página.
 
-Essas mesmas correções ajudam o Google e o cliente que compra pelo celular. Se não quiser fazer sozinho, é o trabalho do nosso serviço de [criação de site com IA](/#site), que para loja virtual inclui dados estruturados de produto e a configuração do Google Merchant Center.
+Essas mesmas correções ajudam o Google e o cliente que compra pelo celular. Se não quiser fazer sozinho, é o trabalho do nosso serviço de [criação de site com IA](/criacao-de-sites/), que para loja virtual inclui dados estruturados de produto e a configuração do Google Merchant Center.
 
 ## Como é um agente que consulta o catálogo por dentro?
 

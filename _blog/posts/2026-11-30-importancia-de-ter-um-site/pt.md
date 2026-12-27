@@ -88,7 +88,7 @@ No nosso próprio site:
 
 Na loja virtual Amore Totale, a Amora é um agente de IA: um assistente que executa tarefas, não só responde. Ela atende no site 24 horas e responde as conversas do Instagram e do Facebook numa central só. Para responder, consulta o catálogo, o frete e o blog da loja, ou seja, o conteúdo do site trabalha também dentro das redes. Foi preciso conferir e completar os dados do catálogo, como tamanhos e cores, para ela responder certo.
 
-É o que entregamos no serviço de [criação de site com IA](/#site):
+É o que entregamos no serviço de [criação de site com IA](/criacao-de-sites/):
 
 - site novo ou reformulado, com o texto pronto no código;
 - SEO para o Google e GEO para ser citado pelas IAs;
