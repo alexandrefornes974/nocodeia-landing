@@ -55,5 +55,7 @@ export function avisoCookies(l) {
   const cfg = { namespace: 'nocodeia', politica: POLITICA[l], cor: '#0047FF', corTexto: '#1a1a1a', fonte: 'inherit', semMarketing: false, textos: TEXTOS[l] };
   const ini = SNIPPET.indexOf('window.NOCODEIA_AVISO = {');
   const fim = SNIPPET.indexOf('};', ini) + 2;
-  return SNIPPET.slice(0, ini) + 'window.NOCODEIA_AVISO = ' + JSON.stringify(cfg) + ';' + SNIPPET.slice(fim).replace('https://nocodeiaww.com/kit/', '/kit/').trimEnd();
+  return SNIPPET.slice(0, ini) + 'window.NOCODEIA_AVISO = ' + JSON.stringify(cfg) + ';' + SNIPPET.slice(fim).replace('https://nocodeiaww.com/kit/', '/kit/')
+    // ao mudar o aviso-cookies.js, suba este número: o visitante recebe a versão nova na hora, sem esperar o cache
+    .replace('v1/aviso-cookies.js', 'v1/aviso-cookies.js?v=2').trimEnd();
 }

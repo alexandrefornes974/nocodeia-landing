@@ -15,7 +15,7 @@ FILAS.forEach(function(n){var atual=prep(w[n]||[]);try{Object.defineProperty(w,n
 w.ncConsent={atualizar:function(a,m){var s=estado(a,m);FILAS.forEach(function(n){w[n].push(args("consent","update",s))});w.dataLayer.push({event:"nc_consent_update",nc_analytics:a,nc_marketing:m})}};
 })(window,document);
 </script>
-<script async src="/kit/aviso-cookies/v1/aviso-cookies.js"></script>
+<script async src="/kit/aviso-cookies/v1/aviso-cookies.js?v=2"></script>
 <!-- Google Tag Manager: só depois do aceite (Estatísticas ou Marketing) e depois da página. A fila de dados existe desde o início. -->
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
