@@ -54,7 +54,7 @@ En la práctica, el sistema funciona en un flujo de n8n (herramienta de automati
 
 En los primeros meses de operación:
 
-- **80% de las conversaciones resueltas por Amora**, sin pasar a una persona, según la medición de Nocodeia en la central de atención.
+- **80% de las conversaciones resueltas por Amora**, sin pasar a una persona, según la medición de Nocodeia en la central de atención. Son más de 90 conversaciones al mes.
 - **Inversión que se paga en 2 a 4 meses**, según el cálculo de abajo. El puesto de atención dedicado a WhatsApp dejó de existir, y el equipo ahora entra solo cuando Amora lo llama.
 - **Atención las 24 horas** en el sitio web, Instagram y Facebook.
 - **WhatsApp fuera de la operación de ventas**, sin exponer el número de la tienda a la política de la app.
