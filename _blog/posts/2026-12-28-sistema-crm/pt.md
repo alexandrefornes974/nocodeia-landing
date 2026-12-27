@@ -126,4 +126,4 @@ Depende do tamanho da equipe e da base de clientes. Para começar pequeno, cadas
 
 ## Por onde começar?
 
-Liste os orçamentos que você enviou nos últimos 30 dias e marque os que ficaram sem retorno. Esse número mostra se está na hora de ter um CRM. Depois, converse com a Nocodeia: em um diagnóstico grátis de 45 minutos, vemos com você qual tipo combina com a sua venda, seja o Proacta CRM ou outro. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+Liste os orçamentos que você enviou nos últimos 30 dias e marque os que ficaram sem retorno. Esse número mostra se está na hora de ter um CRM. Depois, converse com a Nocodeia: em um diagnóstico grátis de 45 minutos, vemos com você qual tipo combina com a sua venda, seja o Proacta CRM ou outro. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga) ou veja antes [como funciona o nosso CRM para pequenas empresas](/crm-para-pequenas-empresas/).

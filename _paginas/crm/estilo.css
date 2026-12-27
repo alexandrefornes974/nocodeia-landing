@@ -1,0 +1,9 @@
+/* Usa as camadas e os selos de _paginas/site/estilo.css. */
+.camadas{list-style:none;padding:0;margin:2.25rem 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.camadas li{border:1px solid var(--line);border-radius:18px;padding:1.5rem;display:flex;flex-direction:column;align-items:flex-start;gap:.7rem}
+.camadas h3,.camadas p{margin:0}
+.camadas .exm{border-top:1px solid var(--line);padding-top:.8rem;margin-top:auto;width:100%}
+.camadas .exm b{color:#fff}
+@media (max-width:760px){.camadas{grid-template-columns:minmax(0,1fr)}}
+.calc p b{color:#101828}
+.telasm img[width="728"]{max-width:46rem}

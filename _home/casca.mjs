@@ -76,7 +76,7 @@ export const SOLUCOES = {
       ['Agência de SEO e GEO', '/agencia-de-seo-e-geo/'], ['Gestão de Google Ads', '/gestao-de-google-ads/'], ['Criação de sites', '/criacao-de-sites/'],
       ['Blog com IA', '/#blog'], ['Carrossel com IA', '/#carrossel'], ['Vídeos e clones com IA', '/#video']]],
     ['Vender e atender', 'Agente de IA, CRM, prospecção e agenda', [
-      ['Agente de IA para empresas', '/agente-de-ia/'], ['CRM', '/#crm'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
+      ['Agente de IA para empresas', '/agente-de-ia/'], ['CRM', '/crm-para-pequenas-empresas/'], ['Prospecção B2B', '/#clientes-novos'], ['Agenda e lembretes', '/#agenda']]],
     ['Reduzir custos', 'Automação, sistemas e dados', [
       ['Automação de processos', '/automacao-de-processos/'], ['Sistema sob medida', '/sistema-sob-medida/'], ['Painel de resultados (BI)', '/#bi']]],
   ],
@@ -151,7 +151,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/gestao-de-google-ads/">Gestão de Google Ads</a><a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : l === 'en' ? '<a href="/en/google-ads-management/">Google Ads management</a><a href="/en/website-design/">Website design</a><a href="/en/ai-agents-for-business/">AI agents</a><a href="/en/business-process-automation/">Process automation</a><a href="/en/custom-software-development/">Custom software</a>' : '<a href="/es/gestion-de-google-ads/">Gestión de Google Ads</a><a href="/es/creacion-de-paginas-web/">Creación de páginas web</a><a href="/es/agente-de-ia-para-empresas/">Agente de IA</a><a href="/es/automatizacion-de-procesos/">Automatización de procesos</a><a href="/es/software-a-la-medida/">Software a la medida</a>'}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/gestao-de-google-ads/">Gestão de Google Ads</a><a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/crm-para-pequenas-empresas/">CRM</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : l === 'en' ? '<a href="/en/google-ads-management/">Google Ads management</a><a href="/en/website-design/">Website design</a><a href="/en/ai-agents-for-business/">AI agents</a><a href="/en/business-process-automation/">Process automation</a><a href="/en/custom-software-development/">Custom software</a>' : '<a href="/es/gestion-de-google-ads/">Gestión de Google Ads</a><a href="/es/creacion-de-paginas-web/">Creación de páginas web</a><a href="/es/agente-de-ia-para-empresas/">Agente de IA</a><a href="/es/automatizacion-de-procesos/">Automatización de procesos</a><a href="/es/software-a-la-medida/">Software a la medida</a>'}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }
@@ -187,7 +187,7 @@ export function chamada(l, chave, origem, destaque) {
   // mesma frase da opção marcada no diagnóstico da home (as opções seguem a ordem das abas)
   const frase = s && (destaque?.frase ?? c.diagnostico.opcoes[s.ordem]?.frase); // o post pode dizer a própria frase (meta.json, chamada.<idioma>.frase)
   const u = s?.url || '';
-  const assunto = !s ? '' : /#anuncios$|google-ads/.test(u) ? 'ads' : u.endsWith('#crm') ? 'crm' : /agenc/.test(u) ? 'seo' : ['site', 'agente', 'automacao', 'sistema'][s.ordem];
+  const assunto = !s ? '' : /#anuncios$|google-ads/.test(u) ? 'ads' : /#crm$|\/crm-/.test(u) ? 'crm' : /agenc/.test(u) ? 'seo' : ['site', 'agente', 'automacao', 'sistema'][s.ordem];
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;
   return `<aside class="chamada" aria-labelledby="chamada-titulo">
 ${s ? `<a class="tag" href="${s.url}">${esc(s.nome)}</a>` : ''}

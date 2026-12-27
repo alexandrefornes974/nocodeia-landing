@@ -42,6 +42,7 @@
    "/casos/": "/en/cases/",
    "/casos/plataforma-okr/": "/en/cases/okr-platform/",
    "/casos/proacta-crm/": "/en/cases/proacta-crm/",
+   "/crm-para-pequenas-empresas/": "/en/cases/proacta-crm/",
    "/privacidade/": "/en/privacy/"
   },
   "ids": {
@@ -200,6 +201,7 @@
    "Já teve um CRM que ninguém usava? Montamos o seu do jeito que a sua equipe vende, com as conversas e os orçamentos registrados em um só lugar. No Proacta CRM, a IA também indica empresas parecidas com os seus clientes.": "Ever had a CRM nobody used? We set yours up around the way your team sells, with conversations and quotes in one place. In Proacta CRM, AI also suggests companies like your customers.",
    "Quero acompanhar orçamentos": "I want to track my quotes",
    "Conhecer o Proacta CRM": "Meet Proacta CRM",
+   "Ver como funciona o CRM": "Meet Proacta CRM",
    "Orçamento do Paulo sendo retomado no CRM até a visita marcada": "Paulo's quote being followed up in the CRM until the visit is booked",
    "Orçamentos": "Quotes",
    "Novo": "New",
@@ -644,6 +646,7 @@
    "/casos/": "/es/casos/",
    "/casos/plataforma-okr/": "/es/casos/plataforma-okr/",
    "/casos/proacta-crm/": "/es/casos/proacta-crm/",
+   "/crm-para-pequenas-empresas/": "/es/casos/proacta-crm/",
    "/privacidade/": "/es/privacidad/"
   },
   "ids": {
@@ -802,6 +805,7 @@
    "Já teve um CRM que ninguém usava? Montamos o seu do jeito que a sua equipe vende, com as conversas e os orçamentos registrados em um só lugar. No Proacta CRM, a IA também indica empresas parecidas com os seus clientes.": "¿Ya tuviste un CRM que nadie usaba? Montamos el tuyo según la forma en que vende tu equipo, con las conversaciones y las cotizaciones en un solo lugar. En Proacta CRM, la IA también sugiere empresas parecidas a tus clientes.",
    "Quero acompanhar orçamentos": "Quiero seguir mis cotizaciones",
    "Conhecer o Proacta CRM": "Conocer Proacta CRM",
+   "Ver como funciona o CRM": "Conocer Proacta CRM",
    "Orçamento do Paulo sendo retomado no CRM até a visita marcada": "Cotización de Paulo retomada en el CRM hasta agendar la visita",
    "Orçamentos": "Cotizaciones",
    "Novo": "Nuevo",
