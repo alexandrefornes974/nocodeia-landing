@@ -90,7 +90,7 @@ On our own website:
 
 At the online store Amore Totale, Amora is an AI agent: an assistant that carries out tasks, not one that only answers. She serves customers on the website 24 hours a day and answers Instagram and Facebook conversations in a single inbox. To reply, she checks the store's catalog, shipping and blog, which means the website's content also works inside social media. Catalog data, like sizes and colors, had to be checked and filled in so she would answer correctly.
 
-Our [website design](/en/#website) service includes:
+Our [website design](/en/website-design/) service includes:
 
 - a new or redesigned website, with the text already in the page's code;
 - SEO for Google and GEO to get cited by AI tools;

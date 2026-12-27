@@ -43,6 +43,7 @@ servicos:
     # o "id" é o endereço da aba: nocodeiaww.com/es/#automatizacion abre a aba Automatización. Não mude depois de publicar.
     - id: sitio-web
       nome: Sitio web
+      pagina: /es/creacion-de-paginas-web/
       titulo: Un sitio hecho para tu empresa, preparado para Google y para la IA
       entregas:
         - Sitio nuevo o renovado, rápido en el celular y con tu WhatsApp a un toque.

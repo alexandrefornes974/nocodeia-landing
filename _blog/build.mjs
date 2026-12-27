@@ -243,7 +243,7 @@ ${cartoes}
 // ---------- sitemap e llms.txt ----------
 // Páginas estáticas escritas à mão: [caminho, data da última alteração]. Atualize a data quando a página mudar.
 // A calculadora e a 404 são geradas por _paginas/build.mjs (a 404 não entra no sitemap).
-const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/criacao-de-sites/', '2026-12-27'], ['/sistema-sob-medida/', '2026-12-26'], ['/sobre/', '2026-12-26'], ['/automacao-de-processos/', '2026-12-26'], ['/agente-de-ia/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-26'], ['/en/seo-geo-agency/', '2026-12-26'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
+const PAGINAS_ESTATICAS = [['/calculadora-whatsapp/', '2026-11-25'], ['/en/whatsapp-cost-calculator/', '2026-11-25'], ['/es/calculadora-whatsapp/', '2026-11-25'], ['/modelos/', '2026-12-01'], ['/criacao-de-sites/', '2026-12-27'], ['/en/website-design/', '2026-12-27'], ['/es/creacion-de-paginas-web/', '2026-12-27'], ['/sistema-sob-medida/', '2026-12-26'], ['/sobre/', '2026-12-26'], ['/automacao-de-processos/', '2026-12-26'], ['/agente-de-ia/', '2026-12-26'], ['/agencia-de-seo-e-geo/', '2026-12-26'], ['/en/seo-geo-agency/', '2026-12-26'], ['/es/agencia-seo-y-geo/', '2026-12-24']];
 
 function sitemap(posts) {
   const hoje = new Date().toISOString().slice(0, 10);

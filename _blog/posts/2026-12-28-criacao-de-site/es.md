@@ -131,7 +131,7 @@ El dominio, las cuentas y los datos son de tu empresa. En la mayoría de los cas
 
 Para quien quiere decidir con datos todos los meses, existe el plan mensual Oro. En él, los datos de adentro y de afuera van a un solo lugar, con historial y acceso solo tuyo y de nuestro equipo. El BI señala la prioridad, y una persona decide contigo qué hacer y qué no hacer.
 
-Conoce el servicio de [creación de sitios web](/es/#sitio-web).
+Conoce el servicio de [creación de sitios web](/es/creacion-de-paginas-web/).
 
 ## Preguntas frecuentes
 

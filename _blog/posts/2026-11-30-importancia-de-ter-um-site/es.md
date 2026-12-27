@@ -90,7 +90,7 @@ En nuestro propio sitio:
 
 En la tienda en línea Amore Totale, Amora es un agente de IA: un asistente que ejecuta tareas, además de responder. Atiende en el sitio las 24 horas y responde las conversaciones de Instagram y Facebook en una sola bandeja. Para responder, consulta el catálogo, el envío y el blog de la tienda: el contenido del sitio también trabaja dentro de las redes. Hubo que revisar y completar los datos del catálogo, como tallas y colores, para que respondiera bien.
 
-Es lo que entregamos en el servicio [Un sitio que Google y la IA recomiendan](/es/#sitio-web):
+Es lo que entregamos en el servicio [Un sitio que Google y la IA recomiendan](/es/creacion-de-paginas-web/):
 
 - sitio nuevo o renovado, con el texto listo en el código;
 - SEO para Google y GEO para ser citado por las IA;

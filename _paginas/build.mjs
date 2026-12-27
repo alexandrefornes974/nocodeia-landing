@@ -181,14 +181,24 @@ for (const l of LS) {
   }));
 }
 
-// ---------- páginas de serviço (só em português) ----------
+// ---------- páginas de serviço (em português; a de sites também em inglês e espanhol, em "trad") ----------
 // Cada serviço tem uma pasta em _paginas/ com pt.html e faq.json; o estilo comum fica em sistema/estilo.css.
 const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
 const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
 const SERVICOS = [
   { pasta: 'site', url: '/criacao-de-sites/', nome: 'Criação de sites', titulo: 'Criação de sites para pequenas empresas | Nocodeia', css: 'estilo.css',
     descricao: 'Criação de sites com SEO e GEO desde o início, no ar em 2 a 4 semanas. Se quiser, com medição e plano mensal com BI. Diagnóstico grátis de 45 minutos.',
-    outros: ['Criação de site profissional', 'Site para empresas', 'Desenvolvimento de sites'], tipo: 'Criação de sites com SEO e GEO' },
+    outros: ['Criação de site profissional', 'Site para empresas', 'Desenvolvimento de sites'], tipo: 'Criação de sites com SEO e GEO',
+    trad: {
+      en: { url: '/en/website-design/', nome: 'Website design', titulo: 'Website Design for Small Businesses | Nocodeia',
+        descricao: 'Website design with SEO and GEO from the start, live in 2 to 4 weeks. Add tracking and a monthly plan with BI if you need them. Free 45-min assessment.',
+        outros: ['Small business website design', 'Website development'], tipo: 'Website design with SEO and GEO', zap: 'Hi! I came from the website design page and want to book the free assessment.',
+        modelos: ['Pet grooming, with booking', 'Pizzeria, with table booking and takeout', 'Classic Italian restaurant', 'Dental clinic'] },
+      es: { url: '/es/creacion-de-paginas-web/', nome: 'Creación de páginas web', titulo: 'Creación de páginas web para pymes | Nocodeia',
+        descricao: 'Creación de páginas web con SEO y GEO desde el inicio, en línea en 2 a 4 semanas. Si quieres, con medición y plan mensual con BI. Diagnóstico gratis.',
+        outros: ['Diseño de páginas web', 'Creación de sitios web'], tipo: 'Creación de páginas web con SEO y GEO', zap: '¡Hola! Los contacto desde la página de creación de páginas web y quiero agendar el diagnóstico gratis.',
+        modelos: ['Peluquería canina, con agenda', 'Pizzería, con reservas y pedidos', 'Restaurante italiano clásico', 'Clínica odontológica'] },
+    } },
   { pasta: 'agente', url: '/agente-de-ia/', nome: 'Agente de IA para empresas', titulo: 'Agente de IA para empresas: atendimento 24 horas | Nocodeia', css: 'estilo.css',
     descricao: 'Agente de IA que atende no WhatsApp, no site e no Instagram, tira dúvidas, agenda e chama a sua equipe quando precisa. Diagnóstico grátis de 45 minutos.',
     outros: ['Agente de IA para WhatsApp', 'Atendente com IA', 'Chatbot com IA'], tipo: 'Criação de agente de IA para atendimento e vendas', script: 'exemplos.js' },
@@ -199,23 +209,24 @@ const SERVICOS = [
     descricao: 'Pedido, cobrança e relatório sem copiar e colar. Automatizamos os processos da sua empresa em 1 a 3 semanas, com preço fechado. Diagnóstico grátis.',
     outros: ['Automação empresarial', 'Integração de sistemas'], tipo: 'Automação de processos e integração de sistemas', script: 'calc.js' },
 ];
-for (const S of SERVICOS) {
-  const { url, nome, titulo, descricao, pasta } = S, l = 'pt';
-  const faq = JSON.parse(readFileSync(join(AQUI, pasta, 'faq.json'), 'utf8'));
-  const msg = `Olá! Vim pela página de ${nome.toLowerCase()} e quero agendar o diagnóstico grátis.`;
+for (const B of SERVICOS) for (const l of ['pt', ...Object.keys(B.trad || {})]) {
+  const S = l === 'pt' ? B : { ...B, ...B.trad[l] }, { url, nome, titulo, descricao, pasta } = S;
+  const alt = { pt: B.url, ...Object.fromEntries(Object.entries(B.trad || {}).map(([k, t]) => [k, t.url])) };
+  const faq = JSON.parse(readFileSync(join(AQUI, pasta, l === 'pt' ? 'faq.json' : `faq.${l}.json`), 'utf8'));
+  const msg = S.zap || `Olá! Vim pela página de ${nome.toLowerCase()} e quero agendar o diagnóstico grátis.`;
   const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: nome, alternateName: S.outros, serviceType: S.tipo, description: descricao, url: `${BASE_URL}${url}`,
-      areaServed: AG.pt.area, audience: { '@type': 'BusinessAudience', name: AG.pt.publico },
+      ...(AG[l].area ? { areaServed: AG[l].area } : {}), audience: { '@type': 'BusinessAudience', name: AG[l].publico },
       provider: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
     { '@type': 'FAQPage', '@id': `${BASE_URL}${url}#faq`, inLanguage: IDIOMAS[l].html, mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
     breadcrumb(l, nome, url),
   ] };
   gravar(join(url.slice(1), 'index.html'), pagina({
-    l, titulo, descricao, canonico: url, alternativos: { pt: url }, idiomas: { pt: url, en: '/en/', es: '/es/' },
+    l, titulo, descricao, canonico: url, alternativos: alt, idiomas: { en: '/en/', es: '/es/', ...alt },
     imagem: '/assets/og-image.png', tipoOg: 'website', ld, assunto: pasta, cssExtra: cssAg + cssServico + (S.css ? readFileSync(join(AQUI, pasta, S.css), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '') : ''),
     corpo: frag(pasta, l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
-      .replace('{{MODELOS}}', MODELOS.map(m => `<a href="/modelos/${m.slug}/"><img src="/modelos/img/${m.slug}.jpg" width="1280" height="800" alt="" loading="lazy" decoding="async"><span>${esc(m.titulo)}</span></a>`).join(''))
+      .replace('{{MODELOS}}', MODELOS.map((m, i) => `<a href="/modelos/${m.slug}/"${l === 'pt' ? '' : ' hreflang="pt-BR"'}><img src="/modelos/img/${m.slug}.jpg" width="1280" height="800" alt="" loading="lazy" decoding="async"><span>${esc(S.modelos ? S.modelos[i] : m.titulo)}</span></a>`).join(''))
       .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
     scriptExtra: S.script ? `\n<script>${readFileSync(join(AQUI, pasta, S.script), 'utf8').trim()}</script>` : '',
   }));

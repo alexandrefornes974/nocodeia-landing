@@ -131,7 +131,7 @@ The domain, the accounts and the data belong to your company. In most cases, the
 
 If you want to make decisions based on data every month, there's our Gold monthly plan. With it, data from inside and outside the business is kept in one place, with its history, and only you and our team can access it. BI points to the priority, and a person decides with you what to do and what not to do.
 
-See our [website service](/en/#website).
+See our [website service](/en/website-design/).
 
 ## FAQ
 

@@ -43,6 +43,7 @@ servicos:
     # o "id" é o endereço da aba: nocodeiaww.com/en/#automation abre a aba Automation. Não mude depois de publicar.
     - id: website
       nome: Website
+      pagina: /en/website-design/
       titulo: A website made for your business, ready for Google and AI
       entregas:
         - New or redesigned website, fast on mobile, with your WhatsApp one tap away.

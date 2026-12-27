@@ -82,7 +82,7 @@ export const SOLUCOES = {
   ],
   en: [
     ['Get found', 'SEO, ads, website, blog, posts and videos', [
-      ['SEO and GEO agency', '/en/seo-geo-agency/'], ['Google Ads and Meta Ads', '/en/#anuncios'], ['Website design', '/en/#website'],
+      ['SEO and GEO agency', '/en/seo-geo-agency/'], ['Google Ads and Meta Ads', '/en/#anuncios'], ['Website design', '/en/website-design/'],
       ['AI blog', '/en/#blog'], ['AI carousels', '/en/#carrossel'], ['AI videos and clones', '/en/#video']]],
     ['Sell and serve', 'AI agent, CRM, prospecting and calendar', [
       ['AI agent for WhatsApp', '/en/#ai-customer-service'], ['CRM', '/en/#crm'], ['B2B prospecting', '/en/#clientes-novos'], ['Calendar and reminders', '/en/#agenda']]],
@@ -91,7 +91,7 @@ export const SOLUCOES = {
   ],
   es: [
     ['Que te encuentren', 'SEO, anuncios, sitio, blog, posts y videos', [
-      ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Google Ads y Meta Ads', '/es/#anuncios'], ['Creación de sitios web', '/es/#sitio-web'],
+      ['Agencia SEO y GEO', '/es/agencia-seo-y-geo/'], ['Google Ads y Meta Ads', '/es/#anuncios'], ['Creación de páginas web', '/es/creacion-de-paginas-web/'],
       ['Blog con IA', '/es/#blog'], ['Carruseles con IA', '/es/#carrossel'], ['Videos y clones con IA', '/es/#video']]],
     ['Vender y atender', 'Agente de IA, CRM, prospección y agenda', [
       ['Agente de IA para WhatsApp', '/es/#ia-en-la-atencion'], ['CRM', '/es/#crm'], ['Prospección B2B', '/es/#clientes-novos'], ['Agenda y recordatorios', '/es/#agenda']]],
@@ -151,7 +151,7 @@ export function rodape(l) {
   return `<footer class="site">
 <div class="wrap cols">
 <div>${esc(emp.nome)} · ${esc(c.rodape.local)}<br>${temCnpj ? `${esc(emp.razao_social)} · ${esc(c.rodape.cnpj)} ${esc(emp.cnpj)}<br>` : ''}<!--email_off--><a href="mailto:${esc(emp.email)}">${esc(emp.email)}</a><!--/email_off--><br>© ${new Date().getFullYear()} ${esc(emp.nome)}. ${esc(c.rodape.direitos)}</div>
-<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : ''}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
+<nav aria-label="${RODAPE[l]}">${emp.redes.map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener me">${esc(r.nome)}</a>`).join('')}<a href="${esc(c.rodape.casos_url)}">${esc(c.menu.casos)}</a>${c.menu.agencia ? `<a href="${urlAgencia(l)}">${esc(c.menu.agencia_nome)}</a>` : ''}${l === 'pt' ? '<a href="/criacao-de-sites/">Criação de sites</a><a href="/agente-de-ia/">Agente de IA</a><a href="/automacao-de-processos/">Automação de processos</a><a href="/sistema-sob-medida/">Sistema sob medida</a><a href="/sobre/">Sobre</a>' : l === 'en' ? '<a href="/en/website-design/">Website design</a>' : '<a href="/es/creacion-de-paginas-web/">Creación de páginas web</a>'}${c.menu.modelos ? `<a href="/modelos/">${esc(c.menu.modelos)}</a>` : ''}<a href="${esc(c.rodape.blog_url)}">${esc(c.menu.blog)}</a><a href="${esc(c.rodape.privacidade_url)}">${esc(c.rodape.privacidade)}</a></nav>
 </div>
 </footer>`;
 }
