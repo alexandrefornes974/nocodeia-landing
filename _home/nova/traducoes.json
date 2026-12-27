@@ -44,7 +44,7 @@
    "/casos/proacta-crm/": "/en/cases/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/en/crm-for-small-business/",
    "/bi-para-pequenas-empresas/": "/en/bi-for-small-business/",
-   "/producao-de-conteudo-com-ia/": "/en/blog/",
+   "/producao-de-conteudo-com-ia/": "/en/ai-content-creation/",
    "/privacidade/": "/en/privacy/"
   },
   "ids": {
@@ -235,7 +235,7 @@
    "Carrossel automatizado com IA": "AI-automated carousels",
    "Você diz o assunto. A IA pesquisa, escreve e monta as páginas com as cores da sua empresa. Nada sai sem a sua aprovação.": "You give the topic. AI researches, writes and lays out the slides in your brand colors. Nothing goes out without your approval.",
    "Quero posts prontos": "I want posts ready to go",
-   "Ver como criamos o conteúdo": "See what we've published",
+   "Ver como criamos o conteúdo": "See how we create content",
    "Exemplo de carrossel com cinco páginas": "Example of a five-slide carousel",
    "Vive do Instagram?": "Relying on Instagram?",
    "Por que ele sozinho não basta": "Why it isn't enough on its own",
@@ -658,7 +658,7 @@
    "/casos/proacta-crm/": "/es/casos/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/es/crm-para-pymes/",
    "/bi-para-pequenas-empresas/": "/es/bi-para-pymes/",
-   "/producao-de-conteudo-com-ia/": "/es/blog/",
+   "/producao-de-conteudo-com-ia/": "/es/creacion-de-contenido-con-ia/",
    "/privacidade/": "/es/privacidad/"
   },
   "ids": {
@@ -849,7 +849,7 @@
    "Carrossel automatizado com IA": "Carruseles automatizados con IA",
    "Você diz o assunto. A IA pesquisa, escreve e monta as páginas com as cores da sua empresa. Nada sai sem a sua aprovação.": "Tú dices el tema. La IA investiga, escribe y arma las páginas con los colores de tu empresa. Nada sale sin tu aprobación.",
    "Quero posts prontos": "Quiero posts listos",
-   "Ver como criamos o conteúdo": "Ver lo que ya publicamos",
+   "Ver como criamos o conteúdo": "Ver cómo creamos el contenido",
    "Exemplo de carrossel com cinco páginas": "Ejemplo de carrusel de cinco páginas",
    "Vive do Instagram?": "¿Vives de Instagram?",
    "Por que ele sozinho não basta": "Por qué no basta con Instagram",

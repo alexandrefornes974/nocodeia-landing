@@ -188,7 +188,15 @@ const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').rep
 const SERVICOS = [
   { pasta: 'conteudo', url: '/producao-de-conteudo-com-ia/', nome: 'Produção de conteúdo com IA', titulo: 'Produção de conteúdo com IA para empresas | Nocodeia', css: 'estilo.css',
     descricao: 'Artigos para o blog, carrosséis e vídeos curtos criados com IA, revisados por pessoas e publicados só com a sua aprovação. Diagnóstico grátis de 45 minutos.',
-    outros: ['Blog com IA', 'Carrossel com IA', 'Vídeos com IA', 'Conteúdo para redes sociais'], tipo: 'Produção de conteúdo com IA para blog, redes sociais e vídeo', zap: 'Olá! Vim pela página de conteúdo com IA e quero agendar o diagnóstico grátis.' },
+    outros: ['Blog com IA', 'Carrossel com IA', 'Vídeos com IA', 'Conteúdo para redes sociais'], tipo: 'Produção de conteúdo com IA para blog, redes sociais e vídeo', zap: 'Olá! Vim pela página de conteúdo com IA e quero agendar o diagnóstico grátis.',
+    trad: {
+      en: { url: '/en/ai-content-creation/', nome: 'AI content creation', titulo: 'AI Content Creation for Small Business | Nocodeia',
+        descricao: 'Blog articles, carousels and short videos created with AI, reviewed by people and published only with your approval. Free 45-min assessment.',
+        outros: ['AI blog', 'AI carousels', 'AI videos', 'Social media content'], tipo: 'AI content creation for blog, social media and video', zap: 'Hi! I saw your AI content page and I\'d like to book the free assessment.' },
+      es: { url: '/es/creacion-de-contenido-con-ia/', nome: 'Creación de contenido con IA', titulo: 'Creación de contenido con IA para empresas | Nocodeia',
+        descricao: 'Artículos para el blog, carruseles y videos cortos creados con IA, revisados por personas y publicados solo con tu aprobación. Diagnóstico gratis de 45 min.',
+        outros: ['Blog con IA', 'Carruseles con IA', 'Videos con IA', 'Contenido para redes sociales'], tipo: 'Creación de contenido con IA para blog, redes sociales y video', zap: '¡Hola! Los contacto desde la página de contenido con IA y quiero agendar el diagnóstico gratis.' },
+    } },
   { pasta: 'bi', url: '/bi-para-pequenas-empresas/', nome: 'BI para pequenas empresas', titulo: 'BI para pequenas empresas: saiba o que vende | Nocodeia', css: 'estilo.css',
     descricao: 'BI que junta vendas, site, Google, Instagram e anúncios em um painel atualizado todo dia e mostra o que fazer primeiro. Diagnóstico grátis de 45 minutos.',
     outros: ['Business Intelligence', 'Inteligência de negócio', 'Painel de resultados', 'Dashboard para empresas'], tipo: 'Business Intelligence (BI) e painel de resultados', script: 'calc.js', zap: 'Olá! Vim pela página de BI e quero agendar o diagnóstico grátis.',
