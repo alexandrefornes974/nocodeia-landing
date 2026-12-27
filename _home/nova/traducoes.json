@@ -44,6 +44,7 @@
    "/casos/proacta-crm/": "/en/cases/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/en/crm-for-small-business/",
    "/bi-para-pequenas-empresas/": "/en/bi-for-small-business/",
+   "/producao-de-conteudo-com-ia/": "/en/blog/",
    "/privacidade/": "/en/privacy/"
   },
   "ids": {
@@ -234,7 +235,7 @@
    "Carrossel automatizado com IA": "AI-automated carousels",
    "Você diz o assunto. A IA pesquisa, escreve e monta as páginas com as cores da sua empresa. Nada sai sem a sua aprovação.": "You give the topic. AI researches, writes and lays out the slides in your brand colors. Nothing goes out without your approval.",
    "Quero posts prontos": "I want posts ready to go",
-   "Ver o que já publicamos": "See what we've published",
+   "Ver como criamos o conteúdo": "See what we've published",
    "Exemplo de carrossel com cinco páginas": "Example of a five-slide carousel",
    "Vive do Instagram?": "Relying on Instagram?",
    "Por que ele sozinho não basta": "Why it isn't enough on its own",
@@ -565,6 +566,10 @@
     "'I want a dashboard (BI) with my company\\'s numbers. '"
    ],
    [
+    "'Quero conteúdo para o blog e as redes da minha empresa. '",
+    "'I want content for my company\\'s blog and social media. '"
+   ],
+   [
     "'Quero ajuda para escolher um CRM. '",
     "'I want help choosing a CRM. '"
    ],
@@ -653,6 +658,7 @@
    "/casos/proacta-crm/": "/es/casos/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/es/crm-para-pymes/",
    "/bi-para-pequenas-empresas/": "/es/bi-para-pymes/",
+   "/producao-de-conteudo-com-ia/": "/es/blog/",
    "/privacidade/": "/es/privacidad/"
   },
   "ids": {
@@ -843,7 +849,7 @@
    "Carrossel automatizado com IA": "Carruseles automatizados con IA",
    "Você diz o assunto. A IA pesquisa, escreve e monta as páginas com as cores da sua empresa. Nada sai sem a sua aprovação.": "Tú dices el tema. La IA investiga, escribe y arma las páginas con los colores de tu empresa. Nada sale sin tu aprobación.",
    "Quero posts prontos": "Quiero posts listos",
-   "Ver o que já publicamos": "Ver lo que ya publicamos",
+   "Ver como criamos o conteúdo": "Ver lo que ya publicamos",
    "Exemplo de carrossel com cinco páginas": "Ejemplo de carrusel de cinco páginas",
    "Vive do Instagram?": "¿Vives de Instagram?",
    "Por que ele sozinho não basta": "Por qué no basta con Instagram",
@@ -1172,6 +1178,10 @@
    [
     "'Quero um painel (BI) com os números da minha empresa. '",
     "'Quiero un panel (BI) con los números de mi empresa. '"
+   ],
+   [
+    "'Quero conteúdo para o blog e as redes da minha empresa. '",
+    "'Quiero contenido para el blog y las redes de mi empresa. '"
    ],
    [
     "'Quero ajuda para escolher um CRM. '",

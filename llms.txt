@@ -18,7 +18,7 @@ Atende Campinas e região, todo o Brasil e o exterior, em português, inglês e 
 - **[Automação de agenda e lembretes](https://nocodeiaww.com/#agenda)**: o cliente confirma ou remarca na conversa.
 - **[Automação de processos e integração de sistemas](https://nocodeiaww.com/automacao-de-processos/)**: pedido, cobrança, aviso e relatório sem copiar e colar.
 - **[Sistema sob medida](https://nocodeiaww.com/sistema-sob-medida/)**: sistema interno, portal do cliente ou produto próprio, no lugar da planilha.
-- **[Blog automatizado para SEO](https://nocodeiaww.com/#blog)**, **[carrossel automatizado](https://nocodeiaww.com/#carrossel)** e **[vídeos e clones com IA](https://nocodeiaww.com/#video)**: a IA prepara e o cliente aprova antes de publicar.
+- **[Produção de conteúdo com IA](https://nocodeiaww.com/producao-de-conteudo-com-ia/)**: artigos para o blog, carrosséis para as redes e vídeos curtos, com revisão de pessoas e aprovação do cliente antes de publicar.
 
 ## Projetos entregues
 

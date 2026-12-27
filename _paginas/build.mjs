@@ -186,6 +186,9 @@ for (const l of LS) {
 const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
 const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
 const SERVICOS = [
+  { pasta: 'conteudo', url: '/producao-de-conteudo-com-ia/', nome: 'Produção de conteúdo com IA', titulo: 'Produção de conteúdo com IA para empresas | Nocodeia', css: 'estilo.css',
+    descricao: 'Artigos para o blog, carrosséis e vídeos curtos criados com IA, revisados por pessoas e publicados só com a sua aprovação. Diagnóstico grátis de 45 minutos.',
+    outros: ['Blog com IA', 'Carrossel com IA', 'Vídeos com IA', 'Conteúdo para redes sociais'], tipo: 'Produção de conteúdo com IA para blog, redes sociais e vídeo', zap: 'Olá! Vim pela página de conteúdo com IA e quero agendar o diagnóstico grátis.' },
   { pasta: 'bi', url: '/bi-para-pequenas-empresas/', nome: 'BI para pequenas empresas', titulo: 'BI para pequenas empresas: saiba o que vende | Nocodeia', css: 'estilo.css',
     descricao: 'BI que junta vendas, site, Google, Instagram e anúncios em um painel atualizado todo dia e mostra o que fazer primeiro. Diagnóstico grátis de 45 minutos.',
     outros: ['Business Intelligence', 'Inteligência de negócio', 'Painel de resultados', 'Dashboard para empresas'], tipo: 'Business Intelligence (BI) e painel de resultados', script: 'calc.js', zap: 'Olá! Vim pela página de BI e quero agendar o diagnóstico grátis.',
