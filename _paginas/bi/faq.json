@@ -1,0 +1,11 @@
+[
+ ["O que é BI, em palavras simples?", "BI é a sigla de Business Intelligence, ou inteligência de negócio. É juntar os números da empresa, que hoje ficam espalhados, em um painel que mostra o que está acontecendo e ajuda a decidir."],
+ ["Quanto custa um BI para pequena empresa?", "Depende de quantas ferramentas vamos ligar e de como está a sua medição hoje. O BI faz parte do nosso plano mensal mais completo. O diagnóstico é grátis, e você sai dele com o preço fechado."],
+ ["O Power BI é gratuito?", "O programa de computador, o Power BI Desktop, é gratuito. Para compartilhar os relatórios com outras pessoas pela internet, em geral é preciso uma licença paga por usuário. E a ferramenta é só uma parte: alguém ainda precisa ligar os dados, conferir e analisar."],
+ ["Qual é o melhor BI gratuito?", "Para começar sozinho com dados do Google, uma boa opção é o Data Studio, que já se chamou Looker Studio. Ele é gratuito e se liga ao Google Analytics, ao Google Ads e às planilhas do Google. O limite é que ele mostra os números, mas não diz o que fazer com eles."],
+ ["Qual a diferença entre BI e um relatório?", "O relatório conta o que já aconteceu, em geral uma vez por mês. O BI se atualiza todo dia, cruza fontes diferentes e ajuda a entender o motivo da mudança. Assim, você corrige durante o mês, e não depois que ele acabou."],
+ ["Meus dados estão em planilhas. Serve?", "Serve. Muita empresa começa assim. Organizamos a planilha para o painel conseguir ler e, quando fizer sentido, trocamos por um CRM."],
+ ["Quem vê os meus dados?", "Só as pessoas que você autorizar e a nossa equipe, que cuida do painel. Os dados da sua empresa ficam separados dos de outros clientes, e as contas das ferramentas ficam no seu nome."],
+ ["Em quanto tempo o BI ajuda a decidir?", "O painel mostra números assim que as fontes são ligadas. Para comparar períodos com segurança, é preciso juntar algumas semanas de dados. Se você já tem histórico no Google, aproveitamos o que existe."],
+ ["O BI garante que vou vender mais?", "Não, e ninguém pode garantir. Ele mostra onde agir e se a ação funcionou. O resultado depende também da oferta, do preço e do atendimento."]
+]

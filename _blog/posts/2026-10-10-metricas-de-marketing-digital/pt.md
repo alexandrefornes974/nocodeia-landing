@@ -71,7 +71,7 @@ MTAM é o método da Nocodeia para medir o marketing de uma pequena empresa em q
 
 Depois da última etapa, o ciclo volta para o começo: o resultado do mês vira o novo ponto de partida. Para a parte de ser citado pelas IAs, veja o guia [como fazer minha empresa aparecer no ChatGPT](/blog/como-fazer-minha-empresa-aparecer-no-chatgpt/).
 
-Duas regras práticas acompanham o método. Seguimos um checklist de analytics em cada site, para não esquecer nenhuma etiqueta. E as contas do GA4 e do Search Console ficam no Google do cliente, não no nosso: se um dia você trocar de fornecedor, o histórico continua seu. A recomendação do mês sai da análise dos números; a ferramenta que vai agilizar essa parte ainda está em construção.
+Duas regras práticas acompanham o método. Seguimos um checklist de analytics em cada site, para não esquecer nenhuma etiqueta. E as contas do GA4 e do Search Console ficam no Google do cliente, não no nosso: se um dia você trocar de fornecedor, o histórico continua seu. A recomendação do mês sai da análise dos números e passa pela conferência da nossa equipe.
 
 ## Como a Nocodeia mede o próprio site?
 
@@ -112,4 +112,4 @@ São números que agradam mas não mostram venda, como curtidas e seguidores. S�
 
 ## Por onde começar?
 
-Comece pelo mês zero: saber quantas pessoas veem, visitam e chamam a sua empresa hoje. Se quiser números confiáveis desde o primeiro mês, sem descobrir os erros depois, a Nocodeia pode ajudar. No [diagnóstico de 45 minutos](/#como-funciona), olhamos isso com você e mostramos o que falta para o site contar de onde vem cada contato. É parte do trabalho da nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/), com relatório mensal. [Marque seu diagnóstico grátis](/#vaga).
+Comece pelo mês zero: saber quantas pessoas veem, visitam e chamam a sua empresa hoje. Se quiser números confiáveis desde o primeiro mês, sem descobrir os erros depois, a Nocodeia pode ajudar. No [diagnóstico de 45 minutos](/#como-funciona), olhamos isso com você e mostramos o que falta para o site contar de onde vem cada contato. É parte do trabalho da nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/), com relatório mensal. Para ver esses números junto com as vendas, atualizados todo dia, conheça o nosso [BI para pequenas empresas](/bi-para-pequenas-empresas/). [Marque seu diagnóstico grátis](/#vaga).

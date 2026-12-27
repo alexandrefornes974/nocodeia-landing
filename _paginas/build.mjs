@@ -186,6 +186,9 @@ for (const l of LS) {
 const nArtigos = readdirSync(join(SITE, '_blog', 'posts'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(SITE, '_blog', 'posts', d.name, 'pt.md')) && !JSON.parse(readFileSync(join(SITE, '_blog', 'posts', d.name, 'meta.json'), 'utf8')).draft).length;
 const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '');
 const SERVICOS = [
+  { pasta: 'bi', url: '/bi-para-pequenas-empresas/', nome: 'BI para pequenas empresas', titulo: 'BI para pequenas empresas: saiba o que vende | Nocodeia', css: 'estilo.css',
+    descricao: 'BI que junta vendas, site, Google, Instagram e anúncios em um painel atualizado todo dia e mostra o que fazer primeiro. Diagnóstico grátis de 45 minutos.',
+    outros: ['Business Intelligence', 'Inteligência de negócio', 'Painel de resultados', 'Dashboard para empresas'], tipo: 'Business Intelligence (BI) e painel de resultados', script: 'calc.js', zap: 'Olá! Vim pela página de BI e quero agendar o diagnóstico grátis.' },
   { pasta: 'site', url: '/criacao-de-sites/', nome: 'Criação de sites', titulo: 'Criação de sites para pequenas empresas | Nocodeia', css: 'estilo.css',
     descricao: 'Criação de sites com SEO e GEO desde o início, no ar em 2 a 4 semanas. Se quiser, com medição e plano mensal com BI. Diagnóstico grátis de 45 minutos.',
     outros: ['Criação de site profissional', 'Site para empresas', 'Desenvolvimento de sites'], tipo: 'Criação de sites com SEO e GEO',
