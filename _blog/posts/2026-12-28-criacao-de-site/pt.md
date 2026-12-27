@@ -125,7 +125,7 @@ Começamos pelos dados, não pela cor. O caminho é este:
 1. **Olhamos para fora.** O que o seu cliente busca, quem aparece no Google e nas IAs e o que esses sites têm.
 2. **Olhamos para dentro.** O que o seu site, os anúncios, o atendimento e as vendas já mostram.
 3. **Definimos o site.** A ação principal, as páginas e o que será medido.
-4. **Colocamos no ar já medido.** O clique no WhatsApp e o formulário contam desde o primeiro dia, e o texto sai pronto para o Google e para as IAs.
+4. **Se você quiser, colocamos no ar já medido.** Com a medição, o clique no WhatsApp e o formulário contam desde o primeiro dia. O texto sai pronto para o Google e para as IAs.
 
 O domínio, as contas e os dados são da sua empresa. Na maioria dos casos, o site fica pronto em 2 a 4 semanas.
 

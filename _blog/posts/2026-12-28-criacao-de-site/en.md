@@ -125,7 +125,7 @@ We start with the data, not the color. These are the steps:
 1. **We look outside.** What your customers search for, who appears on Google and in AI tools, and what those sites have.
 2. **We look inside.** What your current site, ads, customer service and sales already show.
 3. **We define the website.** The main action, the pages and what will be measured.
-4. **We launch it with tracking on.** Clicks to message you and form submissions are counted from day one, and the text is ready for Google and AI tools to read.
+4. **If you'd like, we launch it with tracking on.** With tracking, clicks to message you and form submissions are counted from day one. The text is ready for Google and AI tools to read.
 
 The domain, the accounts and the data belong to your company. In most cases, the website is ready in 2 to 4 weeks.
 

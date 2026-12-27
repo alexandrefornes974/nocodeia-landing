@@ -125,7 +125,7 @@ Empezamos por los datos, no por el color. Estos son los pasos:
 1. **Miramos hacia afuera.** Qué busca tu cliente, quién aparece en Google y en las IA y qué tienen esos sitios.
 2. **Miramos hacia adentro.** Qué muestran ya tu sitio, los anuncios, la atención y las ventas.
 3. **Definimos el sitio.** La acción principal, las páginas y qué se va a medir.
-4. **Lo publicamos con la medición activa.** Los clics en WhatsApp y los formularios se miden desde el primer día, y el texto queda listo para Google y para las IA.
+4. **Si quieres, lo publicamos ya con la medición.** Con ella, el clic en WhatsApp y el formulario cuentan desde el primer día. El texto sale listo para Google y para las IA.
 
 El dominio, las cuentas y los datos son de tu empresa. En la mayoría de los casos, el sitio está listo en 2 a 4 semanas.
 
