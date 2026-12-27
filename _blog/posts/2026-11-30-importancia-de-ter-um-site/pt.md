@@ -105,7 +105,7 @@ Na nossa avaliação, no começo. Se o cliente chega por indicação, conversa n
 - Você vende para empresas que pesquisam no Google ou na IA antes de chamar.
 - Você responde as mesmas perguntas toda semana no direct.
 
-Viu algum desses sinais? Comece pelo site, mesmo com poucas páginas.
+Viu algum desses sinais? Comece pelo site, mesmo com poucas páginas. Antes de contratar, veja [o que definir na criação de um site](/blog/criacao-de-site-o-que-definir-antes/).
 
 ## Perguntas frequentes
 

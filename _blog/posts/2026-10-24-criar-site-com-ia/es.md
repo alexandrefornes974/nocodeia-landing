@@ -74,7 +74,7 @@ Resuelve primero la causa que señaló la prueba. Según el caso:
 
 ## ¿Cuándo basta el constructor con IA y cuándo conviene llamar a alguien?
 
-El constructor basta para empezar si el sitio pasó la prueba, tiene textos que responden las dudas del cliente y está en Search Console. Conviene pedir ayuda cuando el sitio no pasa la prueba, cuando la empresa depende de que la encuentren (servicio local o venta a otras empresas) o cuando quieres blog y medición.
+El constructor basta para empezar si el sitio pasó la prueba, tiene textos que responden las dudas del cliente y está en Search Console. Conviene pedir ayuda cuando el sitio no pasa la prueba, cuando la empresa depende de que la encuentren (servicio local o venta a otras empresas) o cuando quieres tener un blog y medir los resultados. En ese caso, mira [qué definir antes de contratar la creación del sitio](/es/blog/creacion-de-paginas-web-que-definir-antes/).
 
 Para la medición, mira cómo [medir de dónde vienen los clientes que llegan por el sitio](/es/blog/metricas-de-marketing-digital-para-pymes/). En nuestra opinión, el error más caro es descubrir meses después que el sitio nunca fue leído. Un sitio bonito que nadie encuentra no factura.
 

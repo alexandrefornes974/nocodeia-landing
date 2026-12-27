@@ -74,7 +74,7 @@ Resolva primeiro a causa que o teste apontou. Por situação:
 
 ## Quando o construtor de IA basta e quando vale chamar alguém?
 
-O construtor basta para começar se o site passou no teste, tem texto que responde às dúvidas do cliente e está no Search Console. Vale chamar ajuda quando o site não passa no teste, quando a empresa depende de ser encontrada (serviço local ou venda para outras empresas) ou quando você quer blog e medição.
+O construtor basta para começar se o site passou no teste, tem texto que responde às dúvidas do cliente e está no Search Console. Vale buscar ajuda quando o site não passa no teste, quando a empresa depende de ser encontrada (serviço local ou venda para outras empresas) ou quando você quer ter um blog e medir os resultados. Nesse caso, veja [o que definir antes de contratar a criação do site](/blog/criacao-de-site-o-que-definir-antes/).
 
 Para a parte da medição, veja como [medir de onde vêm os clientes que chegam pelo site](/blog/metricas-de-marketing-digital/). Na nossa avaliação, o erro mais caro é descobrir meses depois que o site nunca foi lido. Site bonito que ninguém encontra não fatura. Se o seu site já existe e o problema é ser encontrado, esse é o trabalho da nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/).
 

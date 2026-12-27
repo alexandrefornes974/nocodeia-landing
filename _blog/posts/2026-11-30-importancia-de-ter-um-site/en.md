@@ -107,7 +107,7 @@ In our view, at the beginning. If customers come through referrals, talk to you 
 - You sell to companies that research on Google or AI tools before reaching out.
 - You answer the same questions in your DMs every week.
 
-See any of these signs? Start with the website, even with just a few pages.
+See any of these signs? Start with the website, even with just a few pages. Before you hire anyone, see [what to decide before building a website](/en/blog/what-to-decide-before-building-a-website/).
 
 ## FAQ
 

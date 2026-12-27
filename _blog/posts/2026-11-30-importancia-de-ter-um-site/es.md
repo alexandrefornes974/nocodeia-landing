@@ -107,7 +107,7 @@ En nuestra opinión, al principio. Si el cliente llega por recomendación, conve
 - Vendes a empresas que investigan en Google o en la IA antes de escribirte.
 - Respondes las mismas preguntas cada semana por mensaje directo.
 
-¿Viste alguna de estas señales? Empieza por la página web, aunque tenga pocas páginas.
+¿Viste alguna de estas señales? Empieza por la página web, aunque tenga pocas páginas. Antes de contratar a alguien, mira [qué definir al crear una página web](/es/blog/creacion-de-paginas-web-que-definir-antes/).
 
 ## Preguntas frecuentes
 
