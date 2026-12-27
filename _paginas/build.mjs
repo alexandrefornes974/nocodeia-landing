@@ -192,8 +192,8 @@ const SERVICOS = [
     trad: {
       en: { url: '/en/website-design/', nome: 'Website design', titulo: 'Website Design for Small Businesses | Nocodeia',
         descricao: 'Website design with SEO and GEO from the start, live in 2 to 4 weeks. Add tracking and a monthly plan with BI if you need them. Free 45-min assessment.',
-        outros: ['Small business website design', 'Website development'], tipo: 'Website design with SEO and GEO', zap: 'Hi! I came from the website design page and want to book the free assessment.',
-        modelos: ['Pet grooming, with booking', 'Pizzeria, with table booking and takeout', 'Classic Italian restaurant', 'Dental clinic'] },
+        outros: ['Small business website design', 'Website development'], tipo: 'Website design with SEO and GEO', zap: 'Hi! I saw your website design page and I\'d like to book the free assessment.',
+        modelos: ['Pet grooming, with booking', 'Pizzeria, with table booking and delivery', 'Classic Italian restaurant', 'Dental clinic'] },
       es: { url: '/es/creacion-de-paginas-web/', nome: 'Creación de páginas web', titulo: 'Creación de páginas web para pymes | Nocodeia',
         descricao: 'Creación de páginas web con SEO y GEO desde el inicio, en línea en 2 a 4 semanas. Si quieres, con medición y plan mensual con BI. Diagnóstico gratis.',
         outros: ['Diseño de páginas web', 'Creación de sitios web'], tipo: 'Creación de páginas web con SEO y GEO', zap: '¡Hola! Los contacto desde la página de creación de páginas web y quiero agendar el diagnóstico gratis.',
