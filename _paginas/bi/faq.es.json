@@ -1,0 +1,11 @@
+[
+ ["¿Qué es el BI, en palabras simples?", "BI es la sigla de Business Intelligence, o inteligencia de negocios. Consiste en reunir los números de la empresa, que hoy están dispersos, en un panel que muestra qué está pasando y ayuda a decidir."],
+ ["¿Cuánto cuesta un BI para una pyme?", "Depende de cuántas herramientas vamos a conectar y de cómo está tu medición hoy. El BI es parte de nuestro plan mensual más completo. El diagnóstico es gratis y sales de él con el precio definido."],
+ ["¿Power BI es gratis?", "El programa para computadora, Power BI Desktop, es gratis. Para compartir los informes con otras personas por internet, en general se necesita una licencia de pago por usuario. Y la herramienta es solo una parte: alguien todavía tiene que conectar los datos, revisarlos y analizarlos."],
+ ["¿Cuál es el mejor BI gratuito?", "Para empezar por tu cuenta con datos de Google, una buena opción es Data Studio, que antes se llamaba Looker Studio. Es gratis y se conecta con Google Analytics, Google Ads y las hojas de cálculo de Google. Su límite es que muestra los números, pero no dice qué hacer con ellos."],
+ ["¿Qué diferencia hay entre el BI y un informe?", "El informe cuenta lo que ya pasó, en general una vez al mes. El BI se actualiza todos los días, cruza fuentes distintas y ayuda a entender el motivo del cambio. Así corriges durante el mes, y no cuando ya terminó."],
+ ["Mis datos están en hojas de cálculo. ¿Sirven?", "Sí. Muchas empresas empiezan así. Organizamos la hoja de cálculo para que el panel pueda leerla y, cuando tenga sentido, la cambiamos por un CRM."],
+ ["¿Quién ve mis datos?", "Solo las personas que tú autorices y nuestro equipo, que cuida el panel. Los datos de tu empresa están separados de los de otros clientes, y las cuentas de las herramientas quedan a tu nombre."],
+ ["¿En cuánto tiempo ayuda el BI a decidir?", "El panel muestra números apenas se conectan las fuentes. Para comparar períodos con seguridad, hay que reunir algunas semanas de datos. Si ya tienes historial en Google, aprovechamos lo que existe."],
+ ["¿El BI garantiza que voy a vender más?", "No, y nadie puede garantizarlo. Muestra dónde actuar y si la acción funcionó. El resultado depende también de la oferta, del precio y de la atención."]
+]

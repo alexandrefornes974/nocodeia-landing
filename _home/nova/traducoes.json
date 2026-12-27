@@ -43,7 +43,7 @@
    "/casos/plataforma-okr/": "/en/cases/okr-platform/",
    "/casos/proacta-crm/": "/en/cases/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/en/crm-for-small-business/",
-   "/bi-para-pequenas-empresas/": "/en/seo-geo-agency/",
+   "/bi-para-pequenas-empresas/": "/en/bi-for-small-business/",
    "/privacidade/": "/en/privacy/"
   },
   "ids": {
@@ -361,7 +361,7 @@
    "Business Intelligence (BI)": "Business Intelligence (BI)",
    "Guardamos em um só lugar os dados do site, do Google, dos anúncios, do atendimento e das vendas: é a memória da empresa. O BI transforma tudo em um painel simples, que mostra onde vale a pena agir.": "We store the data from your website, Google, ads, customer service and sales in one place: it's your company's memory. BI turns it all into a simple dashboard that shows you where to act.",
    "Quero saber o que dá resultado": "I want to know what works",
-   "Ver como funciona o BI": "How we work with data",
+   "Ver como funciona o BI": "See how BI works",
    "Painel com visitas, contatos, vendas e origem dos clientes": "Dashboard with visits, leads, sales and where customers come from",
    "Painel do mês": "This month",
    "Dados de exemplo": "Sample data",
@@ -652,7 +652,7 @@
    "/casos/plataforma-okr/": "/es/casos/plataforma-okr/",
    "/casos/proacta-crm/": "/es/casos/proacta-crm/",
    "/crm-para-pequenas-empresas/": "/es/crm-para-pymes/",
-   "/bi-para-pequenas-empresas/": "/es/agencia-seo-y-geo/",
+   "/bi-para-pequenas-empresas/": "/es/bi-para-pymes/",
    "/privacidade/": "/es/privacidad/"
   },
   "ids": {
@@ -970,7 +970,7 @@
    "Business Intelligence (BI)": "Business Intelligence (BI)",
    "Guardamos em um só lugar os dados do site, do Google, dos anúncios, do atendimento e das vendas: é a memória da empresa. O BI transforma tudo em um painel simples, que mostra onde vale a pena agir.": "Guardamos en un solo lugar los datos del sitio, de Google, de los anuncios, de la atención y de las ventas: es la memoria de la empresa. El BI convierte todo en un panel simple, que muestra dónde vale la pena actuar.",
    "Quero saber o que dá resultado": "Quiero saber qué da resultado",
-   "Ver como funciona o BI": "Cómo trabajamos con datos",
+   "Ver como funciona o BI": "Ver cómo funciona el BI",
    "Painel com visitas, contatos, vendas e origem dos clientes": "Panel con visitas, contactos, ventas y origen de los clientes",
    "Painel do mês": "Panel del mes",
    "Dados de exemplo": "Datos de ejemplo",

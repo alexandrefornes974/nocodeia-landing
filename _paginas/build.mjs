@@ -188,7 +188,15 @@ const cssServico = readFileSync(join(AQUI, 'sistema', 'estilo.css'), 'utf8').rep
 const SERVICOS = [
   { pasta: 'bi', url: '/bi-para-pequenas-empresas/', nome: 'BI para pequenas empresas', titulo: 'BI para pequenas empresas: saiba o que vende | Nocodeia', css: 'estilo.css',
     descricao: 'BI que junta vendas, site, Google, Instagram e anúncios em um painel atualizado todo dia e mostra o que fazer primeiro. Diagnóstico grátis de 45 minutos.',
-    outros: ['Business Intelligence', 'Inteligência de negócio', 'Painel de resultados', 'Dashboard para empresas'], tipo: 'Business Intelligence (BI) e painel de resultados', script: 'calc.js', zap: 'Olá! Vim pela página de BI e quero agendar o diagnóstico grátis.' },
+    outros: ['Business Intelligence', 'Inteligência de negócio', 'Painel de resultados', 'Dashboard para empresas'], tipo: 'Business Intelligence (BI) e painel de resultados', script: 'calc.js', zap: 'Olá! Vim pela página de BI e quero agendar o diagnóstico grátis.',
+    trad: {
+      en: { url: '/en/bi-for-small-business/', nome: 'BI for small business', titulo: 'BI for Small Business: See What Drives Sales | Nocodeia',
+        descricao: 'BI that puts sales, website, Google, Instagram and ads into one dashboard, updated daily, and shows what to do first. Free 45-min assessment.',
+        outros: ['Business intelligence', 'BI dashboard', 'Business dashboard'], tipo: 'Business intelligence (BI) and results dashboard', zap: 'Hi! I saw your BI page and I\'d like to book the free assessment.' },
+      es: { url: '/es/bi-para-pymes/', nome: 'BI para pymes', titulo: 'BI para pymes: descubre qué trae ventas | Nocodeia',
+        descricao: 'BI que reúne ventas, sitio, Google, Instagram y anuncios en un panel actualizado todos los días y muestra qué hacer primero. Diagnóstico gratis de 45 min.',
+        outros: ['Business Intelligence', 'Inteligencia de negocios', 'Panel de resultados'], tipo: 'Business Intelligence (BI) y panel de resultados', zap: '¡Hola! Los contacto desde la página de BI y quiero agendar el diagnóstico gratis.' },
+    } },
   { pasta: 'site', url: '/criacao-de-sites/', nome: 'Criação de sites', titulo: 'Criação de sites para pequenas empresas | Nocodeia', css: 'estilo.css',
     descricao: 'Criação de sites com SEO e GEO desde o início, no ar em 2 a 4 semanas. Se quiser, com medição e plano mensal com BI. Diagnóstico grátis de 45 minutos.',
     outros: ['Criação de site profissional', 'Site para empresas', 'Desenvolvimento de sites'], tipo: 'Criação de sites com SEO e GEO',

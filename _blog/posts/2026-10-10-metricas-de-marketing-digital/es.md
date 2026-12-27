@@ -73,7 +73,7 @@ MTAM es el método de Nocodeia para medir el marketing de una pequeña empresa e
 
 Después de la última etapa, el ciclo vuelve al principio: el resultado del mes se convierte en el nuevo punto de partida. Para la parte de ser citado por las IA, mira la guía [cómo hacer que mi empresa aparezca en ChatGPT](/es/blog/como-hacer-que-mi-empresa-aparezca-en-chatgpt/).
 
-Dos reglas prácticas acompañan el método. Seguimos una lista de verificación de analítica en cada sitio, para no olvidar ninguna etiqueta. Y las cuentas de GA4 y de Search Console quedan en la cuenta de Google del cliente, no en la nuestra: si algún día cambias de proveedor, el historial sigue siendo tuyo. La recomendación del mes sale del análisis de los números; la herramienta que va a agilizar esa parte todavía está en construcción.
+Dos reglas prácticas acompañan el método. Seguimos una lista de verificación de analítica en cada sitio, para no olvidar ninguna etiqueta. Y las cuentas de GA4 y de Search Console quedan en la cuenta de Google del cliente, no en la nuestra: si algún día cambias de proveedor, el historial sigue siendo tuyo. La recomendación del mes sale del análisis de los números, y nuestro equipo la revisa antes de que te llegue.
 
 ## ¿Cómo mide Nocodeia su propio sitio?
 
@@ -114,4 +114,4 @@ Es una etiqueta pegada al final del enlace que le dice a GA4 de dónde vino la v
 
 ## ¿Por dónde empezar?
 
-Empieza por el mes cero: saber cuántas personas ven, visitan y le escriben a tu empresa hoy. Si quieres números confiables desde el primer mes, sin descubrir los errores después, Nocodeia te puede ayudar. En el [diagnóstico de 45 minutos](/es/#como-funciona), revisamos esto contigo y te mostramos qué falta para que el sitio cuente de dónde viene cada contacto. Es el trabajo del servicio [Un sitio que Google y la IA recomiendan](/es/creacion-de-paginas-web/), con informe mensual. [Agenda tu diagnóstico gratis](/es/#vaga).
+Empieza por el mes cero: saber cuántas personas ven, visitan y le escriben a tu empresa hoy. Si quieres números confiables desde el primer mes, sin descubrir los errores después, Nocodeia te puede ayudar. En el [diagnóstico de 45 minutos](/es/#como-funciona), revisamos esto contigo y te mostramos qué falta para que el sitio cuente de dónde viene cada contacto. Es el trabajo del servicio [Un sitio que Google y la IA recomiendan](/es/creacion-de-paginas-web/), con informe mensual. Para ver estos números junto con las ventas, actualizados todos los días, conoce nuestro [BI para pymes](/es/bi-para-pymes/). [Agenda tu diagnóstico gratis](/es/#vaga).

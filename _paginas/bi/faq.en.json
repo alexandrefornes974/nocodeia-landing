@@ -1,0 +1,11 @@
+[
+ ["What is BI, in plain words?", "BI stands for business intelligence. It means putting your company's numbers, which are scattered today, into one dashboard that shows what's happening and helps you decide."],
+ ["How much does BI cost for a small business?", "It depends on how many tools we connect and how your tracking is set up today. BI is part of our most complete monthly plan. The assessment is free, and you leave it with a fixed price."],
+ ["Is Power BI free?", "The desktop app, Power BI Desktop, is free. To share reports with other people online, you generally need a paid license for each user. And the tool is only one part: someone still has to connect the data, check it and analyze it."],
+ ["What's the best free BI tool?", "If you're starting on your own with Google data, Data Studio, formerly called Looker Studio, is a good option. It's free and connects to Google Analytics, Google Ads and Google Sheets. The limitation is that it shows you the numbers but doesn't tell you what to do about them."],
+ ["What's the difference between BI and a report?", "A report tells you what already happened, usually once a month. BI updates every day, combines different sources and helps you understand why something changed. That way, you can correct course during the month, not after it's over."],
+ ["My data is in spreadsheets. Does that work?", "Yes. Many companies start that way. We organize the spreadsheet so the dashboard can read it and, when it makes sense, we move you to a CRM."],
+ ["Who can see my data?", "Only the people you authorize and our team, which looks after the dashboard. Your company's data is kept separate from other clients' data, and the accounts for each tool stay in your name."],
+ ["How soon does BI help me decide?", "The dashboard shows numbers as soon as the sources are connected. To compare periods reliably, you need a few weeks of data. If you already have history in Google, we use what's there."],
+ ["Does BI guarantee I'll sell more?", "No, and nobody can guarantee that. It shows where to act and whether the action worked. Results also depend on your offer, your price and your customer service."]
+]
