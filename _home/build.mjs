@@ -362,7 +362,7 @@ function traduzirNova(html, l) {
   const eu = `<a href="${base}/" lang="${l}" hreflang="${l}">${IDIOMAS[l].rotulo}</a>`;
   html = html.replaceAll(eu, '<a href="/" lang="pt-BR" hreflang="pt-BR">Português</a>');
   const ld = n => Array.isArray(n) ? n.map(ld) : n && typeof n === 'object' ? Object.fromEntries(Object.entries(n).map(([k, v]) => [k, ld(v)]))
-    : typeof n !== 'string' ? n : t.textos[n] ?? n.replace(/^(https:\/\/nocodeiaww\.com)\/#(?!empresa|fundador|site$)(.+)$/, (m, h, i) => `${h}${base}/#${id(i)}`);
+    : typeof n !== 'string' ? n : t.links[n.replace(BASE_URL, '')] && n.startsWith(BASE_URL + '/') ? BASE_URL + t.links[n.slice(BASE_URL.length)] : t.textos[n] ?? n.replace(/^(https:\/\/nocodeiaww\.com)\/#(?!empresa|fundador|site$)(.+)$/, (m, h, i) => `${h}${base}/#${id(i)}`);
   const partes = html.split(/(<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>|<!--[\s\S]*?-->)/);
   html = partes.map((p, i) => {
     if (i % 2) {

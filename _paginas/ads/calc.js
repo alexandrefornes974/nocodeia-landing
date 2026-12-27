@@ -1,0 +1,1 @@
+(function(){var g=function(i){return document.getElementById(i)},l=g('c-l'),n=g('c-n'),f=function(v){return 'R$ '+Math.round(v).toLocaleString('pt-BR')};function p(){g('v-l').textContent=f(l.value);g('v-n').textContent=n.value;g('c-r').textContent=f(Math.floor(l.value/n.value));}l.addEventListener('input',p);n.addEventListener('input',p);p();})();
