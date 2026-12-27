@@ -126,4 +126,4 @@ It depends on the size of your team and customer base. To start small, add only 
 
 ## Where do you start?
 
-List the quotes you sent in the last 30 days and mark the ones that never got a follow-up. That number tells you whether it's time for a CRM. Then talk to Nocodeia: in a free 45-minute assessment, we work out with you which type fits the way you sell, whether it's Proacta CRM or another one. You leave with a fixed price and timeline. [Book your free assessment](/en/#vaga).
+List the quotes you sent in the last 30 days and mark the ones that never got a follow-up. That number tells you whether it's time for a CRM. Then talk to Nocodeia: in a free 45-minute assessment, we work out with you which type fits the way you sell, whether it's Proacta CRM or another one. You leave with a fixed price and timeline. [Book your free assessment](/en/#vaga) or first see [how our CRM for small businesses works](/en/crm-for-small-business/).

@@ -44,7 +44,7 @@ Las que muestran contactos, no solo visitas: clic en WhatsApp, llamada, formular
 
 La última fila viene de Google Search Console, otra herramienta gratuita. Para configurarlo paso a paso, mira [qué métricas de marketing digital seguir en tu sitio](/es/blog/metricas-de-marketing-digital-para-pymes/).
 
-Falta un dato que el sitio no muestra cuando la venta se cierra fuera de él: qué contactos se volvieron clientes. Anota de dónde vino cada venta, en una hoja de cálculo o en un [CRM](/es/#crm). Eso es lo que convierte "tuve 20 contactos" en "Google me trajo 4 clientes".
+Falta un dato que el sitio no muestra cuando la venta se cierra fuera de él: qué contactos se volvieron clientes. Anota de dónde vino cada venta, en una hoja de cálculo o en un [CRM](/es/crm-para-pymes/). Eso es lo que convierte "tuve 20 contactos" en "Google me trajo 4 clientes".
 
 ## ¿Basta con medir solo tu propio sitio para decidir?
 

@@ -44,7 +44,7 @@ The ones that show leads, not just visits: a click to message you, a call, a for
 
 The last row comes from Google Search Console, another free tool. To set this up step by step, see [which digital marketing metrics to track on your website](/en/blog/digital-marketing-metrics/).
 
-There's one thing the site can't show when the sale is closed elsewhere: which leads became customers. Write down where each sale came from, in a spreadsheet or in a [CRM](/en/#crm). That's what turns "I got 20 leads" into "Google brought me 4 customers".
+There's one thing the site can't show when the sale is closed elsewhere: which leads became customers. Write down where each sale came from, in a spreadsheet or in a [CRM](/en/crm-for-small-business/). That's what turns "I got 20 leads" into "Google brought me 4 customers".
 
 ## Is measuring your own website enough to make good decisions?
 

@@ -126,4 +126,4 @@ Depende del tamaño del equipo y de la base de clientes. Para empezar en pequeñ
 
 ## ¿Por dónde empezar?
 
-Haz una lista de las cotizaciones que enviaste en los últimos 30 días y marca las que quedaron sin seguimiento. Ese número muestra si llegó la hora de tener un CRM. Después, habla con Nocodeia: en un diagnóstico gratis de 45 minutos, vemos contigo qué tipo va con tu forma de vender, sea Proacta CRM u otro. Sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).
+Haz una lista de las cotizaciones que enviaste en los últimos 30 días y marca las que quedaron sin seguimiento. Ese número muestra si llegó la hora de tener un CRM. Después, habla con Nocodeia: en un diagnóstico gratis de 45 minutos, vemos contigo qué tipo va con tu forma de vender, sea Proacta CRM u otro. Sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga) o mira antes [cómo funciona nuestro CRM para pymes](/es/crm-para-pymes/).
