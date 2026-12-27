@@ -44,6 +44,7 @@ servicos:
     # o "id" é o endereço da aba: nocodeiaww.com/#automacao abre a aba Automação. Não mude depois de publicar.
     - id: site
       nome: Site
+      pagina: /criacao-de-sites/
       titulo: Um site feito para a sua empresa, preparado para o Google e para as IAs
       entregas:
         - Site novo ou reformulado, rápido no celular e com o seu WhatsApp a um toque.
