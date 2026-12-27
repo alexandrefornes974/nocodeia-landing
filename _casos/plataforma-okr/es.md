@@ -3,7 +3,7 @@ El área de Operaciones de una consultora multinacional de tecnología, parte de
 <div class="numeros">
 <div><strong>210+</strong><span>colaboradores con metas claras y escritas</span></div>
 <div><strong>Cero</strong><span>hojas de cálculo rehechas cada mes: la estructura queda guardada</span></div>
-<div><strong>4 vistas</strong><span>colaborador, gestor, líder de área y dirección, cada uno ve solo lo suyo</span></div>
+<div><strong>4 vistas</strong><span>colaborador, gerente, líder de área y dirección, cada uno ve solo lo suyo</span></div>
 <div><strong>1 versión</strong><span>oficial de los números, en lugar de hojas de cálculo paralelas</span></div>
 </div>
 
@@ -30,7 +30,7 @@ La estructura de objetivos se arma una vez por ciclo. Después, el trabajo de ca
 
 <div class="fluxo" aria-label="Cómo funciona el ciclo de OKR">
 <span>La dirección define los objetivos del ciclo</span><b aria-hidden="true">→</b>
-<span>El gestor crea las metas del equipo</span><b aria-hidden="true">→</b>
+<span>El gerente crea las metas del equipo</span><b aria-hidden="true">→</b>
 <span>La persona acepta o propone un cambio</span><b aria-hidden="true">→</b>
 <span class="destaque">Check-in mensual</span><b aria-hidden="true">→</b>
 <span>El panel muestra dónde actuar</span>
@@ -40,7 +40,7 @@ La estructura de objetivos se arma una vez por ciclo. Después, el trabajo de ca
 2. **Check-in mensual** en pocos clics: valor actual y comentario. Nada se sobrescribe, y cada mes queda en el historial.
 3. **Estado automático:** el sistema compara el avance con el tiempo transcurrido del ciclo y marca la meta como en curso, en riesgo, atrasada o cumplida.
 4. **Aceptación de la meta:** la persona confirma "leí y estoy de acuerdo con esta meta para el ciclo". El registro guarda la versión exacta aceptada y nadie puede borrarlo, ni siquiera un administrador.
-5. **Metas de doble vía:** el colaborador puede proponer un cambio o una meta adicional, y el gestor aprueba o rechaza con justificación. Nadie aprueba su propia propuesta.
+5. **Metas de doble vía:** el colaborador puede proponer un cambio o una meta adicional, y el gerente aprueba o rechaza con justificación. Nadie aprueba su propia propuesta.
 6. **Ciclo nuevo en un clic,** copiando la estructura del anterior.
 
 ## ¿Quién ve qué?
@@ -48,9 +48,9 @@ La estructura de objetivos se arma una vez por ciclo. Después, el trabajo de ca
 Cada rol tiene su vista, y lo garantiza la base de datos, no solo la pantalla: cada consulta devuelve únicamente lo que la persona tiene permiso de ver.
 
 - **Colaborador:** sus propias metas, lo que falta aceptar y el check-in del mes.
-- **Gestor:** todo el equipo, con responsable, avance, estado y cuántos días lleva pendiente cada aceptación.
-- **Líder de área:** los equipos y gestores del área, uno al lado del otro.
-- **Dirección:** toda la empresa, bajando de área a equipo, gestor y persona.
+- **Gerente:** todo el equipo, con responsable, avance, estado y cuántos días lleva pendiente cada aceptación.
+- **Líder de área:** los equipos y gerentes del área, uno al lado del otro.
+- **Dirección:** toda la empresa, bajando de área a equipo, gerente y persona.
 
 Pruebas automáticas verifican, rol por rol, que un equipo no lea ni modifique datos de otro. La base de datos tiene respaldo diario, con restauración probada.
 

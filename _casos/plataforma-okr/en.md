@@ -1,28 +1,28 @@
-The Operations area of a multinational technology consultancy, part of a group with more than 20,000 employees, tracked its OKRs in a spreadsheet rebuilt from scratch every month, and anyone could see and edit everything. Nocodeia built a custom OKR platform: the goal structure is set up once per cycle, each person records progress on what they own, and leadership sees where to act. The client's name is withheld at their request.
+The operations department of a multinational technology consultancy, part of a group with more than 20,000 employees, tracked its OKRs in a spreadsheet rebuilt from scratch every month, and anyone could see and edit everything. Nocodeia built a custom OKR platform: the goal structure is set up once per cycle, each person records progress on what they own, and leadership sees where to act. The client's name is withheld at their request.
 
 <div class="numeros">
 <div><strong>210+</strong><span>employees with clear, written goals</span></div>
 <div><strong>Zero</strong><span>spreadsheets rebuilt every month: the structure is saved</span></div>
-<div><strong>4 views</strong><span>employee, manager, area lead and leadership, each seeing only their own</span></div>
+<div><strong>4 views</strong><span>employee, manager, department lead and leadership, each seeing only their own</span></div>
 <div><strong>1 version</strong><span>of the official numbers, instead of parallel spreadsheets</span></div>
 </div>
 
 ## What was the problem?
 
-The area had grown, but goal management still worked the way it did when it was small:
+The department had grown, but goal management still worked the way it did when it was small:
 
 - **Rework every month.** The OKR spreadsheet was rebuilt from scratch each month, even when objectives and key results had not changed. There was no progress history.
-- **Everyone saw and edited everything.** There was no control by area, team or person, and no way to know who changed what.
+- **Everyone saw and edited everything.** There was no control by department, team or person, and no way to know who changed what.
 - **Several versions of the truth.** Copies of the spreadsheet circulated, and each lead came to meetings with their own numbers.
 - **Blurred accountability.** There was no record that a person knew and agreed with their own goal. When something slipped, nobody could say where it had failed.
 - **New hires were a hassle.** Placing an employee in the structure depended on the memory of whoever maintained the spreadsheet.
 - **Time lost on reporting.** Leads spent hours asking for status by email and putting reports together.
 
-A common rule of thumb is that OKR spreadsheets start to break above about 20 people. This area had more than 200.
+A common rule of thumb is that OKR spreadsheets start to break above about 20 people. This department had more than 200.
 
 ## Why not use an off-the-shelf tool?
 
-Restructuring the company's SharePoint required admin rights and a ticket in the IT queue. A subscription OKR tool required a budget that had not been approved. The area wanted to start without depending on another team, so Nocodeia built a custom application with a database and login, ready to move later to the company's own cloud without rebuilding the screens.
+Restructuring the company's SharePoint required admin rights and a ticket in the IT queue. A subscription OKR tool required a budget that had not been approved. The department wanted to start without depending on another team, so Nocodeia built a custom application with a database and login, ready to move later to the company's own cloud without rebuilding the screens.
 
 ## How does the platform work?
 
@@ -36,7 +36,7 @@ The objective structure is set up once per cycle. After that, the only monthly w
 <span>Dashboard shows where to act</span>
 </div>
 
-1. **Cascading objectives:** company, area and team, with the parent objective visible at each level.
+1. **Cascading objectives:** company, department and team, with the parent objective visible at each level.
 2. **Monthly check-in** in a few clicks: current value and a comment. Nothing is overwritten, and every month stays in the history.
 3. **Automatic status:** the system compares progress with the time elapsed in the cycle and marks each goal as on track, at risk, behind or done.
 4. **Goal sign-off:** the owner confirms "I have read and agree with this goal for the cycle". The record keeps the exact version accepted and cannot be deleted, not even by an admin.
@@ -49,8 +49,8 @@ Each role has its own view, and the database enforces it, not just the screen: e
 
 - **Employee:** their own goals, what is left to accept and this month's check-in.
 - **Manager:** the whole team, with owner, progress, status and how many days each sign-off has been pending.
-- **Area lead:** the area's teams and managers, side by side.
-- **Leadership:** the whole company, drilling down from area to team, manager and person.
+- **Department lead:** the department's teams and managers, side by side.
+- **Leadership:** the whole company, drilling down from department to team, manager and person.
 
 Automated tests check, role by role, that one team cannot read or change another team's data. The database has a daily backup, with a tested restore.
 
@@ -71,7 +71,7 @@ The platform is built with React and TypeScript, Supabase (PostgreSQL, login and
 
 ### Is it worth replacing an OKR spreadsheet with a system?
 
-Once a team grows past about 20 people, yes: the spreadsheet starts producing parallel copies and rework, with no access control. In this case, the area had more than 200 people and rebuilt the spreadsheet every month.
+Once a team grows past about 20 people, yes: the spreadsheet starts producing parallel copies and rework, with no access control. In this case, the department had more than 200 people and rebuilt the spreadsheet every month.
 
 ### Custom OKR system or off-the-shelf tool?
 
