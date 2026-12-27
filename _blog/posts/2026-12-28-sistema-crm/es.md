@@ -69,7 +69,7 @@ Ya viene con las empresas adentro y ayuda a elegir con quién hablar. [Proacta C
 
 ### 1. Viene con más de 28 millones de empresas
 
-Muchos sistemas empiezan vacíos. Proacta CRM ya trae una base con más de 28 millones de empresas activas en Brasil. Ingresas el CNPJ de una empresa, y el sistema completa la razón social, el sector, el tamaño y la dirección.
+Muchos sistemas empiezan vacíos. Proacta CRM ya trae una base con más de 28 millones de empresas activas en Brasil, tomada de los datos abiertos del registro de empresas de la autoridad tributaria brasileña (septiembre de 2026). Ingresas el CNPJ de una empresa, y el sistema completa la razón social, el sector, el tamaño y la dirección.
 
 ### 2. El motor de prospección muestra por dónde empezar
 

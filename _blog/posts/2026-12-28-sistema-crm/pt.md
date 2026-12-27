@@ -69,7 +69,7 @@ Ele já vem com as empresas dentro e ajuda a escolher com quem falar. O [Proacta
 
 ### 1. Já vem com mais de 28 milhões de empresas
 
-Muitos sistemas começam vazios. O Proacta CRM já traz uma base com mais de 28 milhões de empresas ativas no Brasil. Você informa o CNPJ, e ele preenche razão social, setor, porte e endereço.
+Muitos sistemas começam vazios. O Proacta CRM já traz uma base com mais de 28 milhões de empresas ativas no Brasil, extraída dos dados abertos do CNPJ da Receita Federal (setembro de 2026). Você informa o CNPJ, e ele preenche razão social, setor, porte e endereço.
 
 ### 2. O motor de prospecção escolhe por onde começar
 

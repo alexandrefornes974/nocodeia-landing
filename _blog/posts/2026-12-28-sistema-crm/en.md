@@ -69,7 +69,7 @@ It comes with the companies already loaded and helps you choose who to talk to. 
 
 ### 1. It comes with more than 28 million companies
 
-Many systems start out empty. Proacta CRM already has a database of more than 28 million active companies in Brazil. You enter the CNPJ, and it fills in the legal name, industry, size and address.
+Many systems start out empty. Proacta CRM already has a database of more than 28 million active companies in Brazil, drawn from the open company registry data published by Brazil's federal tax authority (September 2026). You enter the CNPJ, and it fills in the legal name, industry, size and address.
 
 ### 2. The prospecting engine shows you where to start
 
