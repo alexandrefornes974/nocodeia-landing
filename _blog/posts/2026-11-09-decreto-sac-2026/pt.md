@@ -2,7 +2,7 @@
 
 O decreto do SAC 2026 ([Decreto nº 13.135](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm)) é a norma do SAC (Serviço de Atendimento ao Consumidor) que permite atender o cliente com inteligência artificial, desde que ele possa optar por falar com uma pessoa em tempo real. Vale para fornecedores regulados pelo Executivo federal e para serviços financeiros digitais. No varejo comum, confirme com o seu jurídico.
 
-Se o seu atendimento vive lotado de perguntas repetidas e você já pensou em colocar um agente de IA para responder, esta é a boa notícia da semana: a norma prevê esse caminho. Este texto mostra o que o decreto diz, quem ele alcança e como um agente de IA [sob medida](/#servicos) resolve o simples e chama uma pessoa na hora certa.
+Se o seu atendimento vive lotado de perguntas repetidas e você já pensou em colocar um agente de IA para responder, esta é a boa notícia da semana: a norma prevê esse caminho. Este texto mostra o que o decreto diz, quem ele alcança e como um agente de IA [sob medida](/agente-de-ia/) resolve o simples e chama uma pessoa na hora certa.
 
 ## O que o decreto do SAC 2026 diz sobre atender com inteligência artificial?
 

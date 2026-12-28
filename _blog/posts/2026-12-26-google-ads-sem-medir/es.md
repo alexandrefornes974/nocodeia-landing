@@ -187,4 +187,4 @@ No es obligatorio, porque Google Ads tiene su propia medición de conversiones. 
 
 ## Descubre a dónde va tu presupuesto
 
-En el diagnóstico gratis de 45 minutos, revisamos contigo tu empresa en Google y en las IA, hablamos de tus redes y tus anuncios, y te mostramos el primer paso. Conoce nuestra [gestión de Google Ads](/es/gestion-de-google-ads/). También gestionamos los anuncios en Instagram y Facebook. [Agenda tu diagnóstico](/es/#diagnostico).
+En el diagnóstico gratis de 45 minutos, revisamos contigo tu empresa en Google y en las IA, hablamos de tus redes y tus anuncios, y te mostramos el primer paso. Conoce nuestra [gestión de Google Ads](/es/gestion-de-google-ads/). También gestionamos los anuncios en Instagram y Facebook. Si quieres, reunimos los números de todos tus anuncios en un panel: es nuestro [BI para pymes](/es/bi-para-pymes/). [Agenda tu diagnóstico](/es/#diagnostico).

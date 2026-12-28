@@ -104,4 +104,4 @@ Sí, con otro nombre: hoy se llama Perfil de Negocio de Google (en España, Perf
 
 ## Mira cómo aparece tu empresa hoy
 
-En el diagnóstico gratis de 45 minutos, buscamos tu empresa contigo, en el mapa, en el buscador y en las IA, y te mostramos el primer paso. Nuestra [agencia SEO y GEO](/es/agencia-seo-y-geo/) también se ocupa del perfil y del sitio, si lo prefieres. [Agenda tu diagnóstico](/es/#diagnostico).
+En el diagnóstico gratis de 45 minutos, buscamos tu empresa contigo, en el mapa, en el buscador y en las IA, y te mostramos el primer paso. Nuestra [agencia SEO y GEO](/es/agencia-seo-y-geo/) también se ocupa del perfil y del sitio, si lo prefieres. Y si te falta tiempo para escribir, nos ocupamos de la [creación de contenido con IA](/es/creacion-de-contenido-con-ia/), revisada por personas. [Agenda tu diagnóstico](/es/#diagnostico).

@@ -86,4 +86,4 @@ Sí. En los proyectos de Nocodeia, el dominio, las cuentas, el código y los dat
 
 ## ¿Tu proceso de ventas no cabe en el CRM que usas?
 
-Sea un CRM, un portal o un producto para vender, Nocodeia lo construye en semanas y sigue evolucionándolo contigo. En el diagnóstico gratuito de 45 minutos, entendemos tu proceso y te decimos con franqueza si vale la pena hacerlo a medida. Conoce nuestros [sistemas y productos a medida](/es/#sistemas-y-productos) y [agenda tu diagnóstico gratis](/es/#diagnostico).
+Sea un CRM, un portal o un producto para vender, Nocodeia lo construye en semanas y sigue evolucionándolo contigo. En el diagnóstico gratuito de 45 minutos, entendemos tu proceso y te decimos con franqueza si vale la pena hacerlo a medida. Conoce nuestro [CRM para pymes](/es/crm-para-pymes/) y nuestro [software a la medida](/es/software-a-la-medida/), y [agenda tu diagnóstico gratis](/es/#diagnostico).

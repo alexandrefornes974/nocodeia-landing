@@ -24,5 +24,28 @@
     "title": "Prospección B2B con IA en Brasil: cómo hallar empresas",
     "description": "Prospección B2B con IA en Brasil: usa la base abierta del CNPJ para hallar empresas parecidas a tus clientes. Qué datos trae, qué pide la LGPD y qué usar.",
     "image_alt": "Vendedor sonriendo en su escritorio con la laptop abierta"
+  },
+  "chamada": {
+    "pt": {
+      "nome": "CRM",
+      "titulo": "Um lugar só para as suas vendas, com aviso na hora de retomar cada orçamento",
+      "prazo": "",
+      "url": "/crm-para-pequenas-empresas/",
+      "frase": "ajuda para escolher um CRM"
+    },
+    "en": {
+      "nome": "CRM",
+      "titulo": "One place for all your sales, with a reminder when it's time to follow up on each quote",
+      "prazo": "",
+      "url": "/en/crm-for-small-business/",
+      "frase": "help choosing a CRM"
+    },
+    "es": {
+      "nome": "CRM",
+      "titulo": "Un solo lugar para tus ventas, con aviso cuando toca retomar cada cotización",
+      "prazo": "",
+      "url": "/es/crm-para-pymes/",
+      "frase": "ayuda para elegir un CRM"
+    }
   }
 }

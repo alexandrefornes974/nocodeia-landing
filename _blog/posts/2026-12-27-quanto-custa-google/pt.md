@@ -120,4 +120,4 @@ Não. O Google afirma que [não aceita pagamento para dar uma classificação ma
 
 ## Descubra por onde começar no Google
 
-No diagnóstico grátis de 45 minutos, olhamos a sua empresa no Google e nas IAs e mostramos o primeiro passo. Conheça a nossa [gestão de Google Ads](/gestao-de-google-ads/) ou [marque seu diagnóstico](/#diagnostico).
+No diagnóstico grátis de 45 minutos, olhamos a sua empresa no Google e nas IAs e mostramos o primeiro passo. Conheça a nossa [gestão de Google Ads](/gestao-de-google-ads/), veja como o [BI para pequenas empresas](/bi-para-pequenas-empresas/) ajuda a comparar o gasto e as vendas de cada campanha ou [marque seu diagnóstico](/#diagnostico).

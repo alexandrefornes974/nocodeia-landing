@@ -86,4 +86,4 @@ Yes. In Nocodeia projects, the domain, accounts, code and data are in the client
 
 ## Has your sales process outgrown your CRM?
 
-Whether it's a CRM, a portal or a product to sell, Nocodeia builds it in weeks and keeps improving it with you. In the free 45-minute assessment, we learn how your process works and tell you honestly whether custom software is worth it. See our [custom software and products](/en/#systems-and-products) and [book your free assessment](/en/#diagnostico).
+Whether it's a CRM, a portal or a product to sell, Nocodeia builds it in weeks and keeps improving it with you. In the free 45-minute assessment, we learn how your process works and tell you honestly whether custom software is worth it. See our [CRM for small businesses](/en/crm-for-small-business/) and our [custom software](/en/custom-software-development/), and [book your free assessment](/en/#diagnostico).

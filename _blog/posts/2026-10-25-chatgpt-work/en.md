@@ -65,7 +65,7 @@ Start with a task map, not with licenses. Uber had 30 AI engineers to lend to ot
 3. **Run a small pilot** with the controls from the table above turned on.
 4. **Measure usage and hours** before expanding to other departments.
 
-Steps 1 and 2 are what we do in the [Automation X-ray](/en/#servicos): a map of the tasks that can be automated, estimated hours saved per task and an action plan ranked by return, in about a week. With that map, the pilot starts with the tasks that give the team the most time back.
+Steps 1 and 2 are what we do in the [Automation X-ray](/en/business-process-automation/): a map of the tasks that can be automated, estimated hours saved per task and an action plan ranked by return, in about a week. With that map, the pilot starts with the tasks that give the team the most time back.
 
 ## When is ChatGPT Work not enough?
 
@@ -93,4 +93,4 @@ Start with a map of the repetitive tasks and the hours they take. Run a small pi
 
 ## Where should your department start?
 
-Before requesting licenses for everyone, find out which tasks in your department are worth a pilot. See [how the 45-minute assessment works](/en/#como-funciona) and [book your free assessment](/en/#vaga): you walk away with a fixed price and timeline for the Automation X-ray.
+Before requesting licenses for everyone, find out which tasks in your department are worth a pilot. That's where our [business process automation](/en/business-process-automation/) starts. See [how the 45-minute assessment works](/en/#como-funciona) and [book your free assessment](/en/#vaga): you walk away with a fixed price and timeline for the Automation X-ray.

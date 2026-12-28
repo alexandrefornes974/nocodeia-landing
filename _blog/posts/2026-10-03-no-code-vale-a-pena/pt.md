@@ -67,7 +67,7 @@ Começamos rápido com no-code para validar e partimos para código sob medida q
 
 1. **Diagnóstico grátis de 45 minutos.** Entendemos o produto, o momento da startup e onde dói. Veja [como funciona o diagnóstico](/#como-funciona).
 2. **Escopo com preço e prazo fechados.** Você sabe quanto vai pagar e quando recebe, antes de começar.
-3. **MVP no ar em 2 a 6 semanas.** No-code, código ou a combinação dos dois, conforme o que o produto precisa. É o nosso [MVP de produto no ar em semanas](/#servicos).
+3. **MVP no ar em 2 a 6 semanas.** No-code, código ou a combinação dos dois, conforme o que o produto precisa. É o nosso [MVP de produto no ar em semanas](/sistema-sob-medida/).
 4. **Migração por partes.** Quando os sinais da seção anterior aparecem, reescrevemos em código primeiro a parte que mais dói, mantendo no ar o que já funciona.
 
 Construímos [sistemas sob medida](/sistema-sob-medida/), como o Proacta CRM, um CRM (sistema de gestão de clientes) de vendas com agente de prospecção no LinkedIn, e uma plataforma de gestão de metas (OKR). Veja os [projetos sob medida que já entregamos](/#casos).
@@ -110,4 +110,4 @@ Nos planos de nuvem, o n8n cobra por execuções de fluxo por mês, então o cus
 
 ## Sua startup chegou ao limite do no-code?
 
-No diagnóstico gratuito de 45 minutos, a gente olha o seu produto, aponta quais sinais já apareceram e diz se é hora de migrar ou de continuar no no-code. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga).
+No diagnóstico gratuito de 45 minutos, a gente olha o seu produto, aponta quais sinais já apareceram e diz se é hora de migrar ou de continuar no no-code. Você sai com preço e prazo fechados. [Marque seu diagnóstico grátis](/#vaga). Se o problema é tarefa repetida, e não o produto, comece pela [automação de processos](/automacao-de-processos/).

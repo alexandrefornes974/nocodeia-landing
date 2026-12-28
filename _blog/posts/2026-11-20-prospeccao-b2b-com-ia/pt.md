@@ -90,7 +90,7 @@ Vale quando o seu processo de vendas tem passos próprios que uma ferramenta pro
 - qualificar empresas por regras do seu setor, como licença, certificação ou frota;
 - preparar o follow-up (o retorno depois do primeiro contato) para o vendedor só revisar e aprovar.
 
-Nesses casos, a Nocodeia constrói um [agente de prospecção e follow-up sob medida](/#servicos): um assistente que executa essas tarefas por você. Se o seu caso é achar empresas parecidas e organizar o funil, uma ferramenta pronta basta, e é melhor começar por ela. Se você ainda está decidindo por onde levar a IA para vendas, vale ler [por onde começar a usar IA na pequena empresa](/blog/ia-para-pequenas-empresas/).
+Nesses casos, a Nocodeia constrói um [agente de prospecção e follow-up sob medida](/sistema-sob-medida/): um assistente que executa essas tarefas por você. Se o seu caso é achar empresas parecidas e organizar o funil, uma ferramenta pronta basta, e é melhor começar por ela: veja o nosso [CRM que encontra clientes](/crm-para-pequenas-empresas/). Se você ainda está decidindo por onde levar a IA para vendas, vale ler [por onde começar a usar IA na pequena empresa](/blog/ia-para-pequenas-empresas/).
 
 ## Perguntas frequentes
 
@@ -116,4 +116,4 @@ A base aberta do CNPJ é gratuita, mas exige trabalho técnico para usar. O Proa
 
 ## Por onde começar?
 
-Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Se quiser montar a prospecção junto com a gente, ou avaliar se o seu processo pede um agente sob medida, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho definido e com preço e prazo fechados.
+Comece pela pergunta certa: quem são os seus três melhores clientes e o que eles têm em comum? Com essa resposta, a IA já sabe o que procurar. Para ver isso funcionando, conheça o nosso [CRM para pequenas empresas](/crm-para-pequenas-empresas/), que já traz a base pronta. Se quiser montar a prospecção junto com a gente, marque o [diagnóstico grátis de 45 minutos](/#vaga). Você sai com o caminho definido e com preço e prazo fechados.

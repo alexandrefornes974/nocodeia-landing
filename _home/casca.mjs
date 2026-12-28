@@ -182,6 +182,12 @@ export const servicosDaHome = l => textos(l).servicos.itens.map((s, i) => ({ id:
 
 /** Bloco "Quer isso na sua empresa?" do fim de posts e cases. */
 // destaque (opcional, do meta.json do post): troca nome, título, prazo e link do serviço no quadro
+// Nome por extenso do serviço, usado nos links do fim de artigos e cases: diz ao leitor, ao Google e às IAs do que a página trata.
+const NOME_DO_SERVICO = {
+  '/criacao-de-sites/': 'Criação de sites para pequenas empresas', '/agente-de-ia/': 'Agente de IA para empresas', '/automacao-de-processos/': 'Automação de processos', '/sistema-sob-medida/': 'Sistema sob medida', '/crm-para-pequenas-empresas/': 'CRM para pequenas empresas',
+  '/en/website-design/': 'Website design for small businesses', '/en/ai-agents-for-business/': 'AI agents for business', '/en/business-process-automation/': 'Business process automation', '/en/custom-software-development/': 'Custom software development', '/en/crm-for-small-business/': 'CRM for small business',
+  '/es/creacion-de-paginas-web/': 'Creación de páginas web para pymes', '/es/agente-de-ia-para-empresas/': 'Agente de IA para empresas', '/es/automatizacion-de-procesos/': 'Automatización de procesos', '/es/software-a-la-medida/': 'Software a la medida', '/es/crm-para-pymes/': 'CRM para pymes',
+};
 export function chamada(l, chave, origem, destaque) {
   const c = textos(l), b = servico(l, chave), s = b && { ...b, ...destaque }, base = IDIOMAS[l].base, K = c.chamada;
   // mesma frase da opção marcada no diagnóstico da home (as opções seguem a ordem das abas)
@@ -190,7 +196,7 @@ export function chamada(l, chave, origem, destaque) {
   const assunto = !s ? '' : /#anuncios$|google-ads/.test(u) ? 'ads' : /#crm$|\/crm-/.test(u) ? 'crm' : /agenc/.test(u) ? 'seo' : ['site', 'agente', 'automacao', 'sistema'][s.ordem];
   const msg = `${c.diagnostico.mensagem_inicio}${frase ? ` ${c.diagnostico.mensagem_precisa} ${frase}` : ''}. ${c.diagnostico.mensagem_fim}`;
   return `<aside class="chamada" aria-labelledby="chamada-titulo">
-${s ? `<a class="tag" href="${s.url}">${esc(s.nome)}</a>` : ''}
+${s ? `<a class="tag" href="${s.url}">${esc(NOME_DO_SERVICO[s.url] || s.nome)}</a>` : ''}
 <h2 id="chamada-titulo">${esc(K.titulo)}</h2>
 <p>${s ? `${esc(s.titulo)}. ${esc(s.prazo)} ` : ''}${esc(K.nota)}</p>
 <div class="acoes">

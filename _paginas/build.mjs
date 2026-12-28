@@ -143,6 +143,17 @@ ${chamada(l, 'site', 'modelos')}
 }
 
 // ---------- agência de SEO e GEO ----------
+// Data e responsável, visíveis no fim da página e repetidos no schema (mudar a data quando o texto mudar).
+const DATA_SERVICOS = '2026-12-27';
+const ASSINA = {
+  pt: d => `Atualizado em <time datetime="${d}">${new Date(d + 'T12:00:00Z').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</time>. Responsável: <a href="/sobre/">Alexandre Fornes</a>, fundador da Nocodeia.`,
+  en: d => `Updated <time datetime="${d}">${new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}</time>. Page maintained by Alexandre Fornes, founder of Nocodeia.`,
+  es: d => `Actualizado el <time datetime="${d}">${new Date(d + 'T12:00:00Z').toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' })}</time>. Responsable: Alexandre Fornes, fundador de Nocodeia.`,
+};
+const assinar = (corpo, l) => corpo.replace('</aside>', `</aside>\n<p class="leia">${ASSINA[l](DATA_SERVICOS)}</p>`);
+const paginaLd = (l, url, nome, descricao) => ({ '@type': 'WebPage', '@id': `${BASE_URL}${url}#pagina`, url: `${BASE_URL}${url}`, name: nome, description: descricao, inLanguage: IDIOMAS[l].html, dateModified: DATA_SERVICOS,
+  isPartOf: { '@id': `${BASE_URL}/#site` }, about: { '@id': `${BASE_URL}${url}#servico` }, author: { '@type': 'Person', '@id': `${BASE_URL}/#fundador`, name: 'Alexandre Fornes', url: `${BASE_URL}/sobre/` },
+  publisher: { '@type': 'Organization', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } });
 const AG = {
   pt: { nome: 'Agência de SEO e GEO', titulo: 'Agência de SEO e GEO com dados para PMEs | Nocodeia',
     descricao: 'Seu cliente pesquisa no Google e na IA e não acha sua empresa? Usamos dados para você aparecer nos dois. Comece com um diagnóstico grátis.',
@@ -165,6 +176,7 @@ for (const l of LS) {
   const A = AG[l], url = altAg[l], faq = faqAg[l];
   const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(A.zap))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
+    paginaLd(l, url, A.nome, A.descricao),
     { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: A.nome, serviceType: 'SEO, GEO (Generative Engine Optimization)', description: A.descricao, url: `${BASE_URL}${url}`,
       ...(A.area ? { areaServed: A.area } : {}), audience: { '@type': 'BusinessAudience', name: A.publico },
       hasOfferCatalog: { '@type': 'OfferCatalog', name: A.catalogo, itemListElement: A.servicos.map(n => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n } })) },
@@ -172,7 +184,7 @@ for (const l of LS) {
     { '@type': 'FAQPage', '@id': `${BASE_URL}${url}#faq`, inLanguage: IDIOMAS[l].html, mainEntity: faq.map(([q, r]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: r } })) },
     breadcrumb(l, A.nome, url),
   ] };
-  const corpo = frag('agencia', l).replace('{{ZAP_TOPO}}', zap('agencia-topo')).replace('{{ZAP_FIM}}', zap('agencia-fim')).replace('id="c-prox"', `id="c-prox" data-fim="${esc(A.fim)}"`)
+  const corpo = assinar(frag('agencia', l), l).replace('{{ZAP_TOPO}}', zap('agencia-topo')).replace('{{ZAP_FIM}}', zap('agencia-fim')).replace('id="c-prox"', `id="c-prox" data-fim="${esc(A.fim)}"`)
     .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n'));
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo: A.titulo, descricao: A.descricao, canonico: url, alternativos: altAg, idiomas: altAg,
@@ -284,6 +296,7 @@ for (const B of SERVICOS) for (const l of ['pt', ...Object.keys(B.trad || {})]) 
   const msg = S.zap || `Olá! Vim pela página de ${nome.toLowerCase()} e quero agendar o diagnóstico grátis.`;
   const zap = origem => `<a class="btn btn-zap" href="${esc(linkWhatsapp(msg))}" data-wa="${origem}" target="_blank" rel="noopener">${ICONE_ZAP}${esc(textos(l).hero.botao_whatsapp)}</a>`;
   const ld = { '@context': 'https://schema.org', '@graph': [
+    paginaLd(l, url, nome, descricao),
     { '@type': 'Service', '@id': `${BASE_URL}${url}#servico`, name: nome, alternateName: S.outros, serviceType: S.tipo, description: descricao, url: `${BASE_URL}${url}`,
       ...(AG[l].area ? { areaServed: AG[l].area } : {}), audience: { '@type': 'BusinessAudience', name: AG[l].publico },
       provider: { '@type': 'ProfessionalService', '@id': `${BASE_URL}/#empresa`, name: 'Nocodeia', url: `${BASE_URL}/` } },
@@ -293,7 +306,7 @@ for (const B of SERVICOS) for (const l of ['pt', ...Object.keys(B.trad || {})]) 
   gravar(join(url.slice(1), 'index.html'), pagina({
     l, titulo, descricao, canonico: url, alternativos: alt, idiomas: { en: '/en/', es: '/es/', ...alt },
     imagem: '/assets/og-image.png', tipoOg: 'website', ld, assunto: pasta, cssExtra: cssAg + cssServico + (S.css ? readFileSync(join(AQUI, pasta, S.css), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '') : ''),
-    corpo: frag(pasta, l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
+    corpo: assinar(frag(pasta, l), l).replace('{{ZAP_TOPO}}', zap(`${pasta}-topo`)).replace('{{ZAP_FIM}}', zap(`${pasta}-fim`)).replace('{{ARTIGOS}}', String(nArtigos))
       .replace('{{MODELOS}}', MODELOS.map((m, i) => `<a href="/modelos/${m.slug}/"${l === 'pt' ? '' : ' hreflang="pt-BR"'}><img src="/modelos/img/${m.slug}.jpg" width="1280" height="800" alt="" loading="lazy" decoding="async"><span>${esc(S.modelos ? S.modelos[i] : m.titulo)}</span></a>`).join(''))
       .replace('{{FAQ}}', faq.map(([q, r]) => `<details class="q"><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('\n')),
     scriptExtra: S.script ? `\n<script>${readFileSync(join(AQUI, pasta, S.script), 'utf8').trim()}</script>` : '',

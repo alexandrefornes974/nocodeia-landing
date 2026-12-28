@@ -65,7 +65,7 @@ Comece por um mapa de tarefas, não pela licença. A Uber tinha 30 engenheiros d
 3. **Rode um piloto pequeno** com os controles da tabela acima ligados.
 4. **Meça uso e horas** antes de ampliar para outras áreas.
 
-Os passos 1 e 2 são o que fazemos no [Raio-X de automação](/#servicos): um mapa das tarefas que dá para automatizar, as horas economizadas estimadas por tarefa e um plano de ataque em ordem de retorno, em cerca de uma semana. Com esse mapa, o piloto começa pelas tarefas que mais devolvem tempo ao time.
+Os passos 1 e 2 são o que fazemos no [Raio-X de automação](/automacao-de-processos/): um mapa das tarefas que dá para automatizar, as horas economizadas estimadas por tarefa e um plano de ataque em ordem de retorno, em cerca de uma semana. Com esse mapa, o piloto começa pelas tarefas que mais devolvem tempo ao time.
 
 ## Quando o ChatGPT Work não basta?
 
@@ -93,4 +93,4 @@ Comece por um mapa das tarefas repetitivas e das horas que elas consomem. Rode u
 
 ## Por onde começar na sua área?
 
-Antes de pedir licença para todo mundo, descubra quais tarefas da sua área valem um piloto. Veja [como funciona o diagnóstico de 45 minutos](/#como-funciona) e [marque seu diagnóstico grátis](/#vaga): você sai com preço e prazo fechados para o Raio-X de automação.
+Antes de pedir licença para todo mundo, descubra quais tarefas da sua área valem um piloto. É por aí que começa a nossa [automação de processos](/automacao-de-processos/). Veja [como funciona o diagnóstico de 45 minutos](/#como-funciona) e [marque seu diagnóstico grátis](/#vaga): você sai com preço e prazo fechados para o Raio-X de automação.

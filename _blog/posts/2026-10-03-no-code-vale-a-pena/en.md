@@ -110,4 +110,4 @@ On its cloud plans, n8n charges by workflow executions per month, so the cost fo
 
 ## Has your startup hit the limits of no-code?
 
-In the free 45-minute assessment, we look at your product, point out which signs have already shown up and tell you whether it's time to migrate or keep going with no-code. You walk away with a fixed price and timeline. [Book your free assessment](/en/#vaga).
+In the free 45-minute assessment, we look at your product, point out which signs have already shown up and tell you whether it's time to migrate or keep going with no-code. You walk away with a fixed price and timeline. If the problem is repetitive work, not the product, start with [business process automation](/en/business-process-automation/). [Book your free assessment](/en/#vaga).

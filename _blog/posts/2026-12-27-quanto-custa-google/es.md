@@ -120,4 +120,4 @@ No. Google afirma que [no acepta pagos para mejorar el posicionamiento de un sit
 
 ## Descubre por dónde empezar en Google
 
-En el diagnóstico gratis de 45 minutos, miramos tu empresa en Google y en las IA y te mostramos el primer paso. Conoce nuestra [gestión de Google Ads](/es/gestion-de-google-ads/) o [agenda tu diagnóstico](/es/#diagnostico).
+En el diagnóstico gratis de 45 minutos, miramos tu empresa en Google y en las IA y te mostramos el primer paso. Conoce nuestra [gestión de Google Ads](/es/gestion-de-google-ads/), mira cómo el [BI para pymes](/es/bi-para-pymes/) ayuda a comparar el gasto y las ventas de cada campaña o [agenda tu diagnóstico](/es/#diagnostico).

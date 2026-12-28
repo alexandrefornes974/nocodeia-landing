@@ -120,4 +120,4 @@ No. Google states that it [doesn't accept payment to rank a site higher](https:/
 
 ## Find out where to start on Google
 
-In the free 45-minute assessment, we look at your business on Google and in AI tools and show you the first step. See how our [Google Ads management](/en/google-ads-management/) works. [Book your assessment](/en/#diagnostico).
+In the free 45-minute assessment, we look at your business on Google and in AI tools and show you the first step. See how our [Google Ads management](/en/google-ads-management/) works and how [BI for small businesses](/en/bi-for-small-business/) helps you compare spending and sales for each campaign. [Book your assessment](/en/#diagnostico).

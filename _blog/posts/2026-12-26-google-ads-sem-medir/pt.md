@@ -187,4 +187,4 @@ Não é obrigatório, porque o Google Ads tem a própria medição de conversõe
 
 ## Descubra para onde vai a sua verba
 
-No diagnóstico grátis de 45 minutos, olhamos com você a sua empresa no Google e nas IAs, conversamos sobre as suas redes e os seus anúncios e mostramos o primeiro passo. Conheça a nossa [gestão de Google Ads](/gestao-de-google-ads/). Também cuidamos dos anúncios no Instagram e no Facebook. [Marque seu diagnóstico](/#diagnostico).
+No diagnóstico grátis de 45 minutos, olhamos com você a sua empresa no Google e nas IAs, conversamos sobre as suas redes e os seus anúncios e mostramos o primeiro passo. Conheça a nossa [gestão de Google Ads](/gestao-de-google-ads/). Também cuidamos dos anúncios no Instagram e no Facebook. Se você quiser, juntamos os números de todos em um painel: é o nosso [BI para pequenas empresas](/bi-para-pequenas-empresas/). [Marque seu diagnóstico](/#diagnostico).

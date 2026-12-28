@@ -142,4 +142,4 @@ In Proacta CRM's November 20, 2026 load of the open CNPJ database, there are 28,
 
 ## Where to start?
 
-Start with the right question: who are your three best customers in Brazil, and what do they have in common? With that answer, AI already knows what to look for. If you want to plan prospecting for your team in Brazil with us, or check whether your process calls for a custom agent, book the [free 45-minute assessment](/en/#vaga). Nocodeia works remotely with companies in Brazil and abroad. You leave with a fixed price and timeline.
+Start with the right question: who are your three best customers in Brazil, and what do they have in common? With that answer, AI already knows what to look for. To see it working, take a look at our [CRM for small businesses](/en/crm-for-small-business/), which comes with the database built in. If you want to plan prospecting for your team in Brazil with us, or check whether your process calls for a custom agent, book the [free 45-minute assessment](/en/#vaga). Nocodeia works remotely with companies in Brazil and abroad. You leave with a fixed price and timeline.

@@ -104,4 +104,4 @@ Yes, under another name: it's now called Google Business Profile. It does the sa
 
 ## See how your business shows up today
 
-In the free 45-minute assessment, we look up your business with you, on the map, in search and in AI tools, and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) can also take care of your profile and website, if you prefer. [Book your assessment](/en/#diagnostico).
+In the free 45-minute assessment, we look up your business with you, on the map, in search and in AI tools, and show you the first step. Our [SEO and GEO agency](/en/seo-geo-agency/) can also take care of your profile and website, if you prefer. And if you're short on time to write, we handle [AI content creation](/en/ai-content-creation/), reviewed by people. [Book your assessment](/en/#diagnostico).

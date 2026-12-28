@@ -104,4 +104,4 @@ Sim, com outro nome: hoje se chama Perfil da Empresa no Google. A função é a 
 
 ## Veja como sua empresa aparece hoje
 
-No diagnóstico grátis de 45 minutos, pesquisamos a sua empresa com você, no mapa, na busca e nas IAs, e mostramos o primeiro passo. A nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/) também cuida do perfil e do site, se você preferir. [Marque seu diagnóstico](/#diagnostico).
+No diagnóstico grátis de 45 minutos, pesquisamos a sua empresa com você, no mapa, na busca e nas IAs, e mostramos o primeiro passo. A nossa [agência de SEO e GEO](/agencia-de-seo-e-geo/) também cuida do perfil e do site, se você preferir. E, se faltar tempo para escrever, fazemos a [produção de conteúdo com IA](/producao-de-conteudo-com-ia/), com revisão de pessoas. [Marque seu diagnóstico](/#diagnostico).

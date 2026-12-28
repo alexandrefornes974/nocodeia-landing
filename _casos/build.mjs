@@ -88,14 +88,14 @@ for (const nomeCaso of readdirSync(AQUI, { withFileTypes: true }).filter(d => d.
       l, titulo: comMarca(m.title), descricao: m.description, canonico: rel(l), alternativos, idiomas,
       imagem: '/assets/og-image.png', tipoOg: 'article', ld, atual: 'casos',
       corpo: `<div class="wrap"><article>
-<div class="trilha"><a class="volta" href="${urlIndice(l)}">${cfg.volta}</a><a class="tag" href="${CASCA[l].base}/#${s.id}">${esc(s.nome)}</a></div>
+<div class="trilha"><a class="volta" href="${urlIndice(l)}">${cfg.volta}</a><a class="tag" href="${s.url}">${esc(s.nome)}</a></div>
 <h1>${esc(m.title)}</h1>
 <p class="resumo">${esc(m.description)}</p>
 <div class="meta"><span>${cfg.meta}: ${esc(m.cliente ?? meta.cliente)}</span><span aria-hidden="true">·</span><span>${cfg.atualizado} <time datetime="${meta.updated}">${dataTexto}</time></span></div>
 <div class="conteudo">
 ${corpo}
 </div>
-${chamada(l, meta.service, 'case')}
+${chamada(l, meta.service, 'case', meta.chamada?.[l])}
 <div class="autor"><img src="/assets/icon.webp" alt="" width="48" height="48"><p><strong>${cfg.autor}</strong><br>${cfg.autorBio}</p></div>
 </article></div>`,
     });

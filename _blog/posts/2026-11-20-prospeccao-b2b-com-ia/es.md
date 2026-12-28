@@ -146,4 +146,4 @@ En la carga del 20 de noviembre de 2026 de la base abierta del CNPJ hecha por Pr
 
 ## ¿Por dónde empezar?
 
-Empieza por la pregunta correcta: ¿quiénes son tus tres mejores clientes en Brasil y qué tienen en común? Con esa respuesta, la IA ya sabe qué buscar. Si quieres planear la prospección de tu equipo en Brasil con nosotros, o evaluar si tu proceso pide un agente a medida, agenda el [diagnóstico gratis de 45 minutos](/es/#vaga). Nocodeia trabaja de forma remota con empresas en Brasil y en el exterior. Sales con precio y plazo cerrados.
+Empieza por la pregunta correcta: ¿quiénes son tus tres mejores clientes en Brasil y qué tienen en común? Con esa respuesta, la IA ya sabe qué buscar. Para verlo en acción, conoce nuestro [CRM para pymes](/es/crm-para-pymes/), que ya trae la base lista. Si quieres planear la prospección de tu equipo en Brasil con nosotros, o evaluar si tu proceso pide un agente a medida, agenda el [diagnóstico gratis de 45 minutos](/es/#vaga). Nocodeia trabaja de forma remota con empresas en Brasil y en el exterior. Sales con precio y plazo cerrados.

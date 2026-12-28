@@ -65,7 +65,7 @@ Empieza por un mapa de tareas, no por la licencia. Uber tenía 30 ingenieros de 
 3. **Haz un piloto pequeño** con los controles de la tabla anterior activados.
 4. **Mide el uso y las horas** antes de ampliar a otras áreas.
 
-Los pasos 1 y 2 son lo que hacemos en la [Radiografía de automatización](/es/#servicos): un mapa de las tareas que se pueden automatizar, las horas ahorradas estimadas por tarea y un plan de acción ordenado por retorno, en cerca de una semana. Con ese mapa, el piloto empieza por las tareas que más tiempo le devuelven al equipo.
+Los pasos 1 y 2 son lo que hacemos en la [Radiografía de automatización](/es/automatizacion-de-procesos/): un mapa de las tareas que se pueden automatizar, las horas ahorradas estimadas por tarea y un plan de acción ordenado por retorno, en cerca de una semana. Con ese mapa, el piloto empieza por las tareas que más tiempo le devuelven al equipo.
 
 ## ¿Cuándo no basta con ChatGPT Work?
 
@@ -93,4 +93,4 @@ Empieza por un mapa de las tareas repetitivas y de las horas que consumen. Haz u
 
 ## ¿Por dónde empezar en tu área?
 
-Antes de pedir licencias para todos, descubre qué tareas de tu área merecen un piloto. Mira [cómo funciona el diagnóstico de 45 minutos](/es/#como-funciona) y [agenda tu diagnóstico gratis](/es/#vaga): sales con precio y plazo cerrados para la Radiografía de automatización.
+Antes de pedir licencias para todos, descubre qué tareas de tu área merecen un piloto. Por ahí empieza nuestra [automatización de procesos](/es/automatizacion-de-procesos/). Mira [cómo funciona el diagnóstico de 45 minutos](/es/#como-funciona) y [agenda tu diagnóstico gratis](/es/#vaga): sales con precio y plazo cerrados para la Radiografía de automatización.

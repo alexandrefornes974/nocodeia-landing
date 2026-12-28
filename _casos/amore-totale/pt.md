@@ -85,4 +85,4 @@ Depende dos canais, das integrações e do volume de conversas. O preço sai fec
 
 ## Seu canal principal também tem restrição?
 
-Se a sua loja não pode, ou não quer, depender do WhatsApp, dá para montar o atendimento com IA no site e nos canais que você controla. No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e diz com franqueza se vale ter um agente. Conheça os nossos [agentes de IA sob medida](/#servicos) e [marque seu diagnóstico grátis](/#vaga).
+Se a sua loja não pode, ou não quer, depender do WhatsApp, dá para montar o atendimento com IA no site e nos canais que você controla. No diagnóstico gratuito de 45 minutos, a gente olha o seu atendimento e diz com franqueza se vale ter um agente. Conheça os nossos [agentes de IA sob medida](/agente-de-ia/) e [marque seu diagnóstico grátis](/#vaga).

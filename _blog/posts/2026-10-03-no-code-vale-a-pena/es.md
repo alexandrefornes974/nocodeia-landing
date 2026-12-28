@@ -110,4 +110,4 @@ En los planes en la nube, n8n cobra por ejecuciones de flujo al mes, así que el
 
 ## ¿Tu startup llegó al límite del no code?
 
-En el diagnóstico gratis de 45 minutos, revisamos tu producto, señalamos qué señales ya aparecieron y te decimos si es hora de migrar o de seguir en el no code. Sales con precio y plazo cerrados. [Agenda tu diagnóstico gratis](/es/#vaga).
+En el diagnóstico gratis de 45 minutos, revisamos tu producto, señalamos qué señales ya aparecieron y te decimos si es hora de migrar o de seguir en el no code. Sales con precio y plazo cerrados. Si el problema son las tareas repetidas y no el producto, empieza por la [automatización de procesos](/es/automatizacion-de-procesos/). [Agenda tu diagnóstico gratis](/es/#vaga).
